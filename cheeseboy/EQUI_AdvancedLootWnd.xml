@@ -413,7 +413,7 @@
 	<Button item="ADLW_AutoStackCheckbox">
 		<ScreenID>ADLW_AutoStackCheckbox</ScreenID>
 		<Location>
-			<X>74</X>
+			<X>72</X>
 			<Y>2</Y>
 		</Location>
 		<Size>
@@ -437,7 +437,7 @@
 	<Button item="ADLW_AutoDepotCheckbox">
 		<ScreenID>ADLW_AutoDepotCheckbox</ScreenID>
 		<Location>
-			<X>154</X>
+			<X>150</X>
 			<Y>2</Y>
 		</Location>
 		<Size>
@@ -461,7 +461,7 @@
 	<Button item="ADLW_AlwaysDepotCheckbox">
 		<ScreenID>ADLW_AlwaysDepotCheckbox</ScreenID>
 		<Location>
-			<X>234</X>
+			<X>228</X>
 			<Y>2</Y>
 		</Location>
 		<Size>
@@ -485,7 +485,7 @@
 	<Button item="ADLW_AutoShowWindowCheckbox">
 		<ScreenID>ADLW_AutoShowWindowCheckbox</ScreenID>
 		<Location>
-			<X>330</X>
+			<X>406</X>
 			<Y>2</Y>
 		</Location>
 		<Size>
@@ -496,6 +496,30 @@
 		<Text>Auto-show</Text>
 		<Font>2</Font>
 		<TooltipReference>Toggles whether loot window is shown when an unfiltered loot item is available.</TooltipReference>
+		<Template>BDT_CheckboxWithText</Template>
+		<DecalSize>
+			<CX>16</CX>
+			<CY>16</CY>
+		</DecalSize>
+		<TextAlignCenter>false</TextAlignCenter>
+		<TextAlignVCenter>false</TextAlignVCenter>
+		<TextOffsetX>18</TextOffsetX>
+		<TextOffsetY>1</TextOffsetY>
+	</Button>
+	<Button item="ADLW_AutoCollectionsCheckbox">
+		<ScreenID>ADLW_AutoCollectionsCheckbox</ScreenID>
+		<Location>
+			<X>321</X>
+			<Y>2</Y>
+		</Location>
+		<Size>
+			<CX>100</CX>
+			<CY>16</CY>
+		</Size>
+		<Style_Checkbox>true</Style_Checkbox>
+		<Text>Auto-collect</Text>
+		<Font>2</Font>
+		<TooltipReference>Toggles whether items are auto-looted into their empty Collections slot. Items tagged Auto Merge are merged into an already collected item.</TooltipReference>
 		<Template>BDT_CheckboxWithText</Template>
 		<DecalSize>
 			<CX>16</CX>
@@ -530,6 +554,7 @@
 		<Pieces>ADLW_AutoStackCheckbox</Pieces>
 		<Pieces>ADLW_AutoDepotCheckbox</Pieces>
 		<Pieces>ADLW_AlwaysDepotCheckbox</Pieces>
+		<Pieces>ADLW_AutoCollectionsCheckbox</Pieces>
 		<Pieces>ADLW_AutoShowWindowCheckbox</Pieces>
 	</Screen>
 

@@ -4667,6 +4667,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- FAR CLIP PLANE SLIDER -->
 		<Slider item="ODP_ClipPlaneSlider">
 			<ScreenID>ODP_ClipPlaneSlider</ScreenID>
+			<TooltipReference>How far the world is drawn. Lower can improve performance. Spell effects only change at the lowest settings.</TooltipReference>
 			<Location>
 				<X>0</X>
 				<Y>0</Y>
@@ -4786,6 +4787,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- SPELL PARTICLES CLIP PLANE COMBOBOX-->
 		<Label item="ODP_SpellParticlesNearClipLabel">
 			<ScreenID>ODP_SpellParticlesNearClipLabel</ScreenID>
+			<TooltipReference>Hides spell effects right in front of the camera. Farther hides more. Mostly seen in first person.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>10</Y>
@@ -4801,6 +4803,7 @@ TEMPLATES FOR ELEMENTS
 		</Label>
 		<Combobox item="ODP_SpellParticlesNearClipCombobox">
 			<ScreenID>ODP_SpellParticlesNearClipCombobox</ScreenID>
+			<TooltipReference>Hides spell effects right in front of the camera. Farther hides more. Mostly seen in first person.</TooltipReference>
 			<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 			<Location>
 				<X>75</X>
@@ -4821,6 +4824,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- SPELL PARTICLES DENSITY COMBOBOX-->
 		<Label item="ODP_SpellParticlesDensityLabel">
 			<ScreenID>ODP_SpellParticlesDensityLabel</ScreenID>
+			<TooltipReference>How many particles spell effects use. Off hides spell particles.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>40</Y>
@@ -4836,6 +4840,7 @@ TEMPLATES FOR ELEMENTS
 		</Label>
 		<Combobox item="ODP_SpellParticlesDensityCombobox">
 			<ScreenID>ODP_SpellParticlesDensityCombobox</ScreenID>
+			<TooltipReference>How many particles spell effects use. Off hides spell particles.</TooltipReference>
 			<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 			<Location>
 				<X>75</X>
@@ -4856,6 +4861,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- SPELL PARTICLES FILTER COMBOBOX-->
 		<Label item="ODP_SpellParticlesFilterLabel">
 			<ScreenID>ODP_SpellParticlesFilterLabel</ScreenID>
+			<TooltipReference>Whose spell effects you see: yours, your group's, your raid's or all players', with or without NPCs.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>70</Y>
@@ -4871,6 +4877,7 @@ TEMPLATES FOR ELEMENTS
 		</Label>
 		<Combobox item="ODP_SpellParticlesFilterCombobox">
 			<ScreenID>ODP_SpellParticlesFilterCombobox</ScreenID>
+			<TooltipReference>Whose spell effects you see: yours, your group's, your raid's or all players', with or without NPCs.</TooltipReference>
 			<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 			<Location>
 				<X>75</X>
@@ -4895,6 +4902,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- SPELL PARTICLES OPACITY SLIDER -->
 		<Slider item="ODP_SpellParticlesOpacitySlider">
 			<ScreenID>ODP_SpellParticlesOpacitySlider</ScreenID>
+			<TooltipReference>How solid spell effects look. Lower is more see-through.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>100</Y>
@@ -4909,6 +4917,7 @@ TEMPLATES FOR ELEMENTS
 		</Slider>
 		<Button item="ODP_SpellParticlesFilterSongs">
 			<ScreenID>ODP_SpellParticlesFilterSongs</ScreenID>
+			<TooltipReference>Hides the effects of beneficial bard songs.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>140</Y>
@@ -4954,6 +4963,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- ENV PARTICLES CLIP PLANE COMBOBOX -->
 		<Label item="ODP_EnvironmentParticlesNearClipLabel">
 			<ScreenID>ODP_EnvironmentParticlesNearClipLabel</ScreenID>
+			<TooltipReference>Hides zone effects such as fire and smoke right in front of the camera. Farther hides more.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>10</Y>
@@ -4969,6 +4979,7 @@ TEMPLATES FOR ELEMENTS
 		</Label>
 		<Combobox item="ODP_EnvironmentParticlesNearClipCombobox">
 			<ScreenID>ODP_EnvironmentParticlesNearClipCombobox</ScreenID>
+			<TooltipReference>Hides zone effects such as fire and smoke right in front of the camera. Farther hides more.</TooltipReference>
 			<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 			<Location>
 				<X>75</X>
@@ -4989,6 +5000,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- ENV PARTICLES DENSITY COMBOBOX -->	
 		<Label item="ODP_EnvironmentParticlesDensityLabel">
 			<ScreenID>ODP_EnvironmentParticlesDensityLabel</ScreenID>
+			<TooltipReference>How many particles zone effects use. Off hides zone particles.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>40</Y>
@@ -5004,6 +5016,7 @@ TEMPLATES FOR ELEMENTS
 		</Label>
 		<Combobox item="ODP_EnvironmentParticlesDensityCombobox">
 			<ScreenID>ODP_EnvironmentParticlesDensityCombobox</ScreenID>
+			<TooltipReference>How many particles zone effects use. Off hides zone particles.</TooltipReference>
 			<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 			<Location>
 				<X>75</X>
@@ -5024,6 +5037,7 @@ TEMPLATES FOR ELEMENTS
 		<!-- ENV PARTICLES OPACITY SLIDER -->		
 		<Slider item="ODP_EnvironmentParticlesOpacitySlider">
 			<ScreenID>ODP_EnvironmentParticlesOpacitySlider</ScreenID>
+			<TooltipReference>How solid zone effects look. Lower is more see-through.</TooltipReference>
 			<Location>
 				<X>10</X>
 				<Y>100</Y>

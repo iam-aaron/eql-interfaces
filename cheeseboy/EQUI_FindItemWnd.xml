@@ -150,11 +150,29 @@
 		<Button>BDT_Combo</Button>
 		<Style_Border>true</Style_Border>
 	</Combobox>
+	<Button item="FIW_EquippableCheckbox">
+		<ScreenID>FIW_EquippableCheckbox</ScreenID>
+		<TooltipReference>List only items your character can equip with any of its classes (also checks race, deity and level).</TooltipReference>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>250</TopAnchorOffset>
+		<BottomAnchorOffset>268</BottomAnchorOffset>
+		<LeftAnchorOffset>5</LeftAnchorOffset>
+		<RightAnchorOffset>135</RightAnchorOffset>
+		<Style_Checkbox>true</Style_Checkbox>
+		<Text>Equippable</Text>
+		<Template>BDT_CheckboxWithText</Template>
+		<DecalSize>
+			<CX>16</CX>
+			<CY>16</CY>
+		</DecalSize>
+		<TextAlignCenter>false</TextAlignCenter>
+		<TextOffsetX>20</TextOffsetX>
+	</Button>
 	<Label item="FIW_ItemTypeLabel">
 		<ScreenID>FIW_ItemTypeLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>252</TopAnchorOffset>
-		<BottomAnchorOffset>266</BottomAnchorOffset>
+		<TopAnchorOffset>274</TopAnchorOffset>
+		<BottomAnchorOffset>288</BottomAnchorOffset>
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 		<Text>Select By Type</Text>
@@ -167,8 +185,8 @@
 		<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 		<TooltipReference>List all items of this type.</TooltipReference>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>267</TopAnchorOffset>
-		<BottomAnchorOffset>287</BottomAnchorOffset>
+		<TopAnchorOffset>289</TopAnchorOffset>
+		<BottomAnchorOffset>309</BottomAnchorOffset>
 		<LeftAnchorOffset>2</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 		<ListHeight>80</ListHeight>
@@ -178,8 +196,8 @@
 	<Label item="FIW_ItemPrestigeLabel">
 		<ScreenID>FIW_ItemPrestigeLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>294</TopAnchorOffset>
-		<BottomAnchorOffset>309</BottomAnchorOffset>
+		<TopAnchorOffset>316</TopAnchorOffset>
+		<BottomAnchorOffset>331</BottomAnchorOffset>
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 		<Text>Select By Prestige</Text>
@@ -192,8 +210,8 @@
 		<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 		<TooltipReference>Filter based on item Prestige status.</TooltipReference>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>309</TopAnchorOffset>
-		<BottomAnchorOffset>329</BottomAnchorOffset>
+		<TopAnchorOffset>331</TopAnchorOffset>
+		<BottomAnchorOffset>351</BottomAnchorOffset>
 		<LeftAnchorOffset>2</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 		<ListHeight>80</ListHeight>
@@ -203,8 +221,8 @@
 	<Label item="FIW_ItemAugmentLabel">
 		<ScreenID>FIW_ItemAugmentLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>336</TopAnchorOffset>
-		<BottomAnchorOffset>351</BottomAnchorOffset>
+		<TopAnchorOffset>358</TopAnchorOffset>
+		<BottomAnchorOffset>373</BottomAnchorOffset>
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 		<Text>Select By Augment Slot</Text>
@@ -218,8 +236,8 @@
 		<TooltipReference>Filter based on item augment slot.</TooltipReference>
 		<AutoStretchList>true</AutoStretchList>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>351</TopAnchorOffset>
-		<BottomAnchorOffset>371</BottomAnchorOffset>
+		<TopAnchorOffset>373</TopAnchorOffset>
+		<BottomAnchorOffset>393</BottomAnchorOffset>
 		<LeftAnchorOffset>2</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 		<ListHeight>80</ListHeight>
@@ -229,8 +247,8 @@
 	<Label item="FIW_MaxLevelLabel">
 		<ScreenID>FIW_MaxLevelLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>378</TopAnchorOffset>
-		<BottomAnchorOffset>393</BottomAnchorOffset>
+		<TopAnchorOffset>400</TopAnchorOffset>
+		<BottomAnchorOffset>415</BottomAnchorOffset>
 		<LeftAnchorOffset>75</LeftAnchorOffset>
 		<RightAnchorOffset>137</RightAnchorOffset>
 		<Text>Max Level</Text>
@@ -241,8 +259,8 @@
 	<Label item="FIW_MinLevelLabel">
 		<ScreenID>FIW_MinLevelLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>378</TopAnchorOffset>
-		<BottomAnchorOffset>393</BottomAnchorOffset>
+		<TopAnchorOffset>400</TopAnchorOffset>
+		<BottomAnchorOffset>415</BottomAnchorOffset>
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>67</RightAnchorOffset>
 		<Text>Min Level</Text>
@@ -256,8 +274,8 @@
 		<TooltipReference>Enter a level for which items having a recommended or required level above it should not show.</TooltipReference>
 		<Style_Border>true</Style_Border>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>393</TopAnchorOffset>
-		<BottomAnchorOffset>413</BottomAnchorOffset>
+		<TopAnchorOffset>415</TopAnchorOffset>
+		<BottomAnchorOffset>435</BottomAnchorOffset>
 		<LeftAnchorOffset>72</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 	</Editbox>
@@ -267,8 +285,8 @@
 		<TooltipReference>Enter a level for which items having a recommended or required level below it should not show.</TooltipReference>
 		<Style_Border>true</Style_Border>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>393</TopAnchorOffset>
-		<BottomAnchorOffset>413</BottomAnchorOffset>
+		<TopAnchorOffset>415</TopAnchorOffset>
+		<BottomAnchorOffset>435</BottomAnchorOffset>
 		<LeftAnchorOffset>2</LeftAnchorOffset>
 		<RightAnchorOffset>69</RightAnchorOffset>
 	</Editbox>
@@ -484,7 +502,7 @@
 			<CX>700</CX>
 			<CY>600</CY>
 		</Size>
-		<MinVSize>437</MinVSize>
+		<MinVSize>459</MinVSize>
 		<MinHSize>645</MinHSize>
 		<KeepOnScreen>true</KeepOnScreen>
 		<KeepOnScreenOffset>
@@ -501,6 +519,7 @@
 		<Style_Sizable>true</Style_Sizable>
 		<Pieces>FIW_ClassSlotCombobox</Pieces>
 		<Pieces>FIW_ClassSlotLabel</Pieces>
+		<Pieces>FIW_EquippableCheckbox</Pieces>
 		<Pieces>FIW_DragonHoardLabel</Pieces>
 		<Pieces>FIW_ItemAugmentCombobox</Pieces>
 		<Pieces>FIW_ItemAugmentLabel</Pieces>

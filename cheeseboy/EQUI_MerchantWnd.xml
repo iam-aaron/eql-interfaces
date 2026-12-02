@@ -701,6 +701,256 @@
 		<Pieces>MW_Clear_Note_Button</Pieces>		
 	</Page>
 
+	<!-- Auction House tab. The list, price and duration are MW_AuctionPage pieces. The List, Update and Cancel buttons sit beside
+	     the Selected Item box, where Send, Retrieve All and Retrieve are on the Parcels tab, and the code shows and hides them. -->
+	<Label item="MW_AuctionSlotsLabel">
+		<ScreenID>MW_AuctionSlotsLabel</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location>
+			<X>5</X>
+			<Y>5</Y>
+		</Location>
+		<Size>
+			<CX>260</CX>
+			<CY>14</CY>
+		</Size>
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>0</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+	</Label>
+
+	<Listbox item = "MW_AuctionList">
+		<ScreenID>MW_AuctionList</ScreenID>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>2</RightAnchorOffset>
+		<BottomAnchorOffset>40</BottomAnchorOffset>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+		<Columns>
+			<Width>24</Width>
+			<Heading></Heading>
+		</Columns>
+		<Columns>
+			<Width>130</Width>
+			<Heading>Item Name</Heading>
+		</Columns>
+		<Columns>
+			<Width>30</Width>
+			<Heading>Qty</Heading>
+		</Columns>
+		<Columns>
+			<Width>70</Width>
+			<Heading>Price (pp)</Heading>
+		</Columns>
+		<Columns>
+			<Width>70</Width>
+			<Heading>Time Left</Heading>
+		</Columns>
+		<Columns>
+			<Width>90</Width>
+			<Heading>Listed As</Heading>
+		</Columns>
+	</Listbox>
+
+	<Label item ="MW_AuctionPriceLabel">
+		<ScreenID>MW_AuctionPriceLabel</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<TopAnchorOffset>36</TopAnchorOffset>
+		<RightAnchorOffset>62</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<Text>Price (pp):</Text>
+	</Label>
+
+	<Editbox item="MW_AuctionPriceEdit">
+		<ScreenID>MW_AuctionPriceEdit</ScreenID>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>64</LeftAnchorOffset>
+		<TopAnchorOffset>37</TopAnchorOffset>
+		<RightAnchorOffset>144</RightAnchorOffset>
+		<BottomAnchorOffset>19</BottomAnchorOffset>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Price for each item, in whole platinum.</TooltipReference>
+		<Style_Border>true</Style_Border>
+	</Editbox>
+
+	<Label item ="MW_AuctionDurationLabel">
+		<ScreenID>MW_AuctionDurationLabel</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>150</LeftAnchorOffset>
+		<TopAnchorOffset>36</TopAnchorOffset>
+		<RightAnchorOffset>200</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<Text>List for:</Text>
+	</Label>
+
+	<Combobox item="MW_AuctionDurationCombo">
+		<ScreenID>MW_AuctionDurationCombo</ScreenID>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>202</LeftAnchorOffset>
+		<TopAnchorOffset>37</TopAnchorOffset>
+		<RightAnchorOffset>292</RightAnchorOffset>
+		<BottomAnchorOffset>19</BottomAnchorOffset>
+		<TooltipReference>How long the listing stays up before the item is returned to your parcels.</TooltipReference>
+		<ListHeight>64</ListHeight>
+		<Button>BDT_Combo</Button>
+		<Style_Border>true</Style_Border>
+	</Combobox>
+
+	<Button item = "MW_AuctionListButton">
+		<ScreenID>MW_AuctionListButton</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<TopAnchorOffset>36</TopAnchorOffset>
+		<RightAnchorOffset>74</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>List the selected inventory item at this price</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>List Item</Text>
+		<Template>BDT_Normal</Template>
+	</Button>
+
+	<Button item = "MW_AuctionUpdateButton">
+		<ScreenID>MW_AuctionUpdateButton</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<TopAnchorOffset>36</TopAnchorOffset>
+		<RightAnchorOffset>74</RightAnchorOffset>
+		<BottomAnchorOffset>19</BottomAnchorOffset>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Change the selected listing's price to the one in the Price box</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Update</Text>
+		<Template>BDT_Normal</Template>
+	</Button>
+
+	<Button item = "MW_AuctionCancelButton">
+		<ScreenID>MW_AuctionCancelButton</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<TopAnchorOffset>19</TopAnchorOffset>
+		<RightAnchorOffset>74</RightAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Take the selected listing down; the item goes to your parcels</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Cancel</Text>
+		<Template>BDT_Normal</Template>
+	</Button>
+
+	<!-- Left of Inspect, where Search is on the Purchase tab, and the same height as Inspect. Styled like the Storage tab's Buy Slots. -->
+	<Button item = "MW_AuctionBuySlotsButton">
+		<ScreenID>MW_AuctionBuySlotsButton</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>24</TopAnchorOffset>
+		<BottomAnchorOffset>44</BottomAnchorOffset>
+		<LeftAnchorOffset>214</LeftAnchorOffset>
+		<RightAnchorOffset>146</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Transparent>false</Style_Transparent>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Buy Slots</Text>
+		<TextColor>
+			<R>255</R>
+			<G>233</G>
+			<B>129</B>
+		</TextColor>
+		<BackgroundTextureTint>
+			<R>0</R>
+			<G>255</G>
+			<B>0</B>
+		</BackgroundTextureTint>
+		<Template>BDT_Normal</Template>
+		<TooltipReference>Click here to go to the Marketplace to purchase additional Auction House slots.</TooltipReference>
+	</Button>
+
+	<Label item ="MW_AuctionPreviewLabel">
+		<ScreenID>MW_AuctionPreviewLabel</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<TopAnchorOffset>16</TopAnchorOffset>
+		<RightAnchorOffset>2</RightAnchorOffset>
+		<BottomAnchorOffset>1</BottomAnchorOffset>
+		<Text></Text>
+		<NoWrap>true</NoWrap>
+	</Label>
+
+	<Page item = "MW_AuctionPage">
+		<ScreenID>MW_AuctionPage</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<!-- Pages are sized and positioned by their parent tab -->
+		<TabText>Auction House</TabText>
+		<TabTextActiveColor>
+			<R>255</R>
+			<G>255</G>
+			<B>0</B>
+		</TabTextActiveColor>
+		<Style_Sizable>true</Style_Sizable>
+		<Pieces>MW_AuctionSlotsLabel</Pieces>
+		<Pieces>MW_AuctionList</Pieces>
+		<Pieces>MW_AuctionPriceLabel</Pieces>
+		<Pieces>MW_AuctionPriceEdit</Pieces>
+		<Pieces>MW_AuctionDurationLabel</Pieces>
+		<Pieces>MW_AuctionDurationCombo</Pieces>
+		<Pieces>MW_AuctionPreviewLabel</Pieces>
+	</Page>
+
 	<TabBox item = "MW_MerchantSubwindows">
 		<ScreenID>MW_MerchantSubwindows</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -717,6 +967,7 @@
 		<Pages>MW_PurchasePage</Pages>
 		<Pages>MW_RecoveryPage</Pages>
 		<Pages>MW_MailPage</Pages>
+		<Pages>MW_AuctionPage</Pages>
 	</TabBox>
 
 	<Screen item = "MerchantWnd">
@@ -762,6 +1013,10 @@
 		<Pieces>MW_ButtonTemplate</Pieces>
 		<Pieces>MW_MerchantSubwindows</Pieces>
 		<Pieces>MW_Send_Button</Pieces>		
+		<Pieces>MW_AuctionListButton</Pieces>
+		<Pieces>MW_AuctionUpdateButton</Pieces>
+		<Pieces>MW_AuctionCancelButton</Pieces>
+		<Pieces>MW_AuctionBuySlotsButton</Pieces>
 		<Pieces>MW_Inspect_Button</Pieces>
 		<Pieces>MW_Preview_Button</Pieces>
 		<Pieces>MW_ItemNameInput</Pieces>

@@ -5,7 +5,8 @@
 		<ScreenID>BZR_SearchResultLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>150</LeftAnchorOffset>
-		<RightAnchorOffset>240</RightAnchorOffset>
+		<RightAnchorOffset>112</RightAnchorOffset>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<TopAnchorOffset>5</TopAnchorOffset>
 		<BottomAnchorOffset>20</BottomAnchorOffset>
 		<Text>Search Results</Text>
@@ -15,8 +16,10 @@
 		<ScreenID>BZR_RequestItemButton</ScreenID>
 		<TooltipReference>Press to inspect the selected item.</TooltipReference>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>247</LeftAnchorOffset>
-		<RightAnchorOffset>297</RightAnchorOffset>
+		<LeftAnchorOffset>107</LeftAnchorOffset>
+		<RightAnchorOffset>57</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<TopAnchorOffset>1</TopAnchorOffset>
 		<BottomAnchorOffset>18</BottomAnchorOffset>
 		<Text>Inspect</Text>
@@ -26,8 +29,10 @@
 		<ScreenID>BZR_RequestPreviewButton</ScreenID>
 		<TooltipReference>Press to preview the selected item.</TooltipReference>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>298</LeftAnchorOffset>
-		<RightAnchorOffset>348</RightAnchorOffset>
+		<LeftAnchorOffset>55</LeftAnchorOffset>
+		<RightAnchorOffset>5</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<TopAnchorOffset>1</TopAnchorOffset>
 		<BottomAnchorOffset>18</BottomAnchorOffset>
 		<Text>Preview</Text>
@@ -36,7 +41,7 @@
 	<Listbox item="BZR_ItemList">
 		<ScreenID>BZR_ItemList</ScreenID>
 		<DrawTemplate>WDT_Inner</DrawTemplate>
-		<TooltipReference>Right click an item to inspect the item. Right click on the player name to locate them.</TooltipReference>
+		<TooltipReference>Right click an item to inspect it, or hold Alt and right click to preview it. Exalt counts the item's exaltations: white is its own defaults, green includes others, red means a default is missing.</TooltipReference>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>145</LeftAnchorOffset>
 		<TopAnchorOffset>20</TopAnchorOffset>
@@ -51,39 +56,35 @@
 			<Heading></Heading>
 		</Columns>
 		<Columns>
-			<Width>125</Width>
+			<Width>145</Width>
 			<Heading>Item Name</Heading>
 		</Columns>
-    <Columns>
-      <Width>40</Width>
-      <Heading>Qty</Heading>
-    </Columns>
 		<Columns>
-			<Width>72</Width>
+			<Width>40</Width>
+			<Heading>Exalt</Heading>
+		</Columns>
+		<Columns>
+			<Width>40</Width>
+			<Heading>Qty</Heading>
+		</Columns>
+		<Columns>
+			<Width>90</Width>
 			<Header>Header_PlatCoin</Header>
 		</Columns>
 		<Columns>
-			<Width>24</Width>
-			<Header>Header_GoldCoin</Header>
-		</Columns>
-		<Columns>
-			<Width>24</Width>
-			<Header>Header_SilvCoin</Header>
-		</Columns>
-		<Columns>
-			<Width>24</Width>
-			<Header>Header_CoppCoin</Header>
+			<Width>8</Width>
+			<Heading></Heading>
 		</Columns>
 		<Columns>
 			<Width>80</Width>
-			<Heading>Trader</Heading>
+			<Heading>Seller</Heading>
 		</Columns>
 		<Columns>
 			<Width>30</Width>
 			<Heading></Heading>
 		</Columns>
 		<Columns>
-			<Width>80</Width>
+			<Width>60</Width>
 			<Heading>Stat</Heading>
 		</Columns>
 	</Listbox>
@@ -103,7 +104,7 @@
 	</Button>
 	<Button item="BZR_WelcomeButton">
 		<ScreenID>BZR_WelcomeButton</ScreenID>
-		<TooltipReference>Press to get the current number of traders and items for sale.</TooltipReference>
+		<TooltipReference>Press to get the current number of sellers and items for sale.</TooltipReference>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>145</LeftAnchorOffset>
 		<TopAnchorOffset>24</TopAnchorOffset>
@@ -112,55 +113,6 @@
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<Text>Welcome</Text>
-		<Template>BDT_Normal</Template>
-		<!--<SoundPressed/>-->
-		<!--<SoundUp/>-->
-		<!--<SoundFlyby/>-->
-	</Button>
-	<Button item="BZR_UpdatePlayerButton">
-		<ScreenID>BZR_UpdatePlayerButton</ScreenID>
-		<TooltipReference>Press this button when enabled to update the trader search drop down list.</TooltipReference>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>220</LeftAnchorOffset>
-		<TopAnchorOffset>24</TopAnchorOffset>
-		<RightAnchorOffset>315</RightAnchorOffset>
-		<BottomAnchorOffset>4</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<Text>Update Traders</Text>
-		<Template>BDT_Normal</Template>
-		<!--<SoundPressed/>-->
-		<!--<SoundUp/>-->
-		<!--<SoundFlyby/>-->
-	</Button>
-	<Button item="BZR_FindTraderButton">
-		<ScreenID>BZR_FindTraderButton</ScreenID>
-		<TooltipReference>Create a path from you to the selected trader.</TooltipReference>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>320</LeftAnchorOffset>
-		<TopAnchorOffset>24</TopAnchorOffset>
-		<RightAnchorOffset>395</RightAnchorOffset>
-		<BottomAnchorOffset>4</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<Text>Find Trader</Text>
-		<Template>BDT_Normal</Template>
-		<!--<SoundPressed/>-->
-		<!--<SoundUp/>-->
-		<!--<SoundFlyby/>-->
-	</Button>
-	<Button item="BZR_HideTradersButton">
-		<ScreenID>BZR_HideTradersButton</ScreenID>
-		<TooltipReference>Hides all traders (makes them invisible to you).</TooltipReference>
-		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>400</LeftAnchorOffset>
-		<TopAnchorOffset>24</TopAnchorOffset>
-		<RightAnchorOffset>500</RightAnchorOffset>
-		<BottomAnchorOffset>4</BottomAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
-		<Style_Checkbox>true</Style_Checkbox>
-		<Text>Hide All Traders</Text>
 		<Template>BDT_Normal</Template>
 		<!--<SoundPressed/>-->
 		<!--<SoundUp/>-->
@@ -178,7 +130,7 @@
     <LeftAnchorToLeft>true</LeftAnchorToLeft>
     <RightAnchorToLeft>true</RightAnchorToLeft>
 		<Text>Find Items</Text>
-    <TooltipReference>Search the Bazaar for a list of items that match your search criteria.</TooltipReference>
+    <TooltipReference>Search the Auction House for items that match your search criteria.</TooltipReference>
 		<Template>BDT_Normal</Template>
 		<!--<SoundPressed/>-->
 		<!--<SoundUp/>-->
@@ -207,31 +159,29 @@
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
 	</Editbox>
-	<Label item="BZR_PlayersLabel">
-		<ScreenID>BZR_PlayersLabel</ScreenID>
+	<Label item="BZR_SellerNameLabel">
+		<ScreenID>BZR_SellerNameLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
 		<TopAnchorOffset>42</TopAnchorOffset>
 		<BottomAnchorOffset>57</BottomAnchorOffset>
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
-		<Text>Traders</Text>
+		<Text>Seller</Text>
 		<NoWrap>true</NoWrap>
 		<AlignCenter>false</AlignCenter>
 		<AlignRight>false</AlignRight>
 	</Label>
-	<Combobox item="BZR_PlayersCombobox">
-		<ScreenID>BZR_PlayersCombobox</ScreenID>
-		<DrawTemplate>WDT_InnerSolid</DrawTemplate>
-		<TooltipReference>List all items for sale by selected player.</TooltipReference>
+	<Editbox item="BZR_SellerNameInput">
+		<ScreenID>BZR_SellerNameInput</ScreenID>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<TooltipReference>Search by part of a seller's name.</TooltipReference>
+		<Style_Border>true</Style_Border>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>57</TopAnchorOffset>
-		<BottomAnchorOffset>82</BottomAnchorOffset>
+		<TopAnchorOffset>59</TopAnchorOffset>
+		<BottomAnchorOffset>79</BottomAnchorOffset>
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
-		<ListHeight>80</ListHeight>
-		<Button>BDT_Combo</Button>
-		<Style_Border>true</Style_Border>
-	</Combobox>
+	</Editbox>
 	<Label item="BZR_ItemSlotLabel">
 		<ScreenID>BZR_ItemSlotLabel</ScreenID>
 		<AutoStretch>true</AutoStretch>
@@ -457,7 +407,7 @@
 		<BottomAnchorOffset>397</BottomAnchorOffset>
 		<LeftAnchorOffset>5</LeftAnchorOffset>
 		<RightAnchorOffset>135</RightAnchorOffset>
-		<Text>Max Results Per Trader</Text>
+		<Text>Max Results Per Seller</Text>
 		<NoWrap>true</NoWrap>
 		<AlignCenter>false</AlignCenter>
 		<AlignRight>false</AlignRight>
@@ -465,7 +415,7 @@
 	<Editbox item="BZR_MaxResultsPerTraderInput">
 		<ScreenID>BZR_MaxResultsPerTraderInput</ScreenID>
 		<DrawTemplate>WDT_Inner</DrawTemplate>
-		<TooltipReference>How many results in a search can belong to a single trader.</TooltipReference>
+		<TooltipReference>How many results in a search can belong to a single seller. Not used when searching by seller.</TooltipReference>
 		<AutoStretch>true</AutoStretch>
 		<TopAnchorOffset>400</TopAnchorOffset>
 		<BottomAnchorOffset>420</BottomAnchorOffset>
@@ -549,7 +499,7 @@
 		</Size>
 		<MinVSize>535</MinVSize>
 		<MinHSize>503</MinHSize>
-		<Text>Bazaar Search Window</Text>
+		<Text>Auction House</Text>
 		<Style_Transparent>false</Style_Transparent>
 		<!--<TooltipReference/>-->
 		<DrawTemplate>WDT_Def</DrawTemplate>
@@ -571,7 +521,7 @@
 		<Pieces>BZR_MaxResultsPerTraderInput</Pieces>
 		<Pieces>BZR_QueryButton</Pieces>
 		<Pieces>BZR_ItemNameLabel</Pieces>
-		<Pieces>BZR_PlayersLabel</Pieces>
+		<Pieces>BZR_SellerNameLabel</Pieces>
 		<Pieces>BZR_ItemSlotLabel</Pieces>
 		<Pieces>BZR_StatSlotLabel</Pieces>
 		<Pieces>BZR_RaceSlotLabel</Pieces>
@@ -582,15 +532,12 @@
 		<Pieces>BZR_RaceSlotCombobox</Pieces>
 		<Pieces>BZR_StatSlotCombobox</Pieces>
 		<Pieces>BZR_ItemSlotCombobox</Pieces>
-		<Pieces>BZR_PlayersCombobox</Pieces>
+		<Pieces>BZR_SellerNameInput</Pieces>
 		<Pieces>BZR_ItemList</Pieces>
 		<Pieces>BZR_SearchResultLabel</Pieces>
 		<Pieces>BZR_WelcomeButton</Pieces>
-		<Pieces>BZR_UpdatePlayerButton</Pieces>
 		<Pieces>BZR_RequestItemButton</Pieces>
 		<Pieces>BZR_RequestPreviewButton</Pieces>
-		<Pieces>BZR_FindTraderButton</Pieces>
-		<Pieces>BZR_HideTradersButton</Pieces>
 		<Pieces>BZR_Default</Pieces>
 		<Pieces>BZR_BuyButton</Pieces>
     <Pieces>BZR_ItemPrestigeLabel</Pieces>

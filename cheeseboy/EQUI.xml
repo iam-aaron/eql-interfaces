@@ -218,6 +218,7 @@
 	<Include>EQUI_RaidRequestWnd.xml</Include>
 	<Include>EQUI_PersonalInstanceWnd.xml</Include>
 	<Include>EQUI_StanceWnd.xml</Include>
+	<Include>EQUI_CollectionsWnd.xml</Include>
   </Composite>
 
   <Schema xmlns = "EverQuestData" xmlns:dt = "EverQuestDataTypes"/>

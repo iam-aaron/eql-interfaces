@@ -1289,6 +1289,138 @@ WDT_RoundedNoTitle for windows that require a border (titlebar and background op
 			<OverlapBottom>0</OverlapBottom>
 		</Titlebar>
 	</WindowDrawTemplate>
+
+	<!-- WDT_RoundedTransparentNoArrow without a title bar: a full rounded top edge instead of the 1 px edge meant to sit under a title bar,
+	     so the top border is as wide as the others and can be grabbed to resize (pet window, EQNS-7628) -->
+	<WindowDrawTemplate item="WDT_RoundedNoTitleTransparentNoArrow">
+		<Background>wnd_bg_light_rock.tga</Background>
+		<VSBTemplate>
+			<UpButton>
+				<Normal>A_VSBUpNormal</Normal>
+				<Pressed>A_VSBUpPressed</Pressed>
+				<Flyby>A_VSBUpFlyby</Flyby>
+				<Disabled>A_VSBUpDisabled</Disabled>
+				<PressedFlyby>A_VSBUpPressedFlyby</PressedFlyby>
+			</UpButton>
+			<DownButton>
+				<Normal>A_VSBDownNormal</Normal>
+				<Pressed>A_VSBDownPressed</Pressed>
+				<Flyby>A_VSBDownFlyby</Flyby>
+				<Disabled>A_VSBDownDisabled</Disabled>
+				<PressedFlyby>A_VSBDownPressedFlyby</PressedFlyby>
+			</DownButton>
+			<Thumb>
+				<Top>A_VSBThumbTop</Top>
+				<Bottom>A_VSBThumbBottom</Bottom>
+				<Middle>A_VSBThumbMiddle</Middle>
+				<OverlapLeft>0</OverlapLeft>
+				<OverlapTop>0</OverlapTop>
+				<OverlapRight>0</OverlapRight>
+				<OverlapBottom>0</OverlapBottom>
+			</Thumb>
+			<MiddleTextureInfo>scrollbar_gutter.tga</MiddleTextureInfo>
+			<MiddleTint>
+				<Alpha>255</Alpha>
+				<R>128</R>
+				<G>128</G>
+				<B>128</B>
+			</MiddleTint>
+		</VSBTemplate>
+		<HSBTemplate>
+			<UpButton>
+				<Normal>A_HSBLeftNormal</Normal>
+				<Pressed>A_HSBLeftPressed</Pressed>
+				<Flyby>A_HSBLeftFlyby</Flyby>
+				<Disabled>A_HSBLeftDisabled</Disabled>
+				<PressedFlyby>A_HSBLeftPressedFlyby</PressedFlyby>
+			</UpButton>
+			<DownButton>
+				<Normal>A_HSBRightNormal</Normal>
+				<Pressed>A_HSBRightPressed</Pressed>
+				<Flyby>A_HSBRightFlyby</Flyby>
+				<Disabled>A_HSBRightDisabled</Disabled>
+				<PressedFlyby>A_HSBRightPressedFlyby</PressedFlyby>
+			</DownButton>
+			<Thumb>
+				<Right>A_HSBThumbRight</Right>
+				<Left>A_HSBThumbLeft</Left>
+				<Middle>A_HSBThumbMiddle</Middle>
+				<OverlapLeft>0</OverlapLeft>
+				<OverlapTop>0</OverlapTop>
+				<OverlapRight>0</OverlapRight>
+				<OverlapBottom>0</OverlapBottom>
+			</Thumb>
+			<MiddleTextureInfo>scrollbar_Hgutter.tga</MiddleTextureInfo>
+			<MiddleTint>
+				<Alpha>255</Alpha>
+				<R>128</R>
+				<G>128</G>
+				<B>128</B>
+			</MiddleTint>
+		</HSBTemplate>
+		<CloseBox>
+			<Normal>A_CloseBtnNormal</Normal>
+			<Pressed>A_CloseBtnPressed</Pressed>
+			<Flyby>A_CloseBtnFlyby</Flyby>
+			<Disabled>A_CloseBtnDisabled</Disabled>
+			<PressedFlyby>A_CloseBtnPressedFlyby</PressedFlyby>
+		</CloseBox>
+		<QMarkBox>
+			<Normal>A_QMarkBtnNormal</Normal>
+			<Pressed>A_QMarkBtnPressed</Pressed>
+			<Flyby>A_QMarkBtnFlyby</Flyby>
+			<Disabled>A_QMarkBtnDisabled</Disabled>
+			<PressedFlyby>A_QMarkBtnPressedFlyby</PressedFlyby>
+		</QMarkBox>
+		<MinimizeBox>
+			<Normal>A_MinimizeBtnNormal</Normal>
+			<Pressed>A_MinimizeBtnPressed</Pressed>
+			<Flyby>A_MinimizeBtnFlyby</Flyby>
+			<Disabled>A_MinimizeBtnDisabled</Disabled>
+			<PressedFlyby>A_MinimizeBtnPressedFlyby</PressedFlyby>
+		</MinimizeBox>
+		<MaximizeBox>
+			<Normal>A_MaximizeBtnNormal</Normal>
+			<Pressed>A_MaximizeBtnPressed</Pressed>
+			<Flyby>A_MaximizeBtnFlyby</Flyby>
+			<Disabled>A_MaximizeBtnDisabled</Disabled>
+			<PressedFlyby>A_MaximizeBtnPressedFlyby</PressedFlyby>
+		</MaximizeBox>
+		<TileBox>
+			<Normal>A_TileBtnNormal</Normal>
+			<Pressed>A_TileBtnPressed</Pressed>
+			<Flyby>A_TileBtnFlyby</Flyby>
+			<Disabled>A_TileBtnDisabled</Disabled>
+			<PressedFlyby>A_TileBtnPressedFlyby</PressedFlyby>
+		</TileBox>
+		<Border>
+			<TopLeft>A_RoundedFrameTopLeftTrans</TopLeft>
+			<Top>A_RoundedFrameTopTrans</Top>
+			<TopRight>A_RoundedFrameTopRightTrans</TopRight>
+			<RightTop>A_RoundedFrameRightTopTrans</RightTop>
+			<Right>A_RoundedFrameRightTrans</Right>
+			<RightBottom>A_RoundedFrameRightBottomTransNoArrow</RightBottom>
+			<BottomRight>A_RoundedFrameBottomRightTrans</BottomRight>
+			<Bottom>A_RoundedFrameBottomTrans</Bottom>
+			<BottomLeft>A_RoundedFrameBottomLeftTrans</BottomLeft>
+			<LeftTop>A_RoundedFrameLeftTopTrans</LeftTop>
+			<Left>A_RoundedFrameLeftTrans</Left>
+			<LeftBottom>A_RoundedFrameLeftBottomTrans</LeftBottom>
+			<OverlapLeft>0</OverlapLeft>
+			<OverlapTop>0</OverlapTop>
+			<OverlapRight>0</OverlapRight>
+			<OverlapBottom>0</OverlapBottom>
+		</Border>
+		<Titlebar>
+			<Right>A_RoundedFrameTitleRightTrans</Right>
+			<Left>A_RoundedFrameTitleLeftTrans</Left>
+			<Middle>A_RoundedFrameTitleMiddleTrans</Middle>
+			<OverlapLeft>0</OverlapLeft>
+			<OverlapTop>0</OverlapTop>
+			<OverlapRight>0</OverlapRight>
+			<OverlapBottom>0</OverlapBottom>
+		</Titlebar>
+	</WindowDrawTemplate>
 	<WindowDrawTemplate item="WDT_RoundedTransparentNoArrowTitlebar">
 		<Background>wnd_bg_light_rock.tga</Background>
 		<VSBTemplate>
@@ -4060,6 +4192,15 @@ WDT_RoundedNoTitle for windows that require a border (titlebar and background op
 		<Flyby>A_SmallBtnFlyby</Flyby>
 		<Disabled>A_SmallBtnDisabled</Disabled>
 		<PressedFlyby>A_SmallBtnPressedFlyby</PressedFlyby>
+	</ButtonDrawTemplate>
+	<!-- The pet window's per-pet control toggle: the small button, but light grey when checked (the small button's pressed look is
+	     nearly black, so a checked toggle was hard to tell from an unchecked one) -->
+	<ButtonDrawTemplate item="BDT_PetControlCheck">
+		<Normal>A_SmallBtnNormal</Normal>
+		<Pressed>A_PetControlCheckPressed</Pressed>
+		<Flyby>A_SmallBtnFlyby</Flyby>
+		<Disabled>A_SmallBtnDisabled</Disabled>
+		<PressedFlyby>A_PetControlCheckPressed</PressedFlyby>
 	</ButtonDrawTemplate>
 	<ButtonDrawTemplate item="BDT_BigNormal">
 		<Normal>A_BigBtnNormal</Normal>

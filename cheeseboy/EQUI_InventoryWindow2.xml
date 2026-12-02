@@ -1918,6 +1918,22 @@
 		<Text>Achiev.</Text>
 		<Template>BDT_Normal</Template>
 	</Button>
+	<!-- EQNS-7325: opens the Collections window; the code disables it until the account owns a Collections book. -->
+	<Button item="IW_Collections">
+		<ScreenID>IW_Collections</ScreenID>
+		<Font>3</Font>
+		<RelativePosition>true</RelativePosition>
+		<Location>
+			<X>348</X>
+			<Y>413</Y>
+		</Location>
+		<Size>
+			<CX>68</CX>
+			<CY>19</CY>
+		</Size>
+		<Text>Collect.</Text>
+		<Template>BDT_Normal</Template>
+	</Button>
 	<TileLayoutBox item="IW_Slots">
 		<RelativePosition>true</RelativePosition>
 		<Location>
@@ -2361,6 +2377,7 @@
 		<Pieces>IW_Skills</Pieces>
 		<Pieces>IW_AltAdvBtn</Pieces>
 		<Pieces>IW_Achievements</Pieces>
+		<Pieces>IW_Collections</Pieces>
 		<Pieces>IW_Destroy</Pieces>
 		<Pieces>IW_Name</Pieces>
 		<Pieces>IW_Level</Pieces>
@@ -7027,7 +7044,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>175</X>
-			<Y>14</Y>
+			<Y>34</Y>
 		</Location>
 		<Size>
 			<CX>120</CX>
@@ -7045,7 +7062,7 @@
 		<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 		<Location>
 			<X>245</X>
-			<Y>10</Y>
+			<Y>30</Y>
 		</Location>		
 		<Size>
 			<CX>160</CX>
@@ -7061,7 +7078,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>10</X>
-			<Y>14</Y>
+			<Y>34</Y>
 		</Location>
 		<Size>
 			<CX>112</CX>
@@ -7077,7 +7094,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>60</X>
-			<Y>14</Y>
+			<Y>34</Y>
 		</Location>
 		<Size>
 			<CX>112</CX>
@@ -7092,7 +7109,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>10</X>
-			<Y>28</Y>
+			<Y>48</Y>
 		</Location>
 		<Size>
 			<CX>50</CX>
@@ -7108,7 +7125,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>60</X>
-			<Y>28</Y>
+			<Y>48</Y>
 		</Location>
 		<Size>
 			<CX>25</CX>
@@ -7123,7 +7140,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>10</X>
-			<Y>42</Y>
+			<Y>62</Y>
 		</Location>
 		<Size>
 			<CX>100</CX>
@@ -7139,7 +7156,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>60</X>
-			<Y>42</Y>
+			<Y>62</Y>
 		</Location>
 		<Size>
 			<CX>110</CX>
@@ -8020,7 +8037,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>167</X>
-			<Y>39</Y>
+			<Y>59</Y>
 		</Location>
 		<Size>
 			<CX>85</CX>
@@ -8035,7 +8052,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>300</X>
-			<Y>39</Y>
+			<Y>59</Y>
 		</Location>
 		<Size>
 			<CX>85</CX>
@@ -8126,7 +8143,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>169</X>
-			<Y>58</Y>
+			<Y>78</Y>
 		</Location>
 		<Size>
 			<CX>85</CX>
@@ -8156,7 +8173,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>300</X>
-			<Y>58</Y>
+			<Y>78</Y>
 		</Location>
 		<Size>
 			<CX>85</CX>
@@ -8188,7 +8205,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>0</X>
-			<Y>0</Y>
+			<Y>20</Y>
 		</Location>		
 		<Size>
 			<CX>140</CX>
@@ -8255,7 +8272,7 @@
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>10</RightAnchorOffset>
-		<TopAnchorOffset>10</TopAnchorOffset>
+		<TopAnchorOffset>30</TopAnchorOffset>
 		<BottomAnchorOffset>5</BottomAnchorOffset>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -8268,6 +8285,25 @@
 		<FirstPieceTemplate>true</FirstPieceTemplate>
 	</TileLayoutBox>
 	
+	<!-- Multiple pets: the first pet tab of the pet page and the template for the others (the code clones it per pet). -->
+	<Button item="IWM_PetTab">
+		<ScreenID>IWM_PetTab</ScreenID>
+		<Font>2</Font>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>2</TopAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<RightAnchorOffset>126</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Style_Checkbox>true</Style_Checkbox>
+		<Template>BDT_PetControlCheck</Template>
+		<TooltipReference>Show this pet's information and stats</TooltipReference>
+	</Button>
+
 	<Page item="IW_PetInvPage">
 		<ScreenID>IW_PetInvPage</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -8301,6 +8337,7 @@
 		<Pieces>Screen:IWM_PetStatsScreen</Pieces>
 		<Pieces>IWM_PetIllusionComboBox</Pieces>
 		<Pieces>IWM_PetIllusionLabel</Pieces>
+		<Pieces>IWM_PetTab</Pieces>
 	</Page>
 	<!-- END PET -->
 	

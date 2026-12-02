@@ -5625,7 +5625,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>189</X>
-			<Y>112</Y>
+			<Y>132</Y>
 		</Location>
 		<Size>
 			<CX>120</CX>
@@ -5648,7 +5648,7 @@
 		<DrawTemplate>WDT_InnerSolid</DrawTemplate>
 		<Location>
 			<X>187</X>
-			<Y>130</Y>
+			<Y>150</Y>
 		</Location>		
 		<Size>
 			<CX>160</CX>
@@ -5665,7 +5665,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>8</X>
-			<Y>112</Y>
+			<Y>132</Y>
 		</Location>
 		<Size>
 			<CX>120</CX>
@@ -5685,7 +5685,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>8</X>
-			<Y>128</Y>
+			<Y>148</Y>
 		</Location>
 		<Size>
 			<CX>50</CX>
@@ -5701,7 +5701,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>60</X>
-			<Y>128</Y>
+			<Y>148</Y>
 		</Location>
 		<Size>
 			<CX>112</CX>
@@ -5716,7 +5716,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>8</X>
-			<Y>144</Y>
+			<Y>164</Y>
 		</Location>
 		<Size>
 			<CX>50</CX>
@@ -5732,7 +5732,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>60</X>
-			<Y>144</Y>			
+			<Y>164</Y>			
 		</Location>
 		<Size>
 			<CX>45</CX>
@@ -5747,7 +5747,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>8</X>
-			<Y>160</Y>
+			<Y>180</Y>
 		</Location>
 		<Size>
 			<CX>50</CX>
@@ -5763,7 +5763,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>60</X>
-			<Y>160</Y>
+			<Y>180</Y>
 		</Location>
 		<Size>
 			<CX>200</CX>
@@ -6985,7 +6985,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>8</X>
-			<Y>3</Y>
+			<Y>23</Y>
 		</Location>
 		<Size>
 			<CX>120</CX>
@@ -7081,7 +7081,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>8</X>
-			<Y>22</Y>
+			<Y>42</Y>
 		</Location>
 		<Size>
 			<CX>325</CX>
@@ -7153,7 +7153,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>8</X>
-			<Y>182</Y>
+			<Y>202</Y>
 		</Location>		
 		<Size>
 			<CX>370</CX>
@@ -7162,6 +7162,25 @@
 		<Pieces>TileLayoutBox:IW_PetInv</Pieces>
 	</Screen>
 	
+	<!-- Multiple pets: the first pet tab of the pet page and the template for the others (the code clones it per pet). -->
+	<Button item="IWM_PetTab">
+		<ScreenID>IWM_PetTab</ScreenID>
+		<Font>2</Font>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>2</TopAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<RightAnchorOffset>126</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<Style_Checkbox>true</Style_Checkbox>
+		<Template>BDT_PetControlCheck</Template>
+		<TooltipReference>Show this pet's information and stats</TooltipReference>
+	</Button>
+
 	<Page item="IW_PetInvPage">
 		<ScreenID>IW_PetInvPage</ScreenID>
 		<RelativePosition>true</RelativePosition>
@@ -7192,7 +7211,8 @@
 		<Pieces>IWM_PetSlotLabel</Pieces>
 		<Pieces>IWM_PetInfoLabel</Pieces>
 		<Pieces>IWM_PetIllusionComboBox</Pieces>
-		<Pieces>IWM_PetIllusionLabel</Pieces>		
+		<Pieces>IWM_PetIllusionLabel</Pieces>
+		<Pieces>IWM_PetTab</Pieces>
 	</Page>
 	<!-- END PET -->
 	
@@ -9312,7 +9332,7 @@
 		<AlignRight>true</AlignRight>
 	</Label>
 
-	<! --<Label item="IWP_Race18Label">
+	<!--<Label item="IWP_Race18Label">
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>3</X>
@@ -9870,6 +9890,23 @@
 		<Text>Achiev.</Text>
 		<Template>BDT_Normal</Template>		
 	</Button>		
+	<!-- EQNS-7325: opens the Collections window; the code disables it until the account owns a Collections book. -->
+	<Button item="IW_Collections">
+		<ScreenID>IW_Collections</ScreenID>
+		<Font>2</Font>
+		<RelativePosition>true</RelativePosition>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<TopAnchorOffset>80</TopAnchorOffset>
+		<BottomAnchorOffset>62</BottomAnchorOffset>
+		<RightAnchorOffset>58</RightAnchorOffset>
+		<LeftAnchorOffset>113</LeftAnchorOffset>
+		<AutoStretch>true</AutoStretch>
+		<Text>Collect.</Text>
+		<Template>BDT_Normal</Template>
+	</Button>
 	<!-- END BUTTONS -->
 
 	<!-- Root inventory slots -->
@@ -10364,7 +10401,8 @@
 		<Pieces>IW_Tinting</Pieces>
 		<Pieces>IW_FacePick</Pieces>
 		<Pieces>IW_Skills</Pieces>
-		<Pieces>IW_Achievements</Pieces>		
+		<Pieces>IW_Achievements</Pieces>
+		<Pieces>IW_Collections</Pieces>		
 		<Pieces>TileLayoutBox:IW_Slots</Pieces>
 		<Pieces>IW_Money0</Pieces>
 		<Pieces>IW_Money1</Pieces>
