@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="us-ascii"?>
+﻿<?xml version="1.0" encoding="us-ascii"?>
 <XML ID="EQInterfaceDefinitionLanguage">
 	<Schema xmlns="EverQuestData" xmlns:dt="EverQuestDataTypes" />
 	<Button item="GW_InviteButton">
@@ -99,6 +99,97 @@
 		<Style_Checkbox>false</Style_Checkbox>
 	</Button>	
 	
+<!-- 	Self -->
+	<Gauge item="GW_Gauge0">
+		<ScreenID>Gauge0</ScreenID>
+		<Text>Self</Text>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<RelativePosition>true</RelativePosition>
+		<FillTint>
+			<R>150</R>
+			<G>0</G>
+			<B>0</B>
+		</FillTint>
+		<EQType>1</EQType>
+		<GaugeDrawTemplate>
+			<Fill>A_GaugeFill</Fill>
+			<Background>A_GaugeBackground</Background>
+		</GaugeDrawTemplate>
+		<GaugeOffsetY>15</GaugeOffsetY>
+		<TextOffsetX>19</TextOffsetX>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>25</BottomAnchorOffset>
+		<LeftAnchorOffset>1</LeftAnchorOffset>
+		<RightAnchorOffset>1</RightAnchorOffset>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+	</Gauge>
+	<Label item="GW_HPLabel0">
+		<ScreenID>HPLabel0</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Text>100</Text>
+		<NoWrap>true</NoWrap>
+		<AlignRight>true</AlignRight>
+		<FontShadow>true</FontShadow>
+		<Font>2</Font>
+		<EQType>19</EQType>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>13</TopAnchorOffset>
+		<BottomAnchorOffset>27</BottomAnchorOffset>
+		<LeftAnchorOffset>20</LeftAnchorOffset>
+		<RightAnchorOffset>2</RightAnchorOffset>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Style_Tooltip>false</Style_Tooltip>
+	</Label>
+	<Gauge item="GW_ManaGauge0">
+		<ScreenID>ManaGauge0</ScreenID>
+		<TextOffsetY>-50</TextOffsetY>
+		<GaugeOffsetY>-2</GaugeOffsetY>
+		<RelativePosition>true</RelativePosition>
+		<FillTint>
+			<R>0</R>
+			<G>100</G>
+			<B>200</B>
+		</FillTint>
+		<EQType>2</EQType>
+		<GaugeDrawTemplate>
+			<Fill>A_GaugeFill</Fill>
+			<Background>A_GaugeBackground</Background>
+		</GaugeDrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>26</TopAnchorOffset>
+		<BottomAnchorOffset>28</BottomAnchorOffset>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>1</LeftAnchorOffset>
+		<RightAnchorOffset>1</RightAnchorOffset>
+	</Gauge>
+	<Gauge item="GW_STAGauge0">
+		<ScreenID>STAGauge0</ScreenID>
+		<TextOffsetY>-50</TextOffsetY>
+		<GaugeOffsetY>-2</GaugeOffsetY>
+		<RelativePosition>true</RelativePosition>
+		<FillTint>
+			<R>100</R>
+			<G>100</G>
+			<B>0</B>
+		</FillTint>
+		<EQType>3</EQType>
+		<GaugeDrawTemplate>
+			<Fill>A_GaugeFill</Fill>
+			<Background>A_GaugeBackground</Background>
+		</GaugeDrawTemplate>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>29</TopAnchorOffset>
+		<BottomAnchorOffset>31</BottomAnchorOffset>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>1</LeftAnchorOffset>
+		<RightAnchorOffset>1</RightAnchorOffset>
+	</Gauge>
+
 <!-- 	Group Member 1 -->
 	<Gauge item="GW_Gauge1">
 		<ScreenID>Gauge1</ScreenID>
@@ -121,8 +212,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>0</TopAnchorOffset>
-		<BottomAnchorOffset>25</BottomAnchorOffset>
+		<TopAnchorOffset>42</TopAnchorOffset>
+		<BottomAnchorOffset>67</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -137,8 +228,8 @@
 		<Font>2</Font>
 		<EQType>1401</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>13</TopAnchorOffset>
-		<BottomAnchorOffset>27</BottomAnchorOffset>
+		<TopAnchorOffset>55</TopAnchorOffset>
+		<BottomAnchorOffset>69</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -163,8 +254,8 @@
 			<Background>A_GaugeBackground</Background>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>26</TopAnchorOffset>
-		<BottomAnchorOffset>28</BottomAnchorOffset>
+		<TopAnchorOffset>68</TopAnchorOffset>
+		<BottomAnchorOffset>70</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -185,8 +276,8 @@
 			<Background>A_GaugeBackground</Background>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<BottomAnchorOffset>31</BottomAnchorOffset>
+		<TopAnchorOffset>71</TopAnchorOffset>
+		<BottomAnchorOffset>73</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -206,8 +297,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>32</TopAnchorOffset>
-		<BottomAnchorOffset>34</BottomAnchorOffset>
+		<TopAnchorOffset>74</TopAnchorOffset>
+		<BottomAnchorOffset>76</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -328,8 +419,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>42</TopAnchorOffset>
-		<BottomAnchorOffset>67</BottomAnchorOffset>
+		<TopAnchorOffset>84</TopAnchorOffset>
+		<BottomAnchorOffset>109</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -344,8 +435,8 @@
 		<Font>2</Font>
 		<EQType>1402</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>55</TopAnchorOffset>
-		<BottomAnchorOffset>69</BottomAnchorOffset>
+		<TopAnchorOffset>97</TopAnchorOffset>
+		<BottomAnchorOffset>111</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -370,8 +461,8 @@
 			<Background>A_GaugeBackground</Background>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>68</TopAnchorOffset>
-		<BottomAnchorOffset>70</BottomAnchorOffset>
+		<TopAnchorOffset>110</TopAnchorOffset>
+		<BottomAnchorOffset>112</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -392,8 +483,8 @@
 			<Background>A_GaugeBackground</Background>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>71</TopAnchorOffset>
-		<BottomAnchorOffset>73</BottomAnchorOffset>
+		<TopAnchorOffset>113</TopAnchorOffset>
+		<BottomAnchorOffset>115</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -413,8 +504,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>74</TopAnchorOffset>
-		<BottomAnchorOffset>76</BottomAnchorOffset>
+		<TopAnchorOffset>116</TopAnchorOffset>
+		<BottomAnchorOffset>118</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -535,8 +626,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>84</TopAnchorOffset>
-		<BottomAnchorOffset>109</BottomAnchorOffset>
+		<TopAnchorOffset>126</TopAnchorOffset>
+		<BottomAnchorOffset>151</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -551,8 +642,8 @@
 		<Font>2</Font>
 		<EQType>1403</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>97</TopAnchorOffset>
-		<BottomAnchorOffset>111</BottomAnchorOffset>
+		<TopAnchorOffset>139</TopAnchorOffset>
+		<BottomAnchorOffset>153</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -577,8 +668,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>110</TopAnchorOffset>
-		<BottomAnchorOffset>112</BottomAnchorOffset>
+		<TopAnchorOffset>152</TopAnchorOffset>
+		<BottomAnchorOffset>154</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -599,8 +690,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>113</TopAnchorOffset>
-		<BottomAnchorOffset>115</BottomAnchorOffset>
+		<TopAnchorOffset>155</TopAnchorOffset>
+		<BottomAnchorOffset>157</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -620,8 +711,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>116</TopAnchorOffset>
-		<BottomAnchorOffset>118</BottomAnchorOffset>
+		<TopAnchorOffset>158</TopAnchorOffset>
+		<BottomAnchorOffset>160</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -742,8 +833,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>126</TopAnchorOffset>
-		<BottomAnchorOffset>151</BottomAnchorOffset>
+		<TopAnchorOffset>168</TopAnchorOffset>
+		<BottomAnchorOffset>193</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -758,8 +849,8 @@
 		<Font>2</Font>
 		<EQType>1404</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>139</TopAnchorOffset>
-		<BottomAnchorOffset>153</BottomAnchorOffset>
+		<TopAnchorOffset>181</TopAnchorOffset>
+		<BottomAnchorOffset>195</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -784,8 +875,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>152</TopAnchorOffset>
-		<BottomAnchorOffset>154</BottomAnchorOffset>
+		<TopAnchorOffset>194</TopAnchorOffset>
+		<BottomAnchorOffset>196</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -806,8 +897,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>155</TopAnchorOffset>
-		<BottomAnchorOffset>157</BottomAnchorOffset>
+		<TopAnchorOffset>197</TopAnchorOffset>
+		<BottomAnchorOffset>199</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -827,8 +918,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>158</TopAnchorOffset>
-		<BottomAnchorOffset>160</BottomAnchorOffset>
+		<TopAnchorOffset>200</TopAnchorOffset>
+		<BottomAnchorOffset>202</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -949,8 +1040,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>168</TopAnchorOffset>
-		<BottomAnchorOffset>193</BottomAnchorOffset>
+		<TopAnchorOffset>210</TopAnchorOffset>
+		<BottomAnchorOffset>235</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -965,8 +1056,8 @@
 		<Font>2</Font>
 		<EQType>1405</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>181</TopAnchorOffset>
-		<BottomAnchorOffset>195</BottomAnchorOffset>
+		<TopAnchorOffset>223</TopAnchorOffset>
+		<BottomAnchorOffset>237</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -991,8 +1082,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>194</TopAnchorOffset>
-		<BottomAnchorOffset>196</BottomAnchorOffset>
+		<TopAnchorOffset>236</TopAnchorOffset>
+		<BottomAnchorOffset>238</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1013,8 +1104,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>197</TopAnchorOffset>
-		<BottomAnchorOffset>199</BottomAnchorOffset>
+		<TopAnchorOffset>239</TopAnchorOffset>
+		<BottomAnchorOffset>241</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -1034,8 +1125,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>200</TopAnchorOffset>
-		<BottomAnchorOffset>202</BottomAnchorOffset>
+		<TopAnchorOffset>242</TopAnchorOffset>
+		<BottomAnchorOffset>244</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1156,8 +1247,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>	
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>210</TopAnchorOffset>
-		<BottomAnchorOffset>235</BottomAnchorOffset>
+		<TopAnchorOffset>252</TopAnchorOffset>
+		<BottomAnchorOffset>277</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1172,8 +1263,8 @@
 		<Font>2</Font>
 		<EQType>1406</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>223</TopAnchorOffset>
-		<BottomAnchorOffset>237</BottomAnchorOffset>
+		<TopAnchorOffset>265</TopAnchorOffset>
+		<BottomAnchorOffset>279</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -1198,8 +1289,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>236</TopAnchorOffset>
-		<BottomAnchorOffset>238</BottomAnchorOffset>
+		<TopAnchorOffset>278</TopAnchorOffset>
+		<BottomAnchorOffset>280</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1220,8 +1311,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>239</TopAnchorOffset>
-		<BottomAnchorOffset>241</BottomAnchorOffset>
+		<TopAnchorOffset>281</TopAnchorOffset>
+		<BottomAnchorOffset>283</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -1241,8 +1332,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>242</TopAnchorOffset>
-		<BottomAnchorOffset>244</BottomAnchorOffset>
+		<TopAnchorOffset>284</TopAnchorOffset>
+		<BottomAnchorOffset>286</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1363,8 +1454,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>252</TopAnchorOffset>
-		<BottomAnchorOffset>277</BottomAnchorOffset>
+		<TopAnchorOffset>294</TopAnchorOffset>
+		<BottomAnchorOffset>319</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1379,8 +1470,8 @@
 		<Font>2</Font>
 		<EQType>1407</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>265</TopAnchorOffset>
-		<BottomAnchorOffset>279</BottomAnchorOffset>
+		<TopAnchorOffset>307</TopAnchorOffset>
+		<BottomAnchorOffset>321</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>6</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -1405,8 +1496,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>278</TopAnchorOffset>
-		<BottomAnchorOffset>280</BottomAnchorOffset>
+		<TopAnchorOffset>320</TopAnchorOffset>
+		<BottomAnchorOffset>322</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1427,8 +1518,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>281</TopAnchorOffset>
-		<BottomAnchorOffset>283</BottomAnchorOffset>
+		<TopAnchorOffset>323</TopAnchorOffset>
+		<BottomAnchorOffset>325</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -1448,8 +1539,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>284</TopAnchorOffset>
-		<BottomAnchorOffset>286</BottomAnchorOffset>
+		<TopAnchorOffset>326</TopAnchorOffset>
+		<BottomAnchorOffset>328</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1570,8 +1661,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>294</TopAnchorOffset>
-		<BottomAnchorOffset>319</BottomAnchorOffset>
+		<TopAnchorOffset>336</TopAnchorOffset>
+		<BottomAnchorOffset>361</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1586,8 +1677,8 @@
 		<Font>2</Font>
 		<EQType>1408</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>307</TopAnchorOffset>
-		<BottomAnchorOffset>321</BottomAnchorOffset>
+		<TopAnchorOffset>349</TopAnchorOffset>
+		<BottomAnchorOffset>363</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -1612,8 +1703,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>320</TopAnchorOffset>
-		<BottomAnchorOffset>322</BottomAnchorOffset>
+		<TopAnchorOffset>362</TopAnchorOffset>
+		<BottomAnchorOffset>364</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1634,8 +1725,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>323</TopAnchorOffset>
-		<BottomAnchorOffset>325</BottomAnchorOffset>
+		<TopAnchorOffset>365</TopAnchorOffset>
+		<BottomAnchorOffset>367</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -1655,8 +1746,8 @@
 			<Fill>A_GaugeFill</Fill>50
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>326</TopAnchorOffset>
-		<BottomAnchorOffset>328</BottomAnchorOffset>
+		<TopAnchorOffset>368</TopAnchorOffset>
+		<BottomAnchorOffset>370</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1777,8 +1868,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>336</TopAnchorOffset>
-		<BottomAnchorOffset>361</BottomAnchorOffset>
+		<TopAnchorOffset>378</TopAnchorOffset>
+		<BottomAnchorOffset>403</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1793,8 +1884,8 @@
 		<Font>2</Font>
 		<EQType>1409</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>349</TopAnchorOffset>
-		<BottomAnchorOffset>363</BottomAnchorOffset>
+		<TopAnchorOffset>391</TopAnchorOffset>
+		<BottomAnchorOffset>405</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -1819,8 +1910,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>362</TopAnchorOffset>
-		<BottomAnchorOffset>364</BottomAnchorOffset>
+		<TopAnchorOffset>404</TopAnchorOffset>
+		<BottomAnchorOffset>406</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1841,8 +1932,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>365</TopAnchorOffset>
-		<BottomAnchorOffset>367</BottomAnchorOffset>
+		<TopAnchorOffset>407</TopAnchorOffset>
+		<BottomAnchorOffset>409</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -1862,8 +1953,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>368</TopAnchorOffset>
-		<BottomAnchorOffset>370</BottomAnchorOffset>
+		<TopAnchorOffset>410</TopAnchorOffset>
+		<BottomAnchorOffset>412</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -1984,8 +2075,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>378</TopAnchorOffset>
-		<BottomAnchorOffset>403</BottomAnchorOffset>
+		<TopAnchorOffset>420</TopAnchorOffset>
+		<BottomAnchorOffset>445</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -2000,8 +2091,8 @@
 		<Font>2</Font>
 		<EQType>1410</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>391</TopAnchorOffset>
-		<BottomAnchorOffset>405</BottomAnchorOffset>
+		<TopAnchorOffset>433</TopAnchorOffset>
+		<BottomAnchorOffset>447</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -2026,8 +2117,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>404</TopAnchorOffset>
-		<BottomAnchorOffset>406</BottomAnchorOffset>
+		<TopAnchorOffset>446</TopAnchorOffset>
+		<BottomAnchorOffset>448</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -2048,8 +2139,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>407</TopAnchorOffset>
-		<BottomAnchorOffset>409</BottomAnchorOffset>
+		<TopAnchorOffset>449</TopAnchorOffset>
+		<BottomAnchorOffset>451</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -2069,8 +2160,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>410</TopAnchorOffset>
-		<BottomAnchorOffset>412</BottomAnchorOffset>
+		<TopAnchorOffset>452</TopAnchorOffset>
+		<BottomAnchorOffset>454</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -2191,8 +2282,8 @@
 		<GaugeOffsetY>15</GaugeOffsetY>
 		<TextOffsetX>19</TextOffsetX>		
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>420</TopAnchorOffset>
-		<BottomAnchorOffset>445</BottomAnchorOffset>
+		<TopAnchorOffset>462</TopAnchorOffset>
+		<BottomAnchorOffset>487</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -2207,8 +2298,8 @@
 		<Font>2</Font>
 		<EQType>1411</EQType>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>433</TopAnchorOffset>
-		<BottomAnchorOffset>447</BottomAnchorOffset>
+		<TopAnchorOffset>475</TopAnchorOffset>
+		<BottomAnchorOffset>489</BottomAnchorOffset>
 		<LeftAnchorOffset>20</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
@@ -2233,8 +2324,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>446</TopAnchorOffset>
-		<BottomAnchorOffset>448</BottomAnchorOffset>
+		<TopAnchorOffset>488</TopAnchorOffset>
+		<BottomAnchorOffset>490</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -2255,8 +2346,8 @@
 			<Background>A_GaugeBackground</Background>			
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>449</TopAnchorOffset>
-		<BottomAnchorOffset>451</BottomAnchorOffset>
+		<TopAnchorOffset>491</TopAnchorOffset>
+		<BottomAnchorOffset>493</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<RightAnchorOffset>1</RightAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
@@ -2276,8 +2367,8 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>452</TopAnchorOffset>
-		<BottomAnchorOffset>454</BottomAnchorOffset>
+		<TopAnchorOffset>494</TopAnchorOffset>
+		<BottomAnchorOffset>496</BottomAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
@@ -2390,35 +2481,35 @@
 		</Size>
        <GroupSize1>
             <CX>167</CX>
-            <CY>80</CY>
+            <CY>122</CY>
         </GroupSize1>
         <GroupSize2>
 			<CX>167</CX>
-            <CY>122</CY>
+            <CY>164</CY>
         </GroupSize2>
         <GroupSize3>
 			<CX>167</CX>
-            <CY>164</CY>
+            <CY>206</CY>
         </GroupSize3>
         <GroupSize4>
 			<CX>167</CX>
-            <CY>206</CY>
+            <CY>248</CY>
         </GroupSize4>
         <GroupSize5>
 			<CX>167</CX>
-            <CY>248</CY>
+            <CY>290</CY>
         </GroupSize5>
         <GroupSize6>
 			<CX>167</CX>
-            <CY>290</CY>
+            <CY>332</CY>
         </GroupSize6>
         <GroupSize7>
 			<CX>167</CX>
-            <CY>332</CY>
+            <CY>374</CY>
         </GroupSize7>
         <GroupSize8>
 			<CX>167</CX>
-            <CY>374</CY>
+            <CY>416</CY>
         </GroupSize8>
         <GroupSize9>
 			<CX>167</CX>
@@ -2461,6 +2552,10 @@
 		<Pieces>GW_AggroPctPlayer9</Pieces>
 		<Pieces>GW_AggroPctPlayer10</Pieces>
 		<Pieces>GW_AggroPctPlayer11</Pieces>
+		<Pieces>GW_Gauge0</Pieces>
+		<Pieces>GW_HPLabel0</Pieces>
+		<Pieces>GW_ManaGauge0</Pieces>
+		<Pieces>GW_STAGauge0</Pieces>
 		<Pieces>GW_Gauge1</Pieces>
 		<Pieces>GW_Gauge2</Pieces>
 		<Pieces>GW_Gauge3</Pieces>
