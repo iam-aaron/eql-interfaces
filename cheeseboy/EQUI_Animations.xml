@@ -339,6 +339,12 @@
 			<CY>256</CY>
 		</Size>
 	</TextureInfo>
+	<TextureInfo item="cheeseboy_buff_blue.tga">
+		<Size>
+			<CX>8</CX>
+			<CY>8</CY>
+		</Size>
+	</TextureInfo>
 	<TextureInfo item="window_pieces07.tga">
 		<Size>
 			<CX>256</CX>
@@ -13861,10 +13867,10 @@
 	<Ui2DAnimation item="BlueIconBackground">
 		<Cycle>true</Cycle>
 		<Frames>
-			<Texture>window_pieces06.tga</Texture>
+			<Texture>cheeseboy_buff_blue.tga</Texture>
 			<Location>
-				<X>208</X>
-				<Y>200</Y>
+				<X>0</X>
+				<Y>0</Y>
 			</Location>
 			<Size>
 				<CX>8</CX>

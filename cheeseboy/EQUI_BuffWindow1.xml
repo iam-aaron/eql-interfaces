@@ -1395,12 +1395,12 @@
 		<RelativePosition>true</RelativePosition>
 		<Font>2</Font>
 		<Size>
-			<CX>27</CX>
+			<CX>177</CX>
 			<CY>23</CY>
 		</Size>
 		<Template>BDT_PlayerBuff</Template>		
 		<DecalOffset>
-			<X>4</X>
+			<X>154</X>
 			<Y>0</Y>
 		</DecalOffset>
 		<DecalSize>
@@ -1420,7 +1420,7 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Style_Transparent>true</Style_Transparent>
-		<Spacing>0</Spacing>
+		<Spacing>2</Spacing>
 		<SecondarySpacing>2</SecondarySpacing>
 		<HorizontalFirst>false</HorizontalFirst>
 		<AnchorToTop>true</AnchorToTop>
@@ -1438,7 +1438,7 @@
        	<BottomAnchorToTop>false</BottomAnchorToTop>
        	<RightAnchorToLeft>false</RightAnchorToLeft>
        	<Style_Transparent>true</Style_Transparent>
-       	<Spacing>8</Spacing>
+		<Spacing>10</Spacing>
        	<SecondarySpacing>0</SecondarySpacing>
        	<HorizontalFirst>false</HorizontalFirst>
        	<AnchorToTop>true</AnchorToTop>
@@ -1487,7 +1487,7 @@
        	<RightAnchorToLeft>false</RightAnchorToLeft>
        	<Style_Transparent>true</Style_Transparent>
 		<Style_Sizable>false</Style_Sizable>
-       	<Spacing>12</Spacing>
+		<Spacing>14</Spacing>
        	<SecondarySpacing>0</SecondarySpacing>
        	<HorizontalFirst>false</HorizontalFirst>
        	<AnchorToTop>true</AnchorToTop>
@@ -1535,7 +1535,7 @@
     </Location>
     <Size>
 			<CX>200</CX>
-			<CY>712</CY>
+			<CY>770</CY>
     </Size>
 		<KeepOnScreen>true</KeepOnScreen>
 		<KeepOnScreenOffset>
@@ -1553,7 +1553,7 @@
 		<Style_Sizable>false</Style_Sizable>
     <Escapable>false</Escapable>
 <!-- 		<Pieces>TileLayoutBox:BW_Number</Pieces> -->
-		<Pieces>TileLayoutBox:BW_Label</Pieces>
     <Pieces>TileLayoutBox:BW_Buttons</Pieces>
+		<Pieces>TileLayoutBox:BW_Label</Pieces>
   </Screen>
 </XML>

@@ -334,9 +334,12 @@
 		</DecalSize>
 		<AutoStretch>true</AutoStretch>
 		<AlignRight>true</AlignRight>
-		<BottomAnchorOffset>26</BottomAnchorOffset>
-		<LeftAnchorOffset>13</LeftAnchorOffset>
-		<RightAnchorOffset>0</RightAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<BottomAnchorOffset>17</BottomAnchorOffset>
+		<LeftAnchorOffset>18</LeftAnchorOffset>
+		<RightAnchorOffset>5</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 	</Button>
@@ -492,12 +495,14 @@
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<AlignRight>false</AlignRight>
-		<TopAnchorOffset>93</TopAnchorOffset>
-		<BottomAnchorOffset>105</BottomAnchorOffset>
-		<LeftAnchorOffset>1</LeftAnchorOffset>
-		<RightAnchorOffset>0</RightAnchorOffset>		
+		<TopAnchorOffset>18</TopAnchorOffset>
+		<BottomAnchorOffset>4</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<FontShadow>true</FontShadow>
 	</Label>
 	
@@ -545,12 +550,14 @@
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<AlignRight>true</AlignRight>
-		<TopAnchorOffset>93</TopAnchorOffset>
-		<BottomAnchorOffset>105</BottomAnchorOffset>
-		<LeftAnchorOffset>0</LeftAnchorOffset>
-		<RightAnchorOffset>1</RightAnchorOffset>
+		<TopAnchorOffset>18</TopAnchorOffset>
+		<BottomAnchorOffset>4</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<BottomAnchorToTop>true</BottomAnchorToTop>		
+		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<FontShadow>true</FontShadow>
 	</Label>
 
@@ -926,10 +933,11 @@
 		<Text>60 Shadow Knight</Text>
 		<AlignLeft>true</AlignLeft>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>-1</TopAnchorOffset>
-		<BottomAnchorOffset>15</BottomAnchorOffset>
-		<LeftAnchorOffset>1</LeftAnchorOffset>
-		<RightAnchorOffset>30</RightAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<RightAnchorOffset>36</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<BottomAnchorToTop>true</BottomAnchorToTop>
@@ -949,12 +957,13 @@
 		<Text>60 Shadow Knight</Text>
 		<AlignLeft>true</AlignLeft>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>-1</TopAnchorOffset>
-		<BottomAnchorOffset>15</BottomAnchorOffset>
-		<LeftAnchorOffset>20</LeftAnchorOffset>
-		<RightAnchorOffset>125</RightAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<LeftAnchorOffset>40</LeftAnchorOffset>
+		<RightAnchorOffset>22</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<BottomAnchorToTop>true</BottomAnchorToTop>
 		<Style_Tooltip>false</Style_Tooltip>
 		<FontShadow>true</FontShadow>
@@ -1313,10 +1322,10 @@
 		<Style_Minimizebox>false</Style_Minimizebox>
 		<Style_Border>true</Style_Border>
 		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>2</TopAnchorOffset>
-		<BottomAnchorOffset>2</BottomAnchorOffset>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>0</BottomAnchorOffset>
 		<LeftAnchorOffset>-1</LeftAnchorOffset>
 		<RightAnchorOffset>-1</RightAnchorOffset>
 		<Pieces>PW_Rune_Underlay</Pieces>	
@@ -1337,7 +1346,6 @@
 		<Pieces>Player_FatigueLabel</Pieces>
 		<Pieces>Player_FatiguePercLabel</Pieces>
 		<Pieces>Player_CombatTimerLabel</Pieces>
-		<Pieces>PW_CombatStateAnim</Pieces>
 		<Pieces>PW_NewMailIcon</Pieces>
 		<Pieces>PW_ParcelsIcon</Pieces>
 		<Pieces>PW_ParcelsOverLimitIcon</Pieces> 
@@ -1348,15 +1356,11 @@
 		<Pieces>PW_AggroPctPlayerLabel</Pieces>
 		<Pieces>PW_AggroNameSecondaryLabel</Pieces>
 		<Pieces>PW_AggroPctSecondaryLabel</Pieces>
-		<Pieces>PW_StanceInfo</Pieces>
-		<Pieces>PW_InvocationInfo</Pieces>		
 		<Pieces>PW_ArteInfo</Pieces>		
 		<Pieces>PW_ExpGauge</Pieces>
 		<Pieces>PW_ExpLabel</Pieces>
 		<Pieces>PW_AltAdvGauge</Pieces>
 		<Pieces>PW_AltAdvLabel</Pieces>
-		<Pieces>PW_Level</Pieces>
-		<Pieces>PW_Class</Pieces>
 		<Pieces>PW_HPNumbers</Pieces>
 		<Pieces>PW_ENNumbers</Pieces>	
 		<Pieces>PW_Castspell_Name</Pieces>
@@ -1372,24 +1376,24 @@
 		</Location>
 		<Size>
 			<CX>326</CX>
-			<CY>119</CY>
+			<CY>40</CY>
 		</Size>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
-		<DrawTemplate>WDT_RoundedTransparentNoArrow</DrawTemplate>
-		<LockedDrawTemplate>WDT_RoundedTransparentNoArrow</LockedDrawTemplate>		
+		<DrawTemplate>WDT_RoundedNoTitle</DrawTemplate>
+		<LockedDrawTemplate>WDT_RoundedNoTitle</LockedDrawTemplate>
 		<Style_Titlebar>false</Style_Titlebar>
 		<Style_Closebox>false</Style_Closebox>
 		<Style_Minimizebox>false</Style_Minimizebox>
 		<Style_Border>true</Style_Border>
-		<Style_Transparent>true</Style_Transparent>
+		<Style_Transparent>false</Style_Transparent>
 		<Style_Sizable>true</Style_Sizable>
 		<Style_ClientMovable>true</Style_ClientMovable>
 		<Escapable>false</Escapable>
 		<MinHSize>188</MinHSize>
-		<MinVSize>85</MinVSize>
+		<MinVSize>40</MinVSize>
 		<MaxHSize>326</MaxHSize>
-		<MaxVSize>119</MaxVSize>
+		<MaxVSize>40</MaxVSize>
 		<KeepOnScreen>true</KeepOnScreen>
 		<KeepOnScreenOffset>
 			<X>-6</X>
@@ -1397,6 +1401,11 @@
 		</KeepOnScreenOffset>	
 		<Pieces>Screen:PlayerSubWindow</Pieces>
 		<Pieces>PW_BuffWindow</Pieces>		
+		<Pieces>PW_Level</Pieces>
+		<Pieces>PW_Class</Pieces>
+		<Pieces>PW_StanceInfo</Pieces>
+		<Pieces>PW_InvocationInfo</Pieces>
+		<Pieces>PW_CombatStateAnim</Pieces>
 		<Pieces>A_AttackIndicatorAnimTop</Pieces>
 		<Pieces>A_AttackIndicatorAnimBottom</Pieces>
 		<Pieces>A_AttackIndicatorAnimLeft</Pieces>
@@ -1405,45 +1414,6 @@
 		<Pieces>DragBox:PWDragBox1</Pieces>
 		<Pieces>DragBox:PWDragBox2</Pieces>	
 		<Pieces>DragBox:PWDragBox3</Pieces>
-        <Menus>
-            <ID>1</ID>
-			<Pieces>Mainhand_Timer</Pieces>
-			<Pieces>Offhand_Timer</Pieces>			
-            <Text>Show Attack Timer</Text>
-			<Default>false</Default>	
-        </Menus>				
-		<Menus>
-            <ID>2</ID>
-			<Pieces>Server_Tick</Pieces>
-            <Text>Show Mana Tick Timer</Text>
-			<Default>true</Default>			
-        </Menus>
-		<Menus>
-            <ID>3</ID>
-			<Pieces>Pet_HP</Pieces>
-            <Text>Show Pet HP</Text>
-			<Default>true</Default>			
-        </Menus>
-<!-- 		<Menus>
-            <ID>4</ID>
-			<Pieces></Pieces>
-            <Text>Out of Combat Timers</Text>
-			<SubMenu>true</SubMenu>
-        </Menus>		
-		<Menus>
-            <ID>5</ID>
-			<ParentID>4</ParentID>
-			<Pieces>Player_CombatTimer</Pieces>
-            <Text>Show Out of Combat Bar</Text>
-			<Default>false</Default>
-        </Menus>
-		<Menus>
-            <ID>6</ID>
-			<ParentID>4</ParentID>
-			<Pieces>Player_CombatTimerLabel</Pieces>
-            <Text>Show Out of Combat Timer</Text>
-			<Default>true</Default>			
-        </Menus>	 -->			
 	</Screen>
 	
 </XML>
