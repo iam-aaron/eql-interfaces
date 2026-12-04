@@ -1,0 +1,139 @@
+name: Release UI
+
+on:
+  workflow_dispatch:
+    inputs:
+      ui_name:
+        description: Top-level UI folder name
+        required: true
+        type: string
+      version_bump:
+        description: Semantic version component to bump
+        required: true
+        type: choice
+        options:
+          - major
+          - minor
+          - patch
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-ui-${{ inputs.ui_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository and tags
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate UI and prepare release
+        id: prepare
+        shell: pwsh
+        env:
+          UI_NAME: ${{ inputs.ui_name }}
+          VERSION_BUMP: ${{ inputs.version_bump }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $uiName = $env:UI_NAME
+
+          if ([string]::IsNullOrWhiteSpace($uiName) -or $uiName -in @('.', '..') -or
+              $uiName.Contains('/') -or $uiName.Contains('\')) {
+            throw 'Enter the name of a top-level UI folder, not a path.'
+          }
+
+          $uiPath = Join-Path $env:GITHUB_WORKSPACE $uiName
+          if (-not (Test-Path -LiteralPath $uiPath -PathType Container)) {
+            throw "UI folder '$uiName' was not found in the repository."
+          }
+          if ((Get-Item -LiteralPath $uiPath -Force).Attributes -band [System.IO.FileAttributes]::ReparsePoint) {
+            throw "UI folder '$uiName' is a symbolic link; choose a real UI folder."
+          }
+
+          $uiFiles = @(Get-ChildItem -LiteralPath $uiPath -File -Force |
+            Where-Object { $_.Name -ieq 'EQUI.xml' -or $_.Name -ilike 'EQUI_*.xml' })
+          if ($uiFiles.Count -eq 0) {
+            throw "Folder '$uiName' is not a UI: it must contain EQUI.xml or an EQUI_*.xml file."
+          }
+
+          if ($uiName.StartsWith('-')) {
+            throw "UI folder '$uiName' cannot be used in a release tag because it starts with '-'."
+          }
+          & git check-ref-format "refs/tags/$uiName-v0.0.0"
+          if ($LASTEXITCODE -ne 0) {
+            throw "UI folder '$uiName' cannot be used in a valid Git release tag."
+          }
+
+          $tags = @(& git tag --list)
+          if ($LASTEXITCODE -ne 0) {
+            throw 'Could not list existing Git tags.'
+          }
+
+          $prefix = "$uiName-v"
+          $latest = @([bigint]0, [bigint]0, [bigint]0)
+          foreach ($tag in $tags) {
+            if (-not $tag.StartsWith($prefix, [StringComparison]::Ordinal)) {
+              continue
+            }
+            $version = $tag.Substring($prefix.Length)
+            if ($version -cnotmatch '^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$') {
+              continue
+            }
+            $candidate = @([bigint]::Parse($Matches[1]), [bigint]::Parse($Matches[2]), [bigint]::Parse($Matches[3]))
+            if ($candidate[0] -gt $latest[0] -or
+                ($candidate[0] -eq $latest[0] -and $candidate[1] -gt $latest[1]) -or
+                ($candidate[0] -eq $latest[0] -and $candidate[1] -eq $latest[1] -and $candidate[2] -gt $latest[2])) {
+              $latest = $candidate
+            }
+          }
+
+          switch ($env:VERSION_BUMP) {
+            'major' { $latest = @(($latest[0] + 1), [bigint]0, [bigint]0) }
+            'minor' { $latest = @($latest[0], ($latest[1] + 1), [bigint]0) }
+            'patch' { $latest = @($latest[0], $latest[1], ($latest[2] + 1)) }
+            default { throw "Invalid version bump '$env:VERSION_BUMP': choose major, minor, or patch." }
+          }
+
+          $releaseTag = "$prefix$($latest[0]).$($latest[1]).$($latest[2])"
+          $archive = Join-Path $env:RUNNER_TEMP "$releaseTag.zip"
+          & git archive --format=zip "--output=$archive" $env:GITHUB_SHA -- $uiName
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not create the archive for UI '$uiName'."
+          }
+
+          "tag=$releaseTag" >> $env:GITHUB_OUTPUT
+          "archive=$archive" >> $env:GITHUB_OUTPUT
+          Write-Host "Prepared $releaseTag from UI folder '$uiName'."
+
+      - name: Create release tag
+        shell: pwsh
+        env:
+          RELEASE_TAG: ${{ steps.prepare.outputs.tag }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & git tag -- $env:RELEASE_TAG $env:GITHUB_SHA
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not create tag '$env:RELEASE_TAG'."
+          }
+          & git push origin "refs/tags/$env:RELEASE_TAG"
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not push tag '$env:RELEASE_TAG'; it may already exist."
+          }
+
+      - name: Publish GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ steps.prepare.outputs.tag }}
+          ARCHIVE: ${{ steps.prepare.outputs.archive }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & gh release create $env:RELEASE_TAG $env:ARCHIVE --verify-tag --title $env:RELEASE_TAG --notes "UI release $env:RELEASE_TAG."
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not publish release '$env:RELEASE_TAG'. The tag was already pushed and may need attention."
+          }
