@@ -25,10 +25,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>0</X>
-			<Y>31</Y> -->
-			<X>2</X>
-			<Y>0</Y>
+			<X>4</X>
+			<Y>18</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -42,10 +40,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>0</X>
-			<Y>71</Y> -->
-			<X>2</X>
-			<Y>42</Y>
+			<X>4</X>
+			<Y>98</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -59,10 +55,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>0</X>
-			<Y>111</Y> -->
-			<X>2</X>
-			<Y>84</Y>
+			<X>4</X>
+			<Y>178</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -76,10 +70,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>0</X>
-			<Y>151</Y> -->
-			<X>2</X>
-			<Y>126</Y>			
+			<X>4</X>
+			<Y>258</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -93,10 +85,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>40</X>
-			<Y>31</Y> -->
-			<X>44</X>
-			<Y>0</Y>			
+			<X>4</X>
+			<Y>18</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -110,10 +100,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>40</X>
-			<Y>71</Y> -->
-			<X>44</X>
-			<Y>42</Y>
+			<X>4</X>
+			<Y>98</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -127,10 +115,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>40</X>
-			<Y>111</Y> -->
-			<X>44</X>
-			<Y>84</Y>
+			<X>4</X>
+			<Y>178</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -144,10 +130,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>40</X>
-			<Y>151</Y> -->
-			<X>44</X>
-			<Y>126</Y>
+			<X>4</X>
+			<Y>258</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -161,10 +145,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>99</X>
-			<Y>31</Y> -->
-			<X>86</X>
-			<Y>0</Y>
+			<X>4</X>
+			<Y>18</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -178,10 +160,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>99</X>
-			<Y>71</Y> -->
-			<X>86</X>
-			<Y>42</Y>
+			<X>4</X>
+			<Y>98</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -195,10 +175,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>99</X>
-			<Y>111</Y> -->
-			<X>86</X>
-			<Y>84</Y>
+			<X>4</X>
+			<Y>178</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -212,10 +190,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>99</X>
-			<Y>151</Y> -->
-			<X>86</X>
-			<Y>126</Y>
+			<X>4</X>
+			<Y>258</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -229,10 +205,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>139</X>
-			<Y>31</Y> -->
-			<X>128</X>
-			<Y>0</Y>
+			<X>4</X>
+			<Y>18</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -246,10 +220,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>139</X>
-			<Y>71</Y> -->
-			<X>128</X>
-			<Y>42</Y>			
+			<X>4</X>
+			<Y>98</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -263,10 +235,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>139</X>
-			<Y>111</Y> -->
-			<X>128</X>
-			<Y>84</Y>
+			<X>4</X>
+			<Y>178</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -280,10 +250,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>139</X>
-			<Y>151</Y> -->
-			<X>128</X>
-			<Y>126</Y>
+			<X>4</X>
+			<Y>258</Y>
 		</Location>
 		<Size>
 			<CX>40</CX>
@@ -313,14 +281,12 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>0</X>
-			<Y>234</Y>
+			<X>4</X>
+			<Y>18</Y>
 		</Location>
 		<Size>
-<!-- 			<CX>40</CX>
-			<CY>40</CY> -->
 			<CX>0</CX>
-			<CY>0</CY>			
+			<CY>0</CY>
 		</Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/SharedBank 0</EQType>
@@ -330,14 +296,12 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>40</X>
-			<Y>234</Y>
+			<X>4</X>
+			<Y>98</Y>
 		</Location>
 		<Size>
-<!-- 			<CX>40</CX>
-			<CY>40</CY> -->
 			<CX>0</CX>
-			<CY>0</CY>			
+			<CY>0</CY>
 		</Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/SharedBank 1</EQType>
@@ -347,12 +311,10 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>0</X>
-			<Y>274</Y>
+			<X>316</X>
+			<Y>380</Y>
 		</Location>
 		<Size>
-<!-- 			<CX>85</CX>
-			<CY>24</CY> -->
 			<CX>0</CX>
 			<CY>0</CY>
 		</Size>
@@ -367,8 +329,6 @@
 			<Y>2</Y>
 		</DecalOffset>
 		<DecalSize>
-<!-- 			<CX>18</CX>
-			<CY>20</CY> -->
 			<CX>0</CX>
 			<CY>0</CY>
 		</DecalSize>
@@ -378,12 +338,12 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>170</X>
-			<Y>0</Y>
+			<X>484</X>
+			<Y>396</Y>
 		</Location>
 		<Size>
-			<CX>76</CX>
-			<CY>20</CY>
+			<CX>72</CX>
+			<CY>32</CY>
 		</Size>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Click on this button to open the Alt Storage access window.</TooltipReference>
@@ -396,12 +356,12 @@
 		<ScreenID>DragonHoard</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>170</X>
-			<Y>22</Y>
+			<X>558</X>
+			<Y>396</Y>
 		</Location>
 		<Size>
-			<CX>76</CX>
-			<CY>34</CY>
+			<CX>98</CX>
+			<CY>32</CY>
 		</Size>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Click on this button to open your Dragon's Hoard.</TooltipReference>
@@ -413,12 +373,12 @@
 		<ScreenID>TradeskillDepot</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>170</X>
-			<Y>58</Y>
+			<X>658</X>
+			<Y>396</Y>
 		</Location>
 		<Size>
-			<CX>76</CX>
-			<CY>34</CY>
+			<CX>98</CX>
+			<CY>32</CY>
 		</Size>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Click on this button to open your personal Tradeskill Depot.</TooltipReference>
@@ -431,8 +391,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>166</Y>
+			<X>4</X>
+			<Y>400</Y>
 		</Location>
 		<Size>
 			<CX>76</CX>
@@ -459,8 +419,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>184</Y>			
+			<X>82</X>
+			<Y>400</Y>
 		</Location>
 		<Size>
 			<CX>76</CX>
@@ -487,8 +447,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>88</X>
-			<Y>166</Y>
+			<X>160</X>
+			<Y>400</Y>
 		</Location>
 		<Size>
 			<CX>76</CX>
@@ -515,8 +475,8 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>88</X>
-			<Y>184</Y>		
+			<X>238</X>
+			<Y>400</Y>
 		</Location>
 		<Size>
 			<CX>76</CX>
@@ -544,16 +504,12 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>96</X>
-			<Y>295</Y> -->
-			<X>170</X>
-			<Y>118</Y>			
+			<X>840</X>
+			<Y>396</Y>
 		</Location>
 		<Size>
-<!-- 			<CX>85</CX>
-			<CY>20</CY> -->
-			<CX>76</CX>
-			<CY>20</CY>
+			<CX>72</CX>
+			<CY>32</CY>
 		</Size>
 		<Style_Transparent>false</Style_Transparent>
 		<!--<TooltipReference/>-->
@@ -567,15 +523,12 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>96</X>
-			<Y>351</Y> -->
-			<X>170</X>
-			<Y>170</Y>
+			<X>914</X>
+			<Y>396</Y>
 		</Location>
 		<Size>
-<!-- 			<CX>85</CX> -->
-			<CX>76</CX>
-			<CY>34</CY>
+			<CX>80</CX>
+			<CY>32</CY>
 		</Size>
 		<Style_Transparent>false</Style_Transparent>
 		<!--<TooltipReference/>-->
@@ -589,16 +542,12 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-<!-- 			<X>0</X>
-			<Y>192</Y> -->
-			<X>170</X>
-			<Y>140</Y>
+			<X>400</X>
+			<Y>396</Y>
 		</Location>
 		<Size>
-<!-- 			<CX>80</CX>
-			<CY>20</CY> -->
-			<CX>76</CX>
-			<CY>28</CY>		
+			<CX>82</CX>
+			<CY>32</CY>
 		</Size>
 		<Style_Transparent>false</Style_Transparent>
 		<TooltipReference>Click on this button with an item on your cursor, and it will be placed in your non-shared bank, if possible.</TooltipReference>
@@ -611,12 +560,12 @@
 		<ScreenID>FindItemButton</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>170</X>
-			<Y>94</Y>
+			<X>758</X>
+			<Y>396</Y>
 		</Location>
 		<Size>
-			<CX>76</CX>
-			<CY>22</CY>
+			<CX>80</CX>
+			<CY>32</CY>
 		</Size>
 		<TooltipReference>Toggle the Find Item window.</TooltipReference>
 		<Style_Transparent>false</Style_Transparent>
@@ -627,6 +576,5145 @@
 		<TextAlignVCenter>true</TextAlignVCenter>
 		<Template>BDT_Normal</Template>
 	</Button>
+	<InvSlot item="BW_Bag0_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag0_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 0/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag0_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>18</Y></Location>
+		<Pieces>BW_Bag0_Slot0</Pieces>
+		<Pieces>BW_Bag0_Slot1</Pieces>
+		<Pieces>BW_Bag0_Slot2</Pieces>
+		<Pieces>BW_Bag0_Slot3</Pieces>
+		<Pieces>BW_Bag0_Slot4</Pieces>
+		<Pieces>BW_Bag0_Slot5</Pieces>
+		<Pieces>BW_Bag0_Slot6</Pieces>
+		<Pieces>BW_Bag0_Slot7</Pieces>
+		<Pieces>BW_Bag0_Slot8</Pieces>
+		<Pieces>BW_Bag0_Slot9</Pieces>
+		<Pieces>BW_Bag0_Slot10</Pieces>
+		<Pieces>BW_Bag0_Slot11</Pieces>
+		<Pieces>BW_Bag0_Slot12</Pieces>
+		<Pieces>BW_Bag0_Slot13</Pieces>
+		<Pieces>BW_Bag0_Slot14</Pieces>
+		<Pieces>BW_Bag0_Slot15</Pieces>
+		<Pieces>BW_Bag0_Slot16</Pieces>
+		<Pieces>BW_Bag0_Slot17</Pieces>
+		<Pieces>BW_Bag0_Slot18</Pieces>
+		<Pieces>BW_Bag0_Slot19</Pieces>
+		<Pieces>BW_Bag0_Slot20</Pieces>
+		<Pieces>BW_Bag0_Slot21</Pieces>
+		<Pieces>BW_Bag0_Slot22</Pieces>
+		<Pieces>BW_Bag0_Slot23</Pieces>
+		<Pieces>BW_Bag0_Slot24</Pieces>
+		<Pieces>BW_Bag0_Slot25</Pieces>
+		<Pieces>BW_Bag0_Slot26</Pieces>
+		<Pieces>BW_Bag0_Slot27</Pieces>
+		<Pieces>BW_Bag0_Slot28</Pieces>
+		<Pieces>BW_Bag0_Slot29</Pieces>
+		<Pieces>BW_Bag0_Slot30</Pieces>
+		<Pieces>BW_Bag0_Slot31</Pieces>
+		<Pieces>BW_Bag0_Slot32</Pieces>
+		<Pieces>BW_Bag0_Slot33</Pieces>
+		<Pieces>BW_Bag0_Slot34</Pieces>
+		<Pieces>BW_Bag0_Slot35</Pieces>
+		<Pieces>BW_Bag0_Slot36</Pieces>
+		<Pieces>BW_Bag0_Slot37</Pieces>
+		<Pieces>BW_Bag0_Slot38</Pieces>
+		<Pieces>BW_Bag0_Slot39</Pieces>
+		<Pieces>BW_Bag0_Slot40</Pieces>
+		<Pieces>BW_Bag0_Slot41</Pieces>
+		<Pieces>BW_Bag0_Slot42</Pieces>
+		<Pieces>BW_Bag0_Slot43</Pieces>
+		<Pieces>BW_Bag0_Slot44</Pieces>
+		<Pieces>BW_Bag0_Slot45</Pieces>
+		<Pieces>BW_Bag0_Slot46</Pieces>
+		<Pieces>BW_Bag0_Slot47</Pieces>
+		<Pieces>BW_Bag0_Slot48</Pieces>
+		<Pieces>BW_Bag0_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag1_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag1_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 1/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag1_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>98</Y></Location>
+		<Pieces>BW_Bag1_Slot0</Pieces>
+		<Pieces>BW_Bag1_Slot1</Pieces>
+		<Pieces>BW_Bag1_Slot2</Pieces>
+		<Pieces>BW_Bag1_Slot3</Pieces>
+		<Pieces>BW_Bag1_Slot4</Pieces>
+		<Pieces>BW_Bag1_Slot5</Pieces>
+		<Pieces>BW_Bag1_Slot6</Pieces>
+		<Pieces>BW_Bag1_Slot7</Pieces>
+		<Pieces>BW_Bag1_Slot8</Pieces>
+		<Pieces>BW_Bag1_Slot9</Pieces>
+		<Pieces>BW_Bag1_Slot10</Pieces>
+		<Pieces>BW_Bag1_Slot11</Pieces>
+		<Pieces>BW_Bag1_Slot12</Pieces>
+		<Pieces>BW_Bag1_Slot13</Pieces>
+		<Pieces>BW_Bag1_Slot14</Pieces>
+		<Pieces>BW_Bag1_Slot15</Pieces>
+		<Pieces>BW_Bag1_Slot16</Pieces>
+		<Pieces>BW_Bag1_Slot17</Pieces>
+		<Pieces>BW_Bag1_Slot18</Pieces>
+		<Pieces>BW_Bag1_Slot19</Pieces>
+		<Pieces>BW_Bag1_Slot20</Pieces>
+		<Pieces>BW_Bag1_Slot21</Pieces>
+		<Pieces>BW_Bag1_Slot22</Pieces>
+		<Pieces>BW_Bag1_Slot23</Pieces>
+		<Pieces>BW_Bag1_Slot24</Pieces>
+		<Pieces>BW_Bag1_Slot25</Pieces>
+		<Pieces>BW_Bag1_Slot26</Pieces>
+		<Pieces>BW_Bag1_Slot27</Pieces>
+		<Pieces>BW_Bag1_Slot28</Pieces>
+		<Pieces>BW_Bag1_Slot29</Pieces>
+		<Pieces>BW_Bag1_Slot30</Pieces>
+		<Pieces>BW_Bag1_Slot31</Pieces>
+		<Pieces>BW_Bag1_Slot32</Pieces>
+		<Pieces>BW_Bag1_Slot33</Pieces>
+		<Pieces>BW_Bag1_Slot34</Pieces>
+		<Pieces>BW_Bag1_Slot35</Pieces>
+		<Pieces>BW_Bag1_Slot36</Pieces>
+		<Pieces>BW_Bag1_Slot37</Pieces>
+		<Pieces>BW_Bag1_Slot38</Pieces>
+		<Pieces>BW_Bag1_Slot39</Pieces>
+		<Pieces>BW_Bag1_Slot40</Pieces>
+		<Pieces>BW_Bag1_Slot41</Pieces>
+		<Pieces>BW_Bag1_Slot42</Pieces>
+		<Pieces>BW_Bag1_Slot43</Pieces>
+		<Pieces>BW_Bag1_Slot44</Pieces>
+		<Pieces>BW_Bag1_Slot45</Pieces>
+		<Pieces>BW_Bag1_Slot46</Pieces>
+		<Pieces>BW_Bag1_Slot47</Pieces>
+		<Pieces>BW_Bag1_Slot48</Pieces>
+		<Pieces>BW_Bag1_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag2_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag2_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 2/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag2_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>178</Y></Location>
+		<Pieces>BW_Bag2_Slot0</Pieces>
+		<Pieces>BW_Bag2_Slot1</Pieces>
+		<Pieces>BW_Bag2_Slot2</Pieces>
+		<Pieces>BW_Bag2_Slot3</Pieces>
+		<Pieces>BW_Bag2_Slot4</Pieces>
+		<Pieces>BW_Bag2_Slot5</Pieces>
+		<Pieces>BW_Bag2_Slot6</Pieces>
+		<Pieces>BW_Bag2_Slot7</Pieces>
+		<Pieces>BW_Bag2_Slot8</Pieces>
+		<Pieces>BW_Bag2_Slot9</Pieces>
+		<Pieces>BW_Bag2_Slot10</Pieces>
+		<Pieces>BW_Bag2_Slot11</Pieces>
+		<Pieces>BW_Bag2_Slot12</Pieces>
+		<Pieces>BW_Bag2_Slot13</Pieces>
+		<Pieces>BW_Bag2_Slot14</Pieces>
+		<Pieces>BW_Bag2_Slot15</Pieces>
+		<Pieces>BW_Bag2_Slot16</Pieces>
+		<Pieces>BW_Bag2_Slot17</Pieces>
+		<Pieces>BW_Bag2_Slot18</Pieces>
+		<Pieces>BW_Bag2_Slot19</Pieces>
+		<Pieces>BW_Bag2_Slot20</Pieces>
+		<Pieces>BW_Bag2_Slot21</Pieces>
+		<Pieces>BW_Bag2_Slot22</Pieces>
+		<Pieces>BW_Bag2_Slot23</Pieces>
+		<Pieces>BW_Bag2_Slot24</Pieces>
+		<Pieces>BW_Bag2_Slot25</Pieces>
+		<Pieces>BW_Bag2_Slot26</Pieces>
+		<Pieces>BW_Bag2_Slot27</Pieces>
+		<Pieces>BW_Bag2_Slot28</Pieces>
+		<Pieces>BW_Bag2_Slot29</Pieces>
+		<Pieces>BW_Bag2_Slot30</Pieces>
+		<Pieces>BW_Bag2_Slot31</Pieces>
+		<Pieces>BW_Bag2_Slot32</Pieces>
+		<Pieces>BW_Bag2_Slot33</Pieces>
+		<Pieces>BW_Bag2_Slot34</Pieces>
+		<Pieces>BW_Bag2_Slot35</Pieces>
+		<Pieces>BW_Bag2_Slot36</Pieces>
+		<Pieces>BW_Bag2_Slot37</Pieces>
+		<Pieces>BW_Bag2_Slot38</Pieces>
+		<Pieces>BW_Bag2_Slot39</Pieces>
+		<Pieces>BW_Bag2_Slot40</Pieces>
+		<Pieces>BW_Bag2_Slot41</Pieces>
+		<Pieces>BW_Bag2_Slot42</Pieces>
+		<Pieces>BW_Bag2_Slot43</Pieces>
+		<Pieces>BW_Bag2_Slot44</Pieces>
+		<Pieces>BW_Bag2_Slot45</Pieces>
+		<Pieces>BW_Bag2_Slot46</Pieces>
+		<Pieces>BW_Bag2_Slot47</Pieces>
+		<Pieces>BW_Bag2_Slot48</Pieces>
+		<Pieces>BW_Bag2_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag3_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag3_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 3/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag3_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>258</Y></Location>
+		<Pieces>BW_Bag3_Slot0</Pieces>
+		<Pieces>BW_Bag3_Slot1</Pieces>
+		<Pieces>BW_Bag3_Slot2</Pieces>
+		<Pieces>BW_Bag3_Slot3</Pieces>
+		<Pieces>BW_Bag3_Slot4</Pieces>
+		<Pieces>BW_Bag3_Slot5</Pieces>
+		<Pieces>BW_Bag3_Slot6</Pieces>
+		<Pieces>BW_Bag3_Slot7</Pieces>
+		<Pieces>BW_Bag3_Slot8</Pieces>
+		<Pieces>BW_Bag3_Slot9</Pieces>
+		<Pieces>BW_Bag3_Slot10</Pieces>
+		<Pieces>BW_Bag3_Slot11</Pieces>
+		<Pieces>BW_Bag3_Slot12</Pieces>
+		<Pieces>BW_Bag3_Slot13</Pieces>
+		<Pieces>BW_Bag3_Slot14</Pieces>
+		<Pieces>BW_Bag3_Slot15</Pieces>
+		<Pieces>BW_Bag3_Slot16</Pieces>
+		<Pieces>BW_Bag3_Slot17</Pieces>
+		<Pieces>BW_Bag3_Slot18</Pieces>
+		<Pieces>BW_Bag3_Slot19</Pieces>
+		<Pieces>BW_Bag3_Slot20</Pieces>
+		<Pieces>BW_Bag3_Slot21</Pieces>
+		<Pieces>BW_Bag3_Slot22</Pieces>
+		<Pieces>BW_Bag3_Slot23</Pieces>
+		<Pieces>BW_Bag3_Slot24</Pieces>
+		<Pieces>BW_Bag3_Slot25</Pieces>
+		<Pieces>BW_Bag3_Slot26</Pieces>
+		<Pieces>BW_Bag3_Slot27</Pieces>
+		<Pieces>BW_Bag3_Slot28</Pieces>
+		<Pieces>BW_Bag3_Slot29</Pieces>
+		<Pieces>BW_Bag3_Slot30</Pieces>
+		<Pieces>BW_Bag3_Slot31</Pieces>
+		<Pieces>BW_Bag3_Slot32</Pieces>
+		<Pieces>BW_Bag3_Slot33</Pieces>
+		<Pieces>BW_Bag3_Slot34</Pieces>
+		<Pieces>BW_Bag3_Slot35</Pieces>
+		<Pieces>BW_Bag3_Slot36</Pieces>
+		<Pieces>BW_Bag3_Slot37</Pieces>
+		<Pieces>BW_Bag3_Slot38</Pieces>
+		<Pieces>BW_Bag3_Slot39</Pieces>
+		<Pieces>BW_Bag3_Slot40</Pieces>
+		<Pieces>BW_Bag3_Slot41</Pieces>
+		<Pieces>BW_Bag3_Slot42</Pieces>
+		<Pieces>BW_Bag3_Slot43</Pieces>
+		<Pieces>BW_Bag3_Slot44</Pieces>
+		<Pieces>BW_Bag3_Slot45</Pieces>
+		<Pieces>BW_Bag3_Slot46</Pieces>
+		<Pieces>BW_Bag3_Slot47</Pieces>
+		<Pieces>BW_Bag3_Slot48</Pieces>
+		<Pieces>BW_Bag3_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag4_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag4_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 4/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag4_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>18</Y></Location>
+		<Pieces>BW_Bag4_Slot0</Pieces>
+		<Pieces>BW_Bag4_Slot1</Pieces>
+		<Pieces>BW_Bag4_Slot2</Pieces>
+		<Pieces>BW_Bag4_Slot3</Pieces>
+		<Pieces>BW_Bag4_Slot4</Pieces>
+		<Pieces>BW_Bag4_Slot5</Pieces>
+		<Pieces>BW_Bag4_Slot6</Pieces>
+		<Pieces>BW_Bag4_Slot7</Pieces>
+		<Pieces>BW_Bag4_Slot8</Pieces>
+		<Pieces>BW_Bag4_Slot9</Pieces>
+		<Pieces>BW_Bag4_Slot10</Pieces>
+		<Pieces>BW_Bag4_Slot11</Pieces>
+		<Pieces>BW_Bag4_Slot12</Pieces>
+		<Pieces>BW_Bag4_Slot13</Pieces>
+		<Pieces>BW_Bag4_Slot14</Pieces>
+		<Pieces>BW_Bag4_Slot15</Pieces>
+		<Pieces>BW_Bag4_Slot16</Pieces>
+		<Pieces>BW_Bag4_Slot17</Pieces>
+		<Pieces>BW_Bag4_Slot18</Pieces>
+		<Pieces>BW_Bag4_Slot19</Pieces>
+		<Pieces>BW_Bag4_Slot20</Pieces>
+		<Pieces>BW_Bag4_Slot21</Pieces>
+		<Pieces>BW_Bag4_Slot22</Pieces>
+		<Pieces>BW_Bag4_Slot23</Pieces>
+		<Pieces>BW_Bag4_Slot24</Pieces>
+		<Pieces>BW_Bag4_Slot25</Pieces>
+		<Pieces>BW_Bag4_Slot26</Pieces>
+		<Pieces>BW_Bag4_Slot27</Pieces>
+		<Pieces>BW_Bag4_Slot28</Pieces>
+		<Pieces>BW_Bag4_Slot29</Pieces>
+		<Pieces>BW_Bag4_Slot30</Pieces>
+		<Pieces>BW_Bag4_Slot31</Pieces>
+		<Pieces>BW_Bag4_Slot32</Pieces>
+		<Pieces>BW_Bag4_Slot33</Pieces>
+		<Pieces>BW_Bag4_Slot34</Pieces>
+		<Pieces>BW_Bag4_Slot35</Pieces>
+		<Pieces>BW_Bag4_Slot36</Pieces>
+		<Pieces>BW_Bag4_Slot37</Pieces>
+		<Pieces>BW_Bag4_Slot38</Pieces>
+		<Pieces>BW_Bag4_Slot39</Pieces>
+		<Pieces>BW_Bag4_Slot40</Pieces>
+		<Pieces>BW_Bag4_Slot41</Pieces>
+		<Pieces>BW_Bag4_Slot42</Pieces>
+		<Pieces>BW_Bag4_Slot43</Pieces>
+		<Pieces>BW_Bag4_Slot44</Pieces>
+		<Pieces>BW_Bag4_Slot45</Pieces>
+		<Pieces>BW_Bag4_Slot46</Pieces>
+		<Pieces>BW_Bag4_Slot47</Pieces>
+		<Pieces>BW_Bag4_Slot48</Pieces>
+		<Pieces>BW_Bag4_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag5_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag5_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 5/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag5_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>98</Y></Location>
+		<Pieces>BW_Bag5_Slot0</Pieces>
+		<Pieces>BW_Bag5_Slot1</Pieces>
+		<Pieces>BW_Bag5_Slot2</Pieces>
+		<Pieces>BW_Bag5_Slot3</Pieces>
+		<Pieces>BW_Bag5_Slot4</Pieces>
+		<Pieces>BW_Bag5_Slot5</Pieces>
+		<Pieces>BW_Bag5_Slot6</Pieces>
+		<Pieces>BW_Bag5_Slot7</Pieces>
+		<Pieces>BW_Bag5_Slot8</Pieces>
+		<Pieces>BW_Bag5_Slot9</Pieces>
+		<Pieces>BW_Bag5_Slot10</Pieces>
+		<Pieces>BW_Bag5_Slot11</Pieces>
+		<Pieces>BW_Bag5_Slot12</Pieces>
+		<Pieces>BW_Bag5_Slot13</Pieces>
+		<Pieces>BW_Bag5_Slot14</Pieces>
+		<Pieces>BW_Bag5_Slot15</Pieces>
+		<Pieces>BW_Bag5_Slot16</Pieces>
+		<Pieces>BW_Bag5_Slot17</Pieces>
+		<Pieces>BW_Bag5_Slot18</Pieces>
+		<Pieces>BW_Bag5_Slot19</Pieces>
+		<Pieces>BW_Bag5_Slot20</Pieces>
+		<Pieces>BW_Bag5_Slot21</Pieces>
+		<Pieces>BW_Bag5_Slot22</Pieces>
+		<Pieces>BW_Bag5_Slot23</Pieces>
+		<Pieces>BW_Bag5_Slot24</Pieces>
+		<Pieces>BW_Bag5_Slot25</Pieces>
+		<Pieces>BW_Bag5_Slot26</Pieces>
+		<Pieces>BW_Bag5_Slot27</Pieces>
+		<Pieces>BW_Bag5_Slot28</Pieces>
+		<Pieces>BW_Bag5_Slot29</Pieces>
+		<Pieces>BW_Bag5_Slot30</Pieces>
+		<Pieces>BW_Bag5_Slot31</Pieces>
+		<Pieces>BW_Bag5_Slot32</Pieces>
+		<Pieces>BW_Bag5_Slot33</Pieces>
+		<Pieces>BW_Bag5_Slot34</Pieces>
+		<Pieces>BW_Bag5_Slot35</Pieces>
+		<Pieces>BW_Bag5_Slot36</Pieces>
+		<Pieces>BW_Bag5_Slot37</Pieces>
+		<Pieces>BW_Bag5_Slot38</Pieces>
+		<Pieces>BW_Bag5_Slot39</Pieces>
+		<Pieces>BW_Bag5_Slot40</Pieces>
+		<Pieces>BW_Bag5_Slot41</Pieces>
+		<Pieces>BW_Bag5_Slot42</Pieces>
+		<Pieces>BW_Bag5_Slot43</Pieces>
+		<Pieces>BW_Bag5_Slot44</Pieces>
+		<Pieces>BW_Bag5_Slot45</Pieces>
+		<Pieces>BW_Bag5_Slot46</Pieces>
+		<Pieces>BW_Bag5_Slot47</Pieces>
+		<Pieces>BW_Bag5_Slot48</Pieces>
+		<Pieces>BW_Bag5_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag6_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag6_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 6/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag6_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>178</Y></Location>
+		<Pieces>BW_Bag6_Slot0</Pieces>
+		<Pieces>BW_Bag6_Slot1</Pieces>
+		<Pieces>BW_Bag6_Slot2</Pieces>
+		<Pieces>BW_Bag6_Slot3</Pieces>
+		<Pieces>BW_Bag6_Slot4</Pieces>
+		<Pieces>BW_Bag6_Slot5</Pieces>
+		<Pieces>BW_Bag6_Slot6</Pieces>
+		<Pieces>BW_Bag6_Slot7</Pieces>
+		<Pieces>BW_Bag6_Slot8</Pieces>
+		<Pieces>BW_Bag6_Slot9</Pieces>
+		<Pieces>BW_Bag6_Slot10</Pieces>
+		<Pieces>BW_Bag6_Slot11</Pieces>
+		<Pieces>BW_Bag6_Slot12</Pieces>
+		<Pieces>BW_Bag6_Slot13</Pieces>
+		<Pieces>BW_Bag6_Slot14</Pieces>
+		<Pieces>BW_Bag6_Slot15</Pieces>
+		<Pieces>BW_Bag6_Slot16</Pieces>
+		<Pieces>BW_Bag6_Slot17</Pieces>
+		<Pieces>BW_Bag6_Slot18</Pieces>
+		<Pieces>BW_Bag6_Slot19</Pieces>
+		<Pieces>BW_Bag6_Slot20</Pieces>
+		<Pieces>BW_Bag6_Slot21</Pieces>
+		<Pieces>BW_Bag6_Slot22</Pieces>
+		<Pieces>BW_Bag6_Slot23</Pieces>
+		<Pieces>BW_Bag6_Slot24</Pieces>
+		<Pieces>BW_Bag6_Slot25</Pieces>
+		<Pieces>BW_Bag6_Slot26</Pieces>
+		<Pieces>BW_Bag6_Slot27</Pieces>
+		<Pieces>BW_Bag6_Slot28</Pieces>
+		<Pieces>BW_Bag6_Slot29</Pieces>
+		<Pieces>BW_Bag6_Slot30</Pieces>
+		<Pieces>BW_Bag6_Slot31</Pieces>
+		<Pieces>BW_Bag6_Slot32</Pieces>
+		<Pieces>BW_Bag6_Slot33</Pieces>
+		<Pieces>BW_Bag6_Slot34</Pieces>
+		<Pieces>BW_Bag6_Slot35</Pieces>
+		<Pieces>BW_Bag6_Slot36</Pieces>
+		<Pieces>BW_Bag6_Slot37</Pieces>
+		<Pieces>BW_Bag6_Slot38</Pieces>
+		<Pieces>BW_Bag6_Slot39</Pieces>
+		<Pieces>BW_Bag6_Slot40</Pieces>
+		<Pieces>BW_Bag6_Slot41</Pieces>
+		<Pieces>BW_Bag6_Slot42</Pieces>
+		<Pieces>BW_Bag6_Slot43</Pieces>
+		<Pieces>BW_Bag6_Slot44</Pieces>
+		<Pieces>BW_Bag6_Slot45</Pieces>
+		<Pieces>BW_Bag6_Slot46</Pieces>
+		<Pieces>BW_Bag6_Slot47</Pieces>
+		<Pieces>BW_Bag6_Slot48</Pieces>
+		<Pieces>BW_Bag6_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag7_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag7_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 7/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag7_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>258</Y></Location>
+		<Pieces>BW_Bag7_Slot0</Pieces>
+		<Pieces>BW_Bag7_Slot1</Pieces>
+		<Pieces>BW_Bag7_Slot2</Pieces>
+		<Pieces>BW_Bag7_Slot3</Pieces>
+		<Pieces>BW_Bag7_Slot4</Pieces>
+		<Pieces>BW_Bag7_Slot5</Pieces>
+		<Pieces>BW_Bag7_Slot6</Pieces>
+		<Pieces>BW_Bag7_Slot7</Pieces>
+		<Pieces>BW_Bag7_Slot8</Pieces>
+		<Pieces>BW_Bag7_Slot9</Pieces>
+		<Pieces>BW_Bag7_Slot10</Pieces>
+		<Pieces>BW_Bag7_Slot11</Pieces>
+		<Pieces>BW_Bag7_Slot12</Pieces>
+		<Pieces>BW_Bag7_Slot13</Pieces>
+		<Pieces>BW_Bag7_Slot14</Pieces>
+		<Pieces>BW_Bag7_Slot15</Pieces>
+		<Pieces>BW_Bag7_Slot16</Pieces>
+		<Pieces>BW_Bag7_Slot17</Pieces>
+		<Pieces>BW_Bag7_Slot18</Pieces>
+		<Pieces>BW_Bag7_Slot19</Pieces>
+		<Pieces>BW_Bag7_Slot20</Pieces>
+		<Pieces>BW_Bag7_Slot21</Pieces>
+		<Pieces>BW_Bag7_Slot22</Pieces>
+		<Pieces>BW_Bag7_Slot23</Pieces>
+		<Pieces>BW_Bag7_Slot24</Pieces>
+		<Pieces>BW_Bag7_Slot25</Pieces>
+		<Pieces>BW_Bag7_Slot26</Pieces>
+		<Pieces>BW_Bag7_Slot27</Pieces>
+		<Pieces>BW_Bag7_Slot28</Pieces>
+		<Pieces>BW_Bag7_Slot29</Pieces>
+		<Pieces>BW_Bag7_Slot30</Pieces>
+		<Pieces>BW_Bag7_Slot31</Pieces>
+		<Pieces>BW_Bag7_Slot32</Pieces>
+		<Pieces>BW_Bag7_Slot33</Pieces>
+		<Pieces>BW_Bag7_Slot34</Pieces>
+		<Pieces>BW_Bag7_Slot35</Pieces>
+		<Pieces>BW_Bag7_Slot36</Pieces>
+		<Pieces>BW_Bag7_Slot37</Pieces>
+		<Pieces>BW_Bag7_Slot38</Pieces>
+		<Pieces>BW_Bag7_Slot39</Pieces>
+		<Pieces>BW_Bag7_Slot40</Pieces>
+		<Pieces>BW_Bag7_Slot41</Pieces>
+		<Pieces>BW_Bag7_Slot42</Pieces>
+		<Pieces>BW_Bag7_Slot43</Pieces>
+		<Pieces>BW_Bag7_Slot44</Pieces>
+		<Pieces>BW_Bag7_Slot45</Pieces>
+		<Pieces>BW_Bag7_Slot46</Pieces>
+		<Pieces>BW_Bag7_Slot47</Pieces>
+		<Pieces>BW_Bag7_Slot48</Pieces>
+		<Pieces>BW_Bag7_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag8_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag8_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 8/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag8_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>18</Y></Location>
+		<Pieces>BW_Bag8_Slot0</Pieces>
+		<Pieces>BW_Bag8_Slot1</Pieces>
+		<Pieces>BW_Bag8_Slot2</Pieces>
+		<Pieces>BW_Bag8_Slot3</Pieces>
+		<Pieces>BW_Bag8_Slot4</Pieces>
+		<Pieces>BW_Bag8_Slot5</Pieces>
+		<Pieces>BW_Bag8_Slot6</Pieces>
+		<Pieces>BW_Bag8_Slot7</Pieces>
+		<Pieces>BW_Bag8_Slot8</Pieces>
+		<Pieces>BW_Bag8_Slot9</Pieces>
+		<Pieces>BW_Bag8_Slot10</Pieces>
+		<Pieces>BW_Bag8_Slot11</Pieces>
+		<Pieces>BW_Bag8_Slot12</Pieces>
+		<Pieces>BW_Bag8_Slot13</Pieces>
+		<Pieces>BW_Bag8_Slot14</Pieces>
+		<Pieces>BW_Bag8_Slot15</Pieces>
+		<Pieces>BW_Bag8_Slot16</Pieces>
+		<Pieces>BW_Bag8_Slot17</Pieces>
+		<Pieces>BW_Bag8_Slot18</Pieces>
+		<Pieces>BW_Bag8_Slot19</Pieces>
+		<Pieces>BW_Bag8_Slot20</Pieces>
+		<Pieces>BW_Bag8_Slot21</Pieces>
+		<Pieces>BW_Bag8_Slot22</Pieces>
+		<Pieces>BW_Bag8_Slot23</Pieces>
+		<Pieces>BW_Bag8_Slot24</Pieces>
+		<Pieces>BW_Bag8_Slot25</Pieces>
+		<Pieces>BW_Bag8_Slot26</Pieces>
+		<Pieces>BW_Bag8_Slot27</Pieces>
+		<Pieces>BW_Bag8_Slot28</Pieces>
+		<Pieces>BW_Bag8_Slot29</Pieces>
+		<Pieces>BW_Bag8_Slot30</Pieces>
+		<Pieces>BW_Bag8_Slot31</Pieces>
+		<Pieces>BW_Bag8_Slot32</Pieces>
+		<Pieces>BW_Bag8_Slot33</Pieces>
+		<Pieces>BW_Bag8_Slot34</Pieces>
+		<Pieces>BW_Bag8_Slot35</Pieces>
+		<Pieces>BW_Bag8_Slot36</Pieces>
+		<Pieces>BW_Bag8_Slot37</Pieces>
+		<Pieces>BW_Bag8_Slot38</Pieces>
+		<Pieces>BW_Bag8_Slot39</Pieces>
+		<Pieces>BW_Bag8_Slot40</Pieces>
+		<Pieces>BW_Bag8_Slot41</Pieces>
+		<Pieces>BW_Bag8_Slot42</Pieces>
+		<Pieces>BW_Bag8_Slot43</Pieces>
+		<Pieces>BW_Bag8_Slot44</Pieces>
+		<Pieces>BW_Bag8_Slot45</Pieces>
+		<Pieces>BW_Bag8_Slot46</Pieces>
+		<Pieces>BW_Bag8_Slot47</Pieces>
+		<Pieces>BW_Bag8_Slot48</Pieces>
+		<Pieces>BW_Bag8_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag9_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag9_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 9/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag9_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>98</Y></Location>
+		<Pieces>BW_Bag9_Slot0</Pieces>
+		<Pieces>BW_Bag9_Slot1</Pieces>
+		<Pieces>BW_Bag9_Slot2</Pieces>
+		<Pieces>BW_Bag9_Slot3</Pieces>
+		<Pieces>BW_Bag9_Slot4</Pieces>
+		<Pieces>BW_Bag9_Slot5</Pieces>
+		<Pieces>BW_Bag9_Slot6</Pieces>
+		<Pieces>BW_Bag9_Slot7</Pieces>
+		<Pieces>BW_Bag9_Slot8</Pieces>
+		<Pieces>BW_Bag9_Slot9</Pieces>
+		<Pieces>BW_Bag9_Slot10</Pieces>
+		<Pieces>BW_Bag9_Slot11</Pieces>
+		<Pieces>BW_Bag9_Slot12</Pieces>
+		<Pieces>BW_Bag9_Slot13</Pieces>
+		<Pieces>BW_Bag9_Slot14</Pieces>
+		<Pieces>BW_Bag9_Slot15</Pieces>
+		<Pieces>BW_Bag9_Slot16</Pieces>
+		<Pieces>BW_Bag9_Slot17</Pieces>
+		<Pieces>BW_Bag9_Slot18</Pieces>
+		<Pieces>BW_Bag9_Slot19</Pieces>
+		<Pieces>BW_Bag9_Slot20</Pieces>
+		<Pieces>BW_Bag9_Slot21</Pieces>
+		<Pieces>BW_Bag9_Slot22</Pieces>
+		<Pieces>BW_Bag9_Slot23</Pieces>
+		<Pieces>BW_Bag9_Slot24</Pieces>
+		<Pieces>BW_Bag9_Slot25</Pieces>
+		<Pieces>BW_Bag9_Slot26</Pieces>
+		<Pieces>BW_Bag9_Slot27</Pieces>
+		<Pieces>BW_Bag9_Slot28</Pieces>
+		<Pieces>BW_Bag9_Slot29</Pieces>
+		<Pieces>BW_Bag9_Slot30</Pieces>
+		<Pieces>BW_Bag9_Slot31</Pieces>
+		<Pieces>BW_Bag9_Slot32</Pieces>
+		<Pieces>BW_Bag9_Slot33</Pieces>
+		<Pieces>BW_Bag9_Slot34</Pieces>
+		<Pieces>BW_Bag9_Slot35</Pieces>
+		<Pieces>BW_Bag9_Slot36</Pieces>
+		<Pieces>BW_Bag9_Slot37</Pieces>
+		<Pieces>BW_Bag9_Slot38</Pieces>
+		<Pieces>BW_Bag9_Slot39</Pieces>
+		<Pieces>BW_Bag9_Slot40</Pieces>
+		<Pieces>BW_Bag9_Slot41</Pieces>
+		<Pieces>BW_Bag9_Slot42</Pieces>
+		<Pieces>BW_Bag9_Slot43</Pieces>
+		<Pieces>BW_Bag9_Slot44</Pieces>
+		<Pieces>BW_Bag9_Slot45</Pieces>
+		<Pieces>BW_Bag9_Slot46</Pieces>
+		<Pieces>BW_Bag9_Slot47</Pieces>
+		<Pieces>BW_Bag9_Slot48</Pieces>
+		<Pieces>BW_Bag9_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag10_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag10_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 10/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag10_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>178</Y></Location>
+		<Pieces>BW_Bag10_Slot0</Pieces>
+		<Pieces>BW_Bag10_Slot1</Pieces>
+		<Pieces>BW_Bag10_Slot2</Pieces>
+		<Pieces>BW_Bag10_Slot3</Pieces>
+		<Pieces>BW_Bag10_Slot4</Pieces>
+		<Pieces>BW_Bag10_Slot5</Pieces>
+		<Pieces>BW_Bag10_Slot6</Pieces>
+		<Pieces>BW_Bag10_Slot7</Pieces>
+		<Pieces>BW_Bag10_Slot8</Pieces>
+		<Pieces>BW_Bag10_Slot9</Pieces>
+		<Pieces>BW_Bag10_Slot10</Pieces>
+		<Pieces>BW_Bag10_Slot11</Pieces>
+		<Pieces>BW_Bag10_Slot12</Pieces>
+		<Pieces>BW_Bag10_Slot13</Pieces>
+		<Pieces>BW_Bag10_Slot14</Pieces>
+		<Pieces>BW_Bag10_Slot15</Pieces>
+		<Pieces>BW_Bag10_Slot16</Pieces>
+		<Pieces>BW_Bag10_Slot17</Pieces>
+		<Pieces>BW_Bag10_Slot18</Pieces>
+		<Pieces>BW_Bag10_Slot19</Pieces>
+		<Pieces>BW_Bag10_Slot20</Pieces>
+		<Pieces>BW_Bag10_Slot21</Pieces>
+		<Pieces>BW_Bag10_Slot22</Pieces>
+		<Pieces>BW_Bag10_Slot23</Pieces>
+		<Pieces>BW_Bag10_Slot24</Pieces>
+		<Pieces>BW_Bag10_Slot25</Pieces>
+		<Pieces>BW_Bag10_Slot26</Pieces>
+		<Pieces>BW_Bag10_Slot27</Pieces>
+		<Pieces>BW_Bag10_Slot28</Pieces>
+		<Pieces>BW_Bag10_Slot29</Pieces>
+		<Pieces>BW_Bag10_Slot30</Pieces>
+		<Pieces>BW_Bag10_Slot31</Pieces>
+		<Pieces>BW_Bag10_Slot32</Pieces>
+		<Pieces>BW_Bag10_Slot33</Pieces>
+		<Pieces>BW_Bag10_Slot34</Pieces>
+		<Pieces>BW_Bag10_Slot35</Pieces>
+		<Pieces>BW_Bag10_Slot36</Pieces>
+		<Pieces>BW_Bag10_Slot37</Pieces>
+		<Pieces>BW_Bag10_Slot38</Pieces>
+		<Pieces>BW_Bag10_Slot39</Pieces>
+		<Pieces>BW_Bag10_Slot40</Pieces>
+		<Pieces>BW_Bag10_Slot41</Pieces>
+		<Pieces>BW_Bag10_Slot42</Pieces>
+		<Pieces>BW_Bag10_Slot43</Pieces>
+		<Pieces>BW_Bag10_Slot44</Pieces>
+		<Pieces>BW_Bag10_Slot45</Pieces>
+		<Pieces>BW_Bag10_Slot46</Pieces>
+		<Pieces>BW_Bag10_Slot47</Pieces>
+		<Pieces>BW_Bag10_Slot48</Pieces>
+		<Pieces>BW_Bag10_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag11_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag11_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 11/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag11_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>258</Y></Location>
+		<Pieces>BW_Bag11_Slot0</Pieces>
+		<Pieces>BW_Bag11_Slot1</Pieces>
+		<Pieces>BW_Bag11_Slot2</Pieces>
+		<Pieces>BW_Bag11_Slot3</Pieces>
+		<Pieces>BW_Bag11_Slot4</Pieces>
+		<Pieces>BW_Bag11_Slot5</Pieces>
+		<Pieces>BW_Bag11_Slot6</Pieces>
+		<Pieces>BW_Bag11_Slot7</Pieces>
+		<Pieces>BW_Bag11_Slot8</Pieces>
+		<Pieces>BW_Bag11_Slot9</Pieces>
+		<Pieces>BW_Bag11_Slot10</Pieces>
+		<Pieces>BW_Bag11_Slot11</Pieces>
+		<Pieces>BW_Bag11_Slot12</Pieces>
+		<Pieces>BW_Bag11_Slot13</Pieces>
+		<Pieces>BW_Bag11_Slot14</Pieces>
+		<Pieces>BW_Bag11_Slot15</Pieces>
+		<Pieces>BW_Bag11_Slot16</Pieces>
+		<Pieces>BW_Bag11_Slot17</Pieces>
+		<Pieces>BW_Bag11_Slot18</Pieces>
+		<Pieces>BW_Bag11_Slot19</Pieces>
+		<Pieces>BW_Bag11_Slot20</Pieces>
+		<Pieces>BW_Bag11_Slot21</Pieces>
+		<Pieces>BW_Bag11_Slot22</Pieces>
+		<Pieces>BW_Bag11_Slot23</Pieces>
+		<Pieces>BW_Bag11_Slot24</Pieces>
+		<Pieces>BW_Bag11_Slot25</Pieces>
+		<Pieces>BW_Bag11_Slot26</Pieces>
+		<Pieces>BW_Bag11_Slot27</Pieces>
+		<Pieces>BW_Bag11_Slot28</Pieces>
+		<Pieces>BW_Bag11_Slot29</Pieces>
+		<Pieces>BW_Bag11_Slot30</Pieces>
+		<Pieces>BW_Bag11_Slot31</Pieces>
+		<Pieces>BW_Bag11_Slot32</Pieces>
+		<Pieces>BW_Bag11_Slot33</Pieces>
+		<Pieces>BW_Bag11_Slot34</Pieces>
+		<Pieces>BW_Bag11_Slot35</Pieces>
+		<Pieces>BW_Bag11_Slot36</Pieces>
+		<Pieces>BW_Bag11_Slot37</Pieces>
+		<Pieces>BW_Bag11_Slot38</Pieces>
+		<Pieces>BW_Bag11_Slot39</Pieces>
+		<Pieces>BW_Bag11_Slot40</Pieces>
+		<Pieces>BW_Bag11_Slot41</Pieces>
+		<Pieces>BW_Bag11_Slot42</Pieces>
+		<Pieces>BW_Bag11_Slot43</Pieces>
+		<Pieces>BW_Bag11_Slot44</Pieces>
+		<Pieces>BW_Bag11_Slot45</Pieces>
+		<Pieces>BW_Bag11_Slot46</Pieces>
+		<Pieces>BW_Bag11_Slot47</Pieces>
+		<Pieces>BW_Bag11_Slot48</Pieces>
+		<Pieces>BW_Bag11_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag12_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag12_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 12/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag12_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>18</Y></Location>
+		<Pieces>BW_Bag12_Slot0</Pieces>
+		<Pieces>BW_Bag12_Slot1</Pieces>
+		<Pieces>BW_Bag12_Slot2</Pieces>
+		<Pieces>BW_Bag12_Slot3</Pieces>
+		<Pieces>BW_Bag12_Slot4</Pieces>
+		<Pieces>BW_Bag12_Slot5</Pieces>
+		<Pieces>BW_Bag12_Slot6</Pieces>
+		<Pieces>BW_Bag12_Slot7</Pieces>
+		<Pieces>BW_Bag12_Slot8</Pieces>
+		<Pieces>BW_Bag12_Slot9</Pieces>
+		<Pieces>BW_Bag12_Slot10</Pieces>
+		<Pieces>BW_Bag12_Slot11</Pieces>
+		<Pieces>BW_Bag12_Slot12</Pieces>
+		<Pieces>BW_Bag12_Slot13</Pieces>
+		<Pieces>BW_Bag12_Slot14</Pieces>
+		<Pieces>BW_Bag12_Slot15</Pieces>
+		<Pieces>BW_Bag12_Slot16</Pieces>
+		<Pieces>BW_Bag12_Slot17</Pieces>
+		<Pieces>BW_Bag12_Slot18</Pieces>
+		<Pieces>BW_Bag12_Slot19</Pieces>
+		<Pieces>BW_Bag12_Slot20</Pieces>
+		<Pieces>BW_Bag12_Slot21</Pieces>
+		<Pieces>BW_Bag12_Slot22</Pieces>
+		<Pieces>BW_Bag12_Slot23</Pieces>
+		<Pieces>BW_Bag12_Slot24</Pieces>
+		<Pieces>BW_Bag12_Slot25</Pieces>
+		<Pieces>BW_Bag12_Slot26</Pieces>
+		<Pieces>BW_Bag12_Slot27</Pieces>
+		<Pieces>BW_Bag12_Slot28</Pieces>
+		<Pieces>BW_Bag12_Slot29</Pieces>
+		<Pieces>BW_Bag12_Slot30</Pieces>
+		<Pieces>BW_Bag12_Slot31</Pieces>
+		<Pieces>BW_Bag12_Slot32</Pieces>
+		<Pieces>BW_Bag12_Slot33</Pieces>
+		<Pieces>BW_Bag12_Slot34</Pieces>
+		<Pieces>BW_Bag12_Slot35</Pieces>
+		<Pieces>BW_Bag12_Slot36</Pieces>
+		<Pieces>BW_Bag12_Slot37</Pieces>
+		<Pieces>BW_Bag12_Slot38</Pieces>
+		<Pieces>BW_Bag12_Slot39</Pieces>
+		<Pieces>BW_Bag12_Slot40</Pieces>
+		<Pieces>BW_Bag12_Slot41</Pieces>
+		<Pieces>BW_Bag12_Slot42</Pieces>
+		<Pieces>BW_Bag12_Slot43</Pieces>
+		<Pieces>BW_Bag12_Slot44</Pieces>
+		<Pieces>BW_Bag12_Slot45</Pieces>
+		<Pieces>BW_Bag12_Slot46</Pieces>
+		<Pieces>BW_Bag12_Slot47</Pieces>
+		<Pieces>BW_Bag12_Slot48</Pieces>
+		<Pieces>BW_Bag12_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag13_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag13_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 13/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag13_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>98</Y></Location>
+		<Pieces>BW_Bag13_Slot0</Pieces>
+		<Pieces>BW_Bag13_Slot1</Pieces>
+		<Pieces>BW_Bag13_Slot2</Pieces>
+		<Pieces>BW_Bag13_Slot3</Pieces>
+		<Pieces>BW_Bag13_Slot4</Pieces>
+		<Pieces>BW_Bag13_Slot5</Pieces>
+		<Pieces>BW_Bag13_Slot6</Pieces>
+		<Pieces>BW_Bag13_Slot7</Pieces>
+		<Pieces>BW_Bag13_Slot8</Pieces>
+		<Pieces>BW_Bag13_Slot9</Pieces>
+		<Pieces>BW_Bag13_Slot10</Pieces>
+		<Pieces>BW_Bag13_Slot11</Pieces>
+		<Pieces>BW_Bag13_Slot12</Pieces>
+		<Pieces>BW_Bag13_Slot13</Pieces>
+		<Pieces>BW_Bag13_Slot14</Pieces>
+		<Pieces>BW_Bag13_Slot15</Pieces>
+		<Pieces>BW_Bag13_Slot16</Pieces>
+		<Pieces>BW_Bag13_Slot17</Pieces>
+		<Pieces>BW_Bag13_Slot18</Pieces>
+		<Pieces>BW_Bag13_Slot19</Pieces>
+		<Pieces>BW_Bag13_Slot20</Pieces>
+		<Pieces>BW_Bag13_Slot21</Pieces>
+		<Pieces>BW_Bag13_Slot22</Pieces>
+		<Pieces>BW_Bag13_Slot23</Pieces>
+		<Pieces>BW_Bag13_Slot24</Pieces>
+		<Pieces>BW_Bag13_Slot25</Pieces>
+		<Pieces>BW_Bag13_Slot26</Pieces>
+		<Pieces>BW_Bag13_Slot27</Pieces>
+		<Pieces>BW_Bag13_Slot28</Pieces>
+		<Pieces>BW_Bag13_Slot29</Pieces>
+		<Pieces>BW_Bag13_Slot30</Pieces>
+		<Pieces>BW_Bag13_Slot31</Pieces>
+		<Pieces>BW_Bag13_Slot32</Pieces>
+		<Pieces>BW_Bag13_Slot33</Pieces>
+		<Pieces>BW_Bag13_Slot34</Pieces>
+		<Pieces>BW_Bag13_Slot35</Pieces>
+		<Pieces>BW_Bag13_Slot36</Pieces>
+		<Pieces>BW_Bag13_Slot37</Pieces>
+		<Pieces>BW_Bag13_Slot38</Pieces>
+		<Pieces>BW_Bag13_Slot39</Pieces>
+		<Pieces>BW_Bag13_Slot40</Pieces>
+		<Pieces>BW_Bag13_Slot41</Pieces>
+		<Pieces>BW_Bag13_Slot42</Pieces>
+		<Pieces>BW_Bag13_Slot43</Pieces>
+		<Pieces>BW_Bag13_Slot44</Pieces>
+		<Pieces>BW_Bag13_Slot45</Pieces>
+		<Pieces>BW_Bag13_Slot46</Pieces>
+		<Pieces>BW_Bag13_Slot47</Pieces>
+		<Pieces>BW_Bag13_Slot48</Pieces>
+		<Pieces>BW_Bag13_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag14_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag14_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 14/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag14_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>178</Y></Location>
+		<Pieces>BW_Bag14_Slot0</Pieces>
+		<Pieces>BW_Bag14_Slot1</Pieces>
+		<Pieces>BW_Bag14_Slot2</Pieces>
+		<Pieces>BW_Bag14_Slot3</Pieces>
+		<Pieces>BW_Bag14_Slot4</Pieces>
+		<Pieces>BW_Bag14_Slot5</Pieces>
+		<Pieces>BW_Bag14_Slot6</Pieces>
+		<Pieces>BW_Bag14_Slot7</Pieces>
+		<Pieces>BW_Bag14_Slot8</Pieces>
+		<Pieces>BW_Bag14_Slot9</Pieces>
+		<Pieces>BW_Bag14_Slot10</Pieces>
+		<Pieces>BW_Bag14_Slot11</Pieces>
+		<Pieces>BW_Bag14_Slot12</Pieces>
+		<Pieces>BW_Bag14_Slot13</Pieces>
+		<Pieces>BW_Bag14_Slot14</Pieces>
+		<Pieces>BW_Bag14_Slot15</Pieces>
+		<Pieces>BW_Bag14_Slot16</Pieces>
+		<Pieces>BW_Bag14_Slot17</Pieces>
+		<Pieces>BW_Bag14_Slot18</Pieces>
+		<Pieces>BW_Bag14_Slot19</Pieces>
+		<Pieces>BW_Bag14_Slot20</Pieces>
+		<Pieces>BW_Bag14_Slot21</Pieces>
+		<Pieces>BW_Bag14_Slot22</Pieces>
+		<Pieces>BW_Bag14_Slot23</Pieces>
+		<Pieces>BW_Bag14_Slot24</Pieces>
+		<Pieces>BW_Bag14_Slot25</Pieces>
+		<Pieces>BW_Bag14_Slot26</Pieces>
+		<Pieces>BW_Bag14_Slot27</Pieces>
+		<Pieces>BW_Bag14_Slot28</Pieces>
+		<Pieces>BW_Bag14_Slot29</Pieces>
+		<Pieces>BW_Bag14_Slot30</Pieces>
+		<Pieces>BW_Bag14_Slot31</Pieces>
+		<Pieces>BW_Bag14_Slot32</Pieces>
+		<Pieces>BW_Bag14_Slot33</Pieces>
+		<Pieces>BW_Bag14_Slot34</Pieces>
+		<Pieces>BW_Bag14_Slot35</Pieces>
+		<Pieces>BW_Bag14_Slot36</Pieces>
+		<Pieces>BW_Bag14_Slot37</Pieces>
+		<Pieces>BW_Bag14_Slot38</Pieces>
+		<Pieces>BW_Bag14_Slot39</Pieces>
+		<Pieces>BW_Bag14_Slot40</Pieces>
+		<Pieces>BW_Bag14_Slot41</Pieces>
+		<Pieces>BW_Bag14_Slot42</Pieces>
+		<Pieces>BW_Bag14_Slot43</Pieces>
+		<Pieces>BW_Bag14_Slot44</Pieces>
+		<Pieces>BW_Bag14_Slot45</Pieces>
+		<Pieces>BW_Bag14_Slot46</Pieces>
+		<Pieces>BW_Bag14_Slot47</Pieces>
+		<Pieces>BW_Bag14_Slot48</Pieces>
+		<Pieces>BW_Bag14_Slot49</Pieces>
+	</TileLayoutBox>
+	<InvSlot item="BW_Bag15_Slot0">
+		<RelativePosition>true</RelativePosition>
+		<Size><CX>40</CX><CY>40</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/0</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot1">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/1</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot2">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/2</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot3">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/3</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot4">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/4</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot5">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/5</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot6">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/6</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot7">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/7</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot8">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/8</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot9">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/9</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot10">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/10</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot11">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/11</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot12">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/12</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot13">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/13</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot14">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/14</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot15">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/15</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot16">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/16</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot17">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/17</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot18">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/18</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot19">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/19</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot20">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/20</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot21">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/21</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot22">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/22</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot23">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/23</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot24">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/24</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot25">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/25</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot26">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/26</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot27">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/27</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot28">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/28</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot29">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/29</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot30">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/30</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot31">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/31</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot32">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/32</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot33">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/33</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot34">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/34</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot35">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/35</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot36">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/36</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot37">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/37</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot38">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/38</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot39">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/39</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot40">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/40</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot41">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/41</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot42">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/42</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot43">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/43</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot44">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/44</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot45">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/45</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot46">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/46</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot47">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/47</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot48">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/48</EQType>
+	</InvSlot>
+	<InvSlot item="BW_Bag15_Slot49">
+		<RelativePosition>true</RelativePosition>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Bank 15/49</EQType>
+	</InvSlot>
+	<TileLayoutBox item="BW_Bag15_Contents">
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorOffset>44</LeftAnchorOffset>
+		<Style_Transparent>true</Style_Transparent>
+		<Spacing>0</Spacing>
+		<SecondarySpacing>0</SecondarySpacing>
+		<HorizontalFirst>true</HorizontalFirst>
+		<AnchorToTop>true</AnchorToTop>
+		<AnchorToLeft>true</AnchorToLeft>
+		<FirstPieceTemplate>true</FirstPieceTemplate>
+		<SnapToChildren>true</SnapToChildren>
+		<Location><X>0</X><Y>258</Y></Location>
+		<Pieces>BW_Bag15_Slot0</Pieces>
+		<Pieces>BW_Bag15_Slot1</Pieces>
+		<Pieces>BW_Bag15_Slot2</Pieces>
+		<Pieces>BW_Bag15_Slot3</Pieces>
+		<Pieces>BW_Bag15_Slot4</Pieces>
+		<Pieces>BW_Bag15_Slot5</Pieces>
+		<Pieces>BW_Bag15_Slot6</Pieces>
+		<Pieces>BW_Bag15_Slot7</Pieces>
+		<Pieces>BW_Bag15_Slot8</Pieces>
+		<Pieces>BW_Bag15_Slot9</Pieces>
+		<Pieces>BW_Bag15_Slot10</Pieces>
+		<Pieces>BW_Bag15_Slot11</Pieces>
+		<Pieces>BW_Bag15_Slot12</Pieces>
+		<Pieces>BW_Bag15_Slot13</Pieces>
+		<Pieces>BW_Bag15_Slot14</Pieces>
+		<Pieces>BW_Bag15_Slot15</Pieces>
+		<Pieces>BW_Bag15_Slot16</Pieces>
+		<Pieces>BW_Bag15_Slot17</Pieces>
+		<Pieces>BW_Bag15_Slot18</Pieces>
+		<Pieces>BW_Bag15_Slot19</Pieces>
+		<Pieces>BW_Bag15_Slot20</Pieces>
+		<Pieces>BW_Bag15_Slot21</Pieces>
+		<Pieces>BW_Bag15_Slot22</Pieces>
+		<Pieces>BW_Bag15_Slot23</Pieces>
+		<Pieces>BW_Bag15_Slot24</Pieces>
+		<Pieces>BW_Bag15_Slot25</Pieces>
+		<Pieces>BW_Bag15_Slot26</Pieces>
+		<Pieces>BW_Bag15_Slot27</Pieces>
+		<Pieces>BW_Bag15_Slot28</Pieces>
+		<Pieces>BW_Bag15_Slot29</Pieces>
+		<Pieces>BW_Bag15_Slot30</Pieces>
+		<Pieces>BW_Bag15_Slot31</Pieces>
+		<Pieces>BW_Bag15_Slot32</Pieces>
+		<Pieces>BW_Bag15_Slot33</Pieces>
+		<Pieces>BW_Bag15_Slot34</Pieces>
+		<Pieces>BW_Bag15_Slot35</Pieces>
+		<Pieces>BW_Bag15_Slot36</Pieces>
+		<Pieces>BW_Bag15_Slot37</Pieces>
+		<Pieces>BW_Bag15_Slot38</Pieces>
+		<Pieces>BW_Bag15_Slot39</Pieces>
+		<Pieces>BW_Bag15_Slot40</Pieces>
+		<Pieces>BW_Bag15_Slot41</Pieces>
+		<Pieces>BW_Bag15_Slot42</Pieces>
+		<Pieces>BW_Bag15_Slot43</Pieces>
+		<Pieces>BW_Bag15_Slot44</Pieces>
+		<Pieces>BW_Bag15_Slot45</Pieces>
+		<Pieces>BW_Bag15_Slot46</Pieces>
+		<Pieces>BW_Bag15_Slot47</Pieces>
+		<Pieces>BW_Bag15_Slot48</Pieces>
+		<Pieces>BW_Bag15_Slot49</Pieces>
+	</TileLayoutBox>
+	<Page item="BW_BagsPage0">
+		<RelativePosition>true</RelativePosition>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<TabText>Bags 1-4</TabText>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Pieces>BW_BankSlot0</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag0_Contents</Pieces>
+		<Pieces>BW_BankSlot1</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag1_Contents</Pieces>
+		<Pieces>BW_BankSlot2</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag2_Contents</Pieces>
+		<Pieces>BW_BankSlot3</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag3_Contents</Pieces>
+	</Page>
+	<Page item="BW_BagsPage1">
+		<RelativePosition>true</RelativePosition>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<TabText>Bags 5-8</TabText>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Pieces>BW_BankSlot4</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag4_Contents</Pieces>
+		<Pieces>BW_BankSlot5</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag5_Contents</Pieces>
+		<Pieces>BW_BankSlot6</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag6_Contents</Pieces>
+		<Pieces>BW_BankSlot7</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag7_Contents</Pieces>
+	</Page>
+	<Page item="BW_BagsPage2">
+		<RelativePosition>true</RelativePosition>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<TabText>Bags 9-12</TabText>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Pieces>BW_BankSlot8</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag8_Contents</Pieces>
+		<Pieces>BW_BankSlot9</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag9_Contents</Pieces>
+		<Pieces>BW_BankSlot10</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag10_Contents</Pieces>
+		<Pieces>BW_BankSlot11</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag11_Contents</Pieces>
+	</Page>
+	<Page item="BW_BagsPage3">
+		<RelativePosition>true</RelativePosition>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<TabText>Bags 13-16</TabText>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Pieces>BW_BankSlot12</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag12_Contents</Pieces>
+		<Pieces>BW_BankSlot13</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag13_Contents</Pieces>
+		<Pieces>BW_BankSlot14</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag14_Contents</Pieces>
+		<Pieces>BW_BankSlot15</Pieces>
+		<Pieces>TileLayoutBox:BW_Bag15_Contents</Pieces>
+	</Page>
+	<TabBox item="BW_Subwindows">
+		<ScreenID>BW_Subwindows</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<TabBorderTemplate>FT_DefTabBorder</TabBorderTemplate>
+		<PageBorderTemplate>FT_DefPageBorder</PageBorderTemplate>
+		<Pages>Page:BW_BagsPage0</Pages>
+		<Pages>Page:BW_BagsPage1</Pages>
+		<Pages>Page:BW_BagsPage2</Pages>
+		<Pages>Page:BW_BagsPage3</Pages>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<RightAnchorOffset>1</RightAnchorOffset>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<BottomAnchorOffset>66</BottomAnchorOffset>
+	</TabBox>
 	<Screen item="BankWnd">
 		<!--<ScreenID/>-->
 		<!--<Font/>-->
@@ -636,8 +5724,8 @@
 			<Y>25</Y>
 		</Location>
 		<Size>
-			<CX>257</CX>
-			<CY>227</CY>
+			<CX>1085</CX>
+			<CY>478</CY>
 		</Size>
 		<Text>Bank</Text>
 		<Style_Transparent>false</Style_Transparent>
@@ -653,24 +5741,9 @@
 		<KeepOnScreenOffset>
 			<X>-3</X>
 			<Y>-3</Y>
-		</KeepOnScreenOffset>			
+		</KeepOnScreenOffset>
+		<Pieces>BW_Subwindows</Pieces>
 		<Pieces>BW_BankerName</Pieces>
-		<Pieces>BW_BankSlot0</Pieces>
-		<Pieces>BW_BankSlot1</Pieces>
-		<Pieces>BW_BankSlot2</Pieces>
-		<Pieces>BW_BankSlot3</Pieces>
-		<Pieces>BW_BankSlot4</Pieces>
-		<Pieces>BW_BankSlot5</Pieces>
-		<Pieces>BW_BankSlot6</Pieces>
-		<Pieces>BW_BankSlot7</Pieces>
-		<Pieces>BW_BankSlot8</Pieces>
-		<Pieces>BW_BankSlot9</Pieces>
-		<Pieces>BW_BankSlot10</Pieces>
-		<Pieces>BW_BankSlot11</Pieces>
-		<Pieces>BW_BankSlot12</Pieces>
-		<Pieces>BW_BankSlot13</Pieces>
-		<Pieces>BW_BankSlot14</Pieces>
-		<Pieces>BW_BankSlot15</Pieces>
 		<Pieces>BW_AutoButton</Pieces>
 		<Pieces>BW_SharedBankSlot0</Pieces>
 		<Pieces>BW_SharedBankSlot1</Pieces>

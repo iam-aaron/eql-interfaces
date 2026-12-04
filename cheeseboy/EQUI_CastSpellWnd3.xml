@@ -1363,13 +1363,14 @@
 			<CY>24</CY>
 		</Size>
 		<Pieces>CSPW_SpellBookV</Pieces>
+		<Style_Transparent>true</Style_Transparent>
 		<Style_Sizable>false</Style_Sizable>
 	</Screen>
 	<Screen item="CSPW_HorizontalOrientationTemplate">
 		<ScreenID>CSPW_HorizontalOrientationTemplate</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>1</TopAnchorOffset>		
+		<TopAnchorOffset>25</TopAnchorOffset>		
 		<BottomAnchorOffset>1</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>24</RightAnchorOffset>	
@@ -1384,7 +1385,7 @@
 		<ScreenID>CSPW_VerticalOrientationTemplate</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>1</TopAnchorOffset>
+		<TopAnchorOffset>25</TopAnchorOffset>
 		<BottomAnchorOffset>26</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
 		<RightAnchorOffset>0</RightAnchorOffset>
@@ -1402,7 +1403,7 @@
 		<AutoStretch>true</AutoStretch>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Style_Transparent>false</Style_Transparent>
+		<Style_Transparent>true</Style_Transparent>
 		<Style_TransparentControl>true</Style_TransparentControl>
 		<Spacing>2</Spacing>
 		<SecondarySpacing>2</SecondarySpacing>
@@ -1431,8 +1432,8 @@
 		<ScreenID>CSPW_HorizontalOrientationBook</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>8</TopAnchorOffset>
-		<BottomAnchorOffset>31</BottomAnchorOffset>
+		<TopAnchorOffset>32</TopAnchorOffset>
+		<BottomAnchorOffset>55</BottomAnchorOffset>
 		<LeftAnchorOffset>23</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>	
 		<TopAnchorToTop>true</TopAnchorToTop>
@@ -1456,11 +1457,153 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<Style_Transparent>false</Style_Transparent>
+		<Style_Transparent>true</Style_Transparent>
 		<UseInLayoutVertical>false</UseInLayoutVertical>
 		<UseInLayoutHorizontal>false</UseInLayoutHorizontal>
 		<AlignCenter>true</AlignCenter>
 		<Pieces>CSPW_ScreenSpellBookV</Pieces>
+	</Screen>
+	<Ui2DAnimation item="CB_SpellFooterLeft">
+		<Cycle>false</Cycle>
+		<Frames>
+			<Texture>cheeseboy_leather_titlebar.tga</Texture>
+			<Location>
+				<X>0</X>
+				<Y>16</Y>
+			</Location>
+			<Size>
+				<CX>14</CX>
+				<CY>16</CY>
+			</Size>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="CB_SpellFooterMiddle">
+		<Cycle>false</Cycle>
+		<Frames>
+			<Texture>cheeseboy_leather_titlebar.tga</Texture>
+			<Location>
+				<X>16</X>
+				<Y>16</Y>
+			</Location>
+			<Size>
+				<CX>64</CX>
+				<CY>16</CY>
+			</Size>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="CB_SpellFooterRight">
+		<Cycle>false</Cycle>
+		<Frames>
+			<Texture>cheeseboy_leather_titlebar.tga</Texture>
+			<Location>
+				<X>82</X>
+				<Y>16</Y>
+			</Location>
+			<Size>
+				<CX>14</CX>
+				<CY>16</CY>
+			</Size>
+		</Frames>
+	</Ui2DAnimation>
+	<StaticAnimation item="CB_SpellFooterLeftPiece">
+		<ScreenID>CB_SpellFooterLeftPiece</ScreenID>
+		<Animation>CB_SpellFooterLeft</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>24</TopAnchorOffset>
+		<BottomAnchorOffset>0</BottomAnchorOffset>
+		<LeftAnchorOffset>0</LeftAnchorOffset>
+		<RightAnchorOffset>14</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<UseInLayoutVertical>false</UseInLayoutVertical>
+		<UseInLayoutHorizontal>false</UseInLayoutHorizontal>
+	</StaticAnimation>
+	<StaticAnimation item="CB_SpellFooterMiddlePiece">
+		<ScreenID>CB_SpellFooterMiddlePiece</ScreenID>
+		<Animation>CB_SpellFooterMiddle</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>24</TopAnchorOffset>
+		<BottomAnchorOffset>0</BottomAnchorOffset>
+		<LeftAnchorOffset>14</LeftAnchorOffset>
+		<RightAnchorOffset>14</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<UseInLayoutVertical>false</UseInLayoutVertical>
+		<UseInLayoutHorizontal>false</UseInLayoutHorizontal>
+	</StaticAnimation>
+	<StaticAnimation item="CB_SpellFooterRightPiece">
+		<ScreenID>CB_SpellFooterRightPiece</ScreenID>
+		<Animation>CB_SpellFooterRight</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>24</TopAnchorOffset>
+		<BottomAnchorOffset>0</BottomAnchorOffset>
+		<LeftAnchorOffset>14</LeftAnchorOffset>
+		<RightAnchorOffset>0</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<UseInLayoutVertical>false</UseInLayoutVertical>
+		<UseInLayoutHorizontal>false</UseInLayoutHorizontal>
+	</StaticAnimation>
+	<StaticAnimation item="CB_SpellHeaderLeftPiece">
+		<ScreenID>CB_SpellHeaderLeftPiece</ScreenID>
+		<Animation>CB_LeatherTitleLeft</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>24</BottomAnchorOffset>
+		<LeftAnchorOffset>0</LeftAnchorOffset>
+		<RightAnchorOffset>14</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+	</StaticAnimation>
+	<StaticAnimation item="CB_SpellHeaderMiddlePiece">
+		<ScreenID>CB_SpellHeaderMiddlePiece</ScreenID>
+		<Animation>CB_LeatherTitleMiddle</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>24</BottomAnchorOffset>
+		<LeftAnchorOffset>14</LeftAnchorOffset>
+		<RightAnchorOffset>14</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+	</StaticAnimation>
+	<StaticAnimation item="CB_SpellHeaderRightPiece">
+		<ScreenID>CB_SpellHeaderRightPiece</ScreenID>
+		<Animation>CB_LeatherTitleRight</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>24</BottomAnchorOffset>
+		<LeftAnchorOffset>14</LeftAnchorOffset>
+		<RightAnchorOffset>0</RightAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+	</StaticAnimation>
+	<Screen item="CB_SpellHeader">
+		<ScreenID>CB_SpellHeader</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchHorizontal>true</AutoStretchHorizontal>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Size>
+			<CX>55</CX>
+			<CY>24</CY>
+		</Size>
+		<Style_Transparent>true</Style_Transparent>
+		<Style_TransparentControl>true</Style_TransparentControl>
+		<Style_Border>false</Style_Border>
+		<Pieces>CB_SpellHeaderLeftPiece</Pieces>
+		<Pieces>CB_SpellHeaderMiddlePiece</Pieces>
+		<Pieces>CB_SpellHeaderRightPiece</Pieces>
 	</Screen>
 	<LayoutVertical item="CSPW_LayoutV">
 		<Padding>0</Padding>
@@ -1477,7 +1620,7 @@
 		</Location>
 		<Size>
 			<CX>55</CX>
-			<CY>373</CY>
+			<CY>397</CY>
 		</Size>
 		<KeepOnScreen>true</KeepOnScreen>
 		<KeepOnScreenOffset>
@@ -1485,9 +1628,9 @@
 			<Y>-3</Y>
 		</KeepOnScreenOffset>			
 		<Text>Spells</Text>
-		<Style_Transparent>false</Style_Transparent>
+		<Style_Transparent>true</Style_Transparent>
 		<TooltipReference>Allows you to cast your memorized spells</TooltipReference>
-		<DrawTemplate>WDT_RoundedNoTitle</DrawTemplate>
+		<DrawTemplate>WDT_RoundedNoTitleTransparentNoArrow</DrawTemplate>
 		<Style_Titlebar>false</Style_Titlebar>
 		<Style_Closebox>false</Style_Closebox>
 		<Style_Minimizebox>false</Style_Minimizebox>
@@ -1495,7 +1638,11 @@
 		<Style_Sizable>true</Style_Sizable>
 		<Style_ClientMovable>true</Style_ClientMovable>
 		<Escapable>false</Escapable>
+		<Pieces>Screen:CB_SpellHeader</Pieces>
 		<Pieces>TileLayoutBox:CSPW_SpellGemLayout</Pieces>
+		<Pieces>CB_SpellFooterLeftPiece</Pieces>
+		<Pieces>CB_SpellFooterMiddlePiece</Pieces>
+		<Pieces>CB_SpellFooterRightPiece</Pieces>
 		<Pieces>Screen:CSPW_VerticalOrientationBook</Pieces>
 		<Pieces>Screen:CSPW_HorizontalOrientationBook</Pieces>
 		<Pieces>Screen:CSPW_HorizontalOrientationTemplate</Pieces>

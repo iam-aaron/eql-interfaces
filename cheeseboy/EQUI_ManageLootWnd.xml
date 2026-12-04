@@ -26,7 +26,7 @@
 			<CY>40</CY>
 		</DecalSize>
 		<ButtonDrawTemplate>
-			<Normal>RedIconBackground</Normal>
+			<Normal>CB_DefaultRedIconBackground</Normal>
 			<NormalDecal>BuffIcons</NormalDecal>
 		</ButtonDrawTemplate>
 	</Button>

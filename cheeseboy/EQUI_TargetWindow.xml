@@ -90,12 +90,12 @@
     <Animation>A_TargetBoxTop</Animation>
     <AutoDraw>false</AutoDraw>
     <AutoStretch>true</AutoStretch>
-    <TopAnchorOffset>72</TopAnchorOffset>
-    <BottomAnchorOffset>73</BottomAnchorOffset>
+    <TopAnchorOffset>44</TopAnchorOffset>
+    <BottomAnchorOffset>43</BottomAnchorOffset>
     <LeftAnchorOffset>1</LeftAnchorOffset>
     <RightAnchorOffset>1</RightAnchorOffset>
-    <TopAnchorToTop>true</TopAnchorToTop>
-    <BottomAnchorToTop>true</BottomAnchorToTop>
+    <TopAnchorToTop>false</TopAnchorToTop>
+    <BottomAnchorToTop>false</BottomAnchorToTop>
     <LeftAnchorToLeft>true</LeftAnchorToLeft>
     <RightAnchorToLeft>false</RightAnchorToLeft>
   </StaticAnimation>
@@ -120,11 +120,11 @@
     <Animation>A_TargetBoxLeft</Animation>
     <AutoDraw>false</AutoDraw>
     <AutoStretch>true</AutoStretch>
-    <TopAnchorOffset>73</TopAnchorOffset>
+    <TopAnchorOffset>43</TopAnchorOffset>
     <BottomAnchorOffset>5</BottomAnchorOffset>
     <LeftAnchorOffset>1</LeftAnchorOffset>
     <RightAnchorOffset>2</RightAnchorOffset>
-    <TopAnchorToTop>true</TopAnchorToTop>
+    <TopAnchorToTop>false</TopAnchorToTop>
     <BottomAnchorToTop>false</BottomAnchorToTop>
     <LeftAnchorToLeft>true</LeftAnchorToLeft>
     <RightAnchorToLeft>true</RightAnchorToLeft>
@@ -135,11 +135,11 @@
     <Animation>A_TargetBoxRight</Animation>
     <AutoDraw>false</AutoDraw>
     <AutoStretch>true</AutoStretch>
-    <TopAnchorOffset>73</TopAnchorOffset>
+    <TopAnchorOffset>43</TopAnchorOffset>
     <BottomAnchorOffset>5</BottomAnchorOffset>
     <LeftAnchorOffset>2</LeftAnchorOffset>
     <RightAnchorOffset>1</RightAnchorOffset>
-    <TopAnchorToTop>true</TopAnchorToTop>
+    <TopAnchorToTop>false</TopAnchorToTop>
     <BottomAnchorToTop>false</BottomAnchorToTop>
     <LeftAnchorToLeft>false</LeftAnchorToLeft>
     <RightAnchorToLeft>false</RightAnchorToLeft>
@@ -172,8 +172,11 @@
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<AlignLeft>true</AlignLeft>
-		<TopAnchorOffset>93</TopAnchorOffset>
-		<BottomAnchorOffset>105</BottomAnchorOffset>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>14</BottomAnchorOffset>
+		<LeftAnchorOffset>276</LeftAnchorOffset>
+		<RightAnchorOffset>254</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<BottomAnchorToTop>true</BottomAnchorToTop>
 		<FontShadow>true</FontShadow>	
@@ -188,10 +191,11 @@
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<AlignCenter>true</AlignCenter>
-		<TopAnchorOffset>93</TopAnchorOffset>
-		<LeftAnchorOffset>20</LeftAnchorOffset>
-		<RightAnchorOffset>20</RightAnchorOffset>
-		<BottomAnchorOffset>105</BottomAnchorOffset>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<LeftAnchorOffset>254</LeftAnchorOffset>
+		<RightAnchorOffset>219</RightAnchorOffset>
+		<BottomAnchorOffset>14</BottomAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<BottomAnchorToTop>true</BottomAnchorToTop>		
 		<FontShadow>true</FontShadow>	
@@ -206,9 +210,11 @@
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<AlignRight>true</AlignRight>
-		<TopAnchorOffset>93</TopAnchorOffset>
-		<BottomAnchorOffset>105</BottomAnchorOffset>
-		<LeftAnchorOffset>35</LeftAnchorOffset>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>14</BottomAnchorOffset>
+		<LeftAnchorOffset>219</LeftAnchorOffset>
+		<RightAnchorOffset>196</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<BottomAnchorToTop>true</BottomAnchorToTop>		
 		<FontShadow>true</FontShadow>
@@ -242,10 +248,10 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>15</TopAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorOffset>14</TopAnchorOffset>
+		<BottomAnchorOffset>30</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
-		<RightAnchorOffset>1</RightAnchorOffset>
+		<RightAnchorOffset>196</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 	</Gauge>
  
@@ -259,7 +265,7 @@
 		<RelativePosition>true</RelativePosition>
 		<GaugeOffsetY>-1000</GaugeOffsetY>
 		<TextOffsetX>2</TextOffsetX>
-		<TextOffsetY>3</TextOffsetY>
+		<TextOffsetY>1</TextOffsetY>
 		<FontShadow>true</FontShadow>
 		<Font>3</Font>
 		<Style_Transparent>false</Style_Transparent>
@@ -274,10 +280,10 @@
 		<GaugeDrawTemplate>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>15</TopAnchorOffset>
-		<BottomAnchorOffset>35</BottomAnchorOffset>
+		<TopAnchorOffset>14</TopAnchorOffset>
+		<BottomAnchorOffset>30</BottomAnchorOffset>
 		<LeftAnchorOffset>2</LeftAnchorOffset>
-		<RightAnchorOffset>25</RightAnchorOffset>
+		<RightAnchorOffset>261</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 	</Gauge>
  
@@ -285,16 +291,17 @@
 		<ScreenID>HPLabel</ScreenID>
 		<EQType>29</EQType>
 		<RelativePosition>true</RelativePosition>
-		<Font>4</Font>
+		<Font>3</Font>
 		<Text>100</Text>
 		<NoWrap>true</NoWrap>
 		<AlignRight>true</AlignRight>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>17</TopAnchorOffset>
-		<BottomAnchorOffset>36</BottomAnchorOffset>
-		<LeftAnchorOffset>0</LeftAnchorOffset>
-		<RightAnchorOffset>3</RightAnchorOffset>
+		<TopAnchorOffset>14</TopAnchorOffset>
+		<BottomAnchorOffset>30</BottomAnchorOffset>
+		<LeftAnchorOffset>259</LeftAnchorOffset>
+		<RightAnchorOffset>198</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<FontShadow>true</FontShadow>
 	</Label>
   
@@ -313,9 +320,9 @@
 		<AutoStretch>true</AutoStretch>
 		<TopAnchorOffset>-1</TopAnchorOffset>
 		<BottomAnchorOffset>14</BottomAnchorOffset>
-		<LeftAnchorOffset>20</LeftAnchorOffset>
-		<RightAnchorOffset>125</RightAnchorOffset>
-		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<LeftAnchorOffset>24</LeftAnchorOffset>
+		<RightAnchorOffset>276</RightAnchorOffset>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<FontShadow>true</FontShadow>
 	</Label>
@@ -332,7 +339,7 @@
 		<TopAnchorOffset>-1</TopAnchorOffset>
 		<BottomAnchorOffset>15</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
-		<RightAnchorOffset>30</RightAnchorOffset>
+		<RightAnchorOffset>23</RightAnchorOffset>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<FontShadow>true</FontShadow>
@@ -351,7 +358,7 @@
 		<RelativePosition>true</RelativePosition>
 		<GaugeOffsetY>0</GaugeOffsetY>
 		<TextOffsetX>2</TextOffsetX>
-		<TextOffsetY>-2</TextOffsetY>
+		<TextOffsetY>-1000</TextOffsetY>
 		<FontShadow>true</FontShadow>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -369,17 +376,41 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>72</TopAnchorOffset>
-		<BottomAnchorOffset>82</BottomAnchorOffset>
-		<LeftAnchorOffset>25</LeftAnchorOffset>
+		<TopAnchorOffset>14</TopAnchorOffset>
+		<BottomAnchorOffset>30</BottomAnchorOffset>
+		<LeftAnchorOffset>184</LeftAnchorOffset>
 		<RightAnchorOffset>1</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 	</Gauge>
+
+	<Label item="TTargetOfTarget_Name">
+		<ScreenID>TTargetOfTarget_Name</ScreenID>
+		<EQType>135</EQType>
+		<Font>3</Font>
+		<TextColor>
+			<R>240</R>
+			<G>240</G>
+			<B>240</B>
+		</TextColor>
+		<RelativePosition>true</RelativePosition>
+		<Text />
+		<NoWrap>true</NoWrap>
+		<AlignLeft>true</AlignLeft>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>14</TopAnchorOffset>
+		<BottomAnchorOffset>30</BottomAnchorOffset>
+		<LeftAnchorOffset>182</LeftAnchorOffset>
+		<RightAnchorOffset>44</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<FontShadow>true</FontShadow>
+	</Label>
 		
 	<Label item="TTargetOfTarget_HPLabel">
 		<ScreenID>TTargetOfTarget_HPLabel</ScreenID>
 		<EQType>120</EQType>
-		<Font>2</Font>
+		<Font>3</Font>
 		<TextColor>
 			<R>240</R>
 			<G>240</G>
@@ -390,9 +421,9 @@
 		<NoWrap>true</NoWrap>
 		<AlignRight>true</AlignRight>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>70</TopAnchorOffset>
-		<BottomAnchorOffset>85</BottomAnchorOffset>
-		<LeftAnchorOffset>30</LeftAnchorOffset>
+		<TopAnchorOffset>14</TopAnchorOffset>
+		<BottomAnchorOffset>30</BottomAnchorOffset>
+		<LeftAnchorOffset>42</LeftAnchorOffset>
 		<RightAnchorOffset>3</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
@@ -469,14 +500,13 @@
 
 	<StaticAnimation item="TT_Indicator">
 		<RelativePosition>true</RelativePosition>
-		<Location>
-		  <X>1</X>
-		  <Y>69</Y>
-		</Location>
-		<Size>
-		  <CX>25</CX>
-		  <CY>25</CY>
-		</Size>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>0</TopAnchorOffset>
+		<BottomAnchorOffset>13</BottomAnchorOffset>
+		<LeftAnchorOffset>184</LeftAnchorOffset>
+		<RightAnchorOffset>171</RightAnchorOffset>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<Animation>TT_Indicator</Animation>
 	</StaticAnimation>
 	
@@ -488,6 +518,7 @@
 		<ScreenID>TargetMana</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<GaugeOffsetY>0</GaugeOffsetY>
+		<TextOffsetY>-100</TextOffsetY>
 		<FillTint>
 			<R>0</R>
 			<G>100</G>
@@ -499,10 +530,10 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>37</TopAnchorOffset>
-		<BottomAnchorOffset>54</BottomAnchorOffset>
+		<TopAnchorOffset>32</TopAnchorOffset>
+		<BottomAnchorOffset>41</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
-		<RightAnchorOffset>1</RightAnchorOffset>
+		<RightAnchorOffset>196</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 	</Gauge>
 	
@@ -547,10 +578,10 @@
 			<Fill>A_GaugeFill</Fill>
 		</GaugeDrawTemplate>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>37</TopAnchorOffset>
-		<BottomAnchorOffset>54</BottomAnchorOffset>
+		<TopAnchorOffset>32</TopAnchorOffset>
+		<BottomAnchorOffset>41</BottomAnchorOffset>
 		<LeftAnchorOffset>1</LeftAnchorOffset>
-		<RightAnchorOffset>1</RightAnchorOffset>
+		<RightAnchorOffset>196</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 	</Gauge>
 	
@@ -562,10 +593,10 @@
 		<AlignLeft>true</AlignLeft>
 		<AutoStretch>true</AutoStretch>
 		<NoWrap>true</NoWrap>
-		<TopAnchorOffset>38</TopAnchorOffset>
-		<BottomAnchorOffset>51</BottomAnchorOffset>
+		<TopAnchorOffset>30</TopAnchorOffset>
+		<BottomAnchorOffset>42</BottomAnchorOffset>
 		<LeftAnchorOffset>3</LeftAnchorOffset>
-		<RightAnchorOffset>30</RightAnchorOffset>
+		<RightAnchorOffset>198</RightAnchorOffset>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<FontShadow>true</FontShadow>
@@ -647,7 +678,7 @@
 		<AutoStretch>true</AutoStretch>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<Style_Transparent>false</Style_Transparent>
+		<Style_Transparent>true</Style_Transparent>
 		<Spacing>0</Spacing>
 		<SecondarySpacing>0</SecondarySpacing>
 		<HorizontalFirst>true</HorizontalFirst>
@@ -662,11 +693,11 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<TopAnchorToTop>true</TopAnchorToTop>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
 		<LeftAnchorOffset>2</LeftAnchorOffset>
 		<RightAnchorOffset>2</RightAnchorOffset>
-		<BottomAnchorOffset>72</BottomAnchorOffset>		
+		<BottomAnchorOffset>44</BottomAnchorOffset>
 		<TopAnchorOffset>2</TopAnchorOffset>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -685,14 +716,14 @@
 	<DragBox item="TWDragBox1">
         <ScreenID>TWDragBox1</ScreenID>
 		<AutoStretch>true</AutoStretch>		
-		<TopAnchorToTop>true</TopAnchorToTop>
+		<TopAnchorToTop>false</TopAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<BottomAnchorToTop>true</BottomAnchorToTop>
-		<TopAnchorOffset>72</TopAnchorOffset>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<TopAnchorOffset>44</TopAnchorOffset>
 		<LeftAnchorOffset>0</LeftAnchorOffset>
 		<RightAnchorOffset>0</RightAnchorOffset>
-		<BottomAnchorOffset>146</BottomAnchorOffset>
+		<BottomAnchorOffset>2</BottomAnchorOffset>
         <BackgroundTextureTint>
             <R>255</R>
             <G>0</G>
@@ -733,10 +764,10 @@
 		<Style_Closebox>false</Style_Closebox>
 		<Style_Minimizebox>false</Style_Minimizebox>
 		<Style_Border>true</Style_Border>
-		<TopAnchorToTop>true</TopAnchorToTop>
+		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>70</TopAnchorOffset>
+		<TopAnchorOffset>44</TopAnchorOffset>
 		<BottomAnchorOffset>2</BottomAnchorOffset>
 		<LeftAnchorOffset>-1</LeftAnchorOffset>
 		<RightAnchorOffset>-1</RightAnchorOffset>
@@ -748,30 +779,26 @@
 		<Pieces>Target_HPLabel</Pieces>
 		<Pieces>Target_HPPercLabel</Pieces>
 		<Pieces>TTargetOfTarget_HP</Pieces>	
+		<Pieces>TTargetOfTarget_Name</Pieces>
 		<Pieces>TTargetOfTarget_HPLabel</Pieces>	
 		<Pieces>TT_Indicator</Pieces>
 		<Pieces>Target_Class</Pieces>
 		<Pieces>Target_Level</Pieces>
-		<Pieces>ToT_Class</Pieces>
-		<Pieces>ToT_Level</Pieces>
 		<Pieces>Target_Mana</Pieces>
-		<Pieces>Target_MPNumbers</Pieces>
 		<Pieces>Castspell_Gauge</Pieces>
 		<Pieces>Castspell_Name</Pieces>	
-		<Pieces>Target_Fatigue</Pieces>
-		<Pieces>Target_FatigueLabel</Pieces>
 	</Screen>
 	
 	<Screen item="TargetWindow">
 		<RelativePosition>false</RelativePosition>
-		<MenuName>Fixed Size - Buffs on Top</MenuName>
+		<MenuName>Cheeseboy - Target and Target's Target</MenuName>
 		<Location>
 			<X>3</X>
 			<Y>0</Y>
 		</Location>
 		<Size>
-			<CX>336</CX>
-			<CY>193</CY>
+			<CX>470</CX>
+			<CY>128</CY>
 		</Size>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -781,10 +808,12 @@
 		<Style_Minimizebox>false</Style_Minimizebox>
 		<Style_Border>true</Style_Border>
 		<Style_Transparent>true</Style_Transparent>
-		<Style_Sizable>false</Style_Sizable>
+		<Style_Sizable>true</Style_Sizable>
 		<Style_ClientMovable>true</Style_ClientMovable>
 		<ClickThroughEmptyBuffs>true</ClickThroughEmptyBuffs>		
 		<Escapable>false</Escapable>
+		<MinHSize>470</MinHSize>
+		<MinVSize>82</MinVSize>
 		<KeepOnScreen>true</KeepOnScreen>
 		<KeepOnScreenOffset>
 			<X>-6</X>

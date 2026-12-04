@@ -3383,7 +3383,7 @@
     <Style_Checkbox>false</Style_Checkbox>
     <!--<RadioGroup/>-->
     <ButtonDrawTemplate>
-      <Normal>RedIconBackground</Normal>
+      <Normal>CB_DefaultRedIconBackground</Normal>
       <NormalDecal>BuffIcons</NormalDecal>
     </ButtonDrawTemplate>
     <SoundPressed />

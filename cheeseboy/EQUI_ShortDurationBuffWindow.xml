@@ -720,7 +720,7 @@
 		<ScreenID>Buff_Buttons</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>0</TopAnchorOffset>
+		<TopAnchorOffset>2</TopAnchorOffset>
 		<LeftAnchorOffset>0</LeftAnchorOffset>
 		<RightAnchorOffset>0</RightAnchorOffset>
 		<BottomAnchorOffset>0</BottomAnchorOffset>
@@ -738,7 +738,7 @@
 	</TileLayoutBox>
 
 	<TileLayoutBox item="SDBW_Label">
-		<TopAnchorOffset>4</TopAnchorOffset>
+		<TopAnchorOffset>6</TopAnchorOffset>
 		<RightAnchorOffset>29</RightAnchorOffset>
         <RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
@@ -769,7 +769,7 @@
 	</TileLayoutBox>
 
 	<TileLayoutBox item="SDBW_Number">
-		<TopAnchorOffset>6</TopAnchorOffset>
+		<TopAnchorOffset>8</TopAnchorOffset>
 		<RightAnchorOffset>7</RightAnchorOffset>
 		<LeftAnchorOffset>0</LeftAnchorOffset>		
         <RelativePosition>true</RelativePosition>

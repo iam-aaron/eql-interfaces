@@ -495,14 +495,14 @@
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<AlignRight>false</AlignRight>
-		<TopAnchorOffset>18</TopAnchorOffset>
-		<BottomAnchorOffset>4</BottomAnchorOffset>
+		<TopAnchorOffset>21</TopAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
 		<LeftAnchorOffset>4</LeftAnchorOffset>
 		<RightAnchorOffset>4</RightAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
+		<TopAnchorToTop>true</TopAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
 		<FontShadow>true</FontShadow>
 	</Label>
 	
@@ -550,14 +550,14 @@
 		<NoWrap>true</NoWrap>
 		<AutoStretch>true</AutoStretch>
 		<AlignRight>true</AlignRight>
-		<TopAnchorOffset>18</TopAnchorOffset>
-		<BottomAnchorOffset>4</BottomAnchorOffset>
+		<TopAnchorOffset>21</TopAnchorOffset>
+		<BottomAnchorOffset>35</BottomAnchorOffset>
 		<LeftAnchorOffset>4</LeftAnchorOffset>
 		<RightAnchorOffset>4</RightAnchorOffset>
-		<TopAnchorToTop>false</TopAnchorToTop>
+		<TopAnchorToTop>true</TopAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
 		<FontShadow>true</FontShadow>
 	</Label>
 

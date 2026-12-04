@@ -1328,7 +1328,7 @@
 		</KeepOnScreenOffset>			
 		<Text>Spellbook</Text>
 		<Style_Transparent>false</Style_Transparent>
-		<DrawTemplate>WDT_RoundedNoTitle</DrawTemplate>
+		<DrawTemplate>CB_LeatherRoundedNoTitle</DrawTemplate>
 		<Style_Titlebar>true</Style_Titlebar>
 		<Style_Closebox>true</Style_Closebox>
 		<Style_Minimizebox>false</Style_Minimizebox>

@@ -56,7 +56,7 @@
 		</KeepOnScreenOffset>		
     <Style_HScroll>false</Style_HScroll>
     <Style_Transparent>true</Style_Transparent>
-	<DrawTemplate>WDT_RoundedNoTitleTransparentBottomArrowLeft</DrawTemplate>
+	<DrawTemplate>CB_LeatherRoundedArrowLeft</DrawTemplate>
 	<LockedDrawTemplate>WDT_RoundedTransparentNoArrow</LockedDrawTemplate>		
     <Style_Titlebar>true</Style_Titlebar>
     <Style_Closebox>false</Style_Closebox>
