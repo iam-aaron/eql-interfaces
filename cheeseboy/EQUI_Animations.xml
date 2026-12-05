@@ -15096,10 +15096,10 @@
 	<Ui2DAnimation item="YellowIconBackground">
 		<Cycle>true</Cycle>
 		<Frames>
-			<Texture>window_pieces06.tga</Texture>
+			<Texture>cheeseboy_debuff_red.tga</Texture>
 			<Location>
-				<X>200</X>
-				<Y>208</Y>
+				<X>0</X>
+				<Y>0</Y>
 			</Location>
 			<Size>
 				<CX>8</CX>
