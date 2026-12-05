@@ -15036,6 +15036,34 @@
 			<Duration>1000</Duration>
 		</Frames>
 	</Ui2DAnimation>
+	<Ui2DAnimation item="CB_PanelBorderBlack">
+		<Cycle>false</Cycle>
+		<Frames>
+			<Texture>window_br_pieces.tga</Texture>
+			<Location>
+				<X>191</X>
+				<Y>162</Y>
+			</Location>
+			<Size>
+				<CX>4</CX>
+				<CY>2</CY>
+			</Size>
+		</Frames>
+	</Ui2DAnimation>
+	<Ui2DAnimation item="CB_PanelBackgroundUnderlay">
+		<Cycle>false</Cycle>
+		<Frames>
+			<Texture>wnd_bg_light_rock.tga</Texture>
+			<Location>
+				<X>0</X>
+				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>256</CX>
+				<CY>256</CY>
+			</Size>
+		</Frames>
+	</Ui2DAnimation>
 	<Ui2DAnimation item="BlueIconBackground">
 		<Cycle>true</Cycle>
 		<Frames>

@@ -759,35 +759,61 @@
         <Style_Transparent>true</Style_Transparent>
     </DragBox>
 	
-	<Screen item="CB_TargetPanelBackground">
-		<RelativePosition>true</RelativePosition>
-		<DrawTemplate>WDT_RoundedNoTitle</DrawTemplate>
+	<StaticAnimation item="CB_TargetPanelUnderlay">
+		<ScreenID>CB_TargetPanelUnderlay</ScreenID>
+		<Animation>CB_PanelBorderBlack</Animation>
 		<AutoStretch>true</AutoStretch>
-		<Style_Transparent>false</Style_Transparent>
-		<Style_Titlebar>false</Style_Titlebar>
-		<Style_Border>true</Style_Border>
-		<TopAnchorOffset>0</TopAnchorOffset>
-		<BottomAnchorOffset>0</BottomAnchorOffset>
-		<RightAnchorOffset>191</RightAnchorOffset>
+		<TopAnchorOffset>67</TopAnchorOffset>
+		<BottomAnchorOffset>1</BottomAnchorOffset>
+		<LeftAnchorOffset>0</LeftAnchorOffset>
+		<RightAnchorOffset>192</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-	</Screen>
+	</StaticAnimation>
 
-	<Screen item="CB_TargetOfTargetPanelBackground">
-		<RelativePosition>true</RelativePosition>
-		<DrawTemplate>WDT_RoundedNoTitle</DrawTemplate>
+	<StaticAnimation item="CB_TargetOfTargetPanelUnderlay">
+		<ScreenID>CB_TargetOfTargetPanelUnderlay</ScreenID>
+		<Animation>CB_PanelBorderBlack</Animation>
 		<AutoStretch>true</AutoStretch>
-		<Style_Transparent>false</Style_Transparent>
-		<Style_Titlebar>false</Style_Titlebar>
-		<Style_Border>true</Style_Border>
-		<TopAnchorOffset>29</TopAnchorOffset>
-		<BottomAnchorOffset>0</BottomAnchorOffset>
-		<LeftAnchorOffset>191</LeftAnchorOffset>
+		<TopAnchorOffset>38</TopAnchorOffset>
+		<BottomAnchorOffset>1</BottomAnchorOffset>
+		<LeftAnchorOffset>192</LeftAnchorOffset>
 		<RightAnchorOffset>0</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-	</Screen>
+	</StaticAnimation>
+
+	<StaticAnimation item="CB_TargetPanelBackground">
+		<ScreenID>CB_TargetPanelBackground</ScreenID>
+		<Animation>CB_PanelBackgroundUnderlay</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>65</TopAnchorOffset>
+		<BottomAnchorOffset>3</BottomAnchorOffset>
+		<LeftAnchorOffset>2</LeftAnchorOffset>
+		<RightAnchorOffset>193</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+	</StaticAnimation>
+
+	<StaticAnimation item="CB_TargetOfTargetPanelBackground">
+		<ScreenID>CB_TargetOfTargetPanelBackground</ScreenID>
+		<Animation>CB_PanelBackgroundUnderlay</Animation>
+		<AutoStretch>true</AutoStretch>
+		<TopAnchorOffset>36</TopAnchorOffset>
+		<BottomAnchorOffset>3</BottomAnchorOffset>
+		<LeftAnchorOffset>191</LeftAnchorOffset>
+		<RightAnchorOffset>2</RightAnchorOffset>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+	</StaticAnimation>
 
 	<Screen item="TargetSubWindow">
 		<RelativePosition>true</RelativePosition>
@@ -809,8 +835,6 @@
 		<BottomAnchorOffset>4</BottomAnchorOffset>
 		<LeftAnchorOffset>4</LeftAnchorOffset>
 		<RightAnchorOffset>4</RightAnchorOffset>
-		<Pieces>Screen:CB_TargetPanelBackground</Pieces>
-		<Pieces>Screen:CB_TargetOfTargetPanelBackground</Pieces>
 		<Pieces>Target_AggroPctPlayerLabel</Pieces>
 		<Pieces>Target_AggroNameSecondaryLabel</Pieces>
 		<Pieces>Target_AggroPctSecondaryLabel</Pieces>
@@ -859,6 +883,10 @@
 			<X>-6</X>
 			<Y>-9</Y>
 		</KeepOnScreenOffset>			
+		<Pieces>CB_TargetPanelUnderlay</Pieces>
+		<Pieces>CB_TargetOfTargetPanelUnderlay</Pieces>
+		<Pieces>CB_TargetPanelBackground</Pieces>
+		<Pieces>CB_TargetOfTargetPanelBackground</Pieces>
 		<Pieces>Screen:TargetSubWindow</Pieces>
 		<Pieces>A_TargetBoxStaticAnimTop</Pieces>
 		<Pieces>A_TargetBoxStaticAnimBottom</Pieces>
