@@ -107,6 +107,7 @@
 			<B>240</B>
 		</TextColor>
 		<RelativePosition>true</RelativePosition>
+		<TextOffsetY>-100</TextOffsetY>
 		<GaugeOffsetY>0</GaugeOffsetY>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
@@ -144,13 +145,15 @@
 		</TextColor>
 		<NoWrap>true</NoWrap>
 		<AlignCenter>true</AlignCenter>
+		<AlignVCenter>true</AlignVCenter>
 		<AlignRight>false</AlignRight>
 		<Style_Tooltip>false</Style_Tooltip>
+		<FontShadow>true</FontShadow>
 		<AutoStretch>true</AutoStretch>
-		<TopAnchorOffset>49</TopAnchorOffset>
-		<BottomAnchorOffset>37</BottomAnchorOffset>
-		<LeftAnchorOffset>252</LeftAnchorOffset>
-		<RightAnchorOffset>73</RightAnchorOffset>
+		<TopAnchorOffset>50</TopAnchorOffset>
+		<BottomAnchorOffset>34</BottomAnchorOffset>
+		<LeftAnchorOffset>213</LeftAnchorOffset>
+		<RightAnchorOffset>35</RightAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -318,7 +321,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>1</X>
-			<Y>49</Y>
+			<Y>51</Y>
 		</Location>
 		<Size>
 			<CX>161</CX>
@@ -404,6 +407,30 @@
 		<GaugeOffsetX>0</GaugeOffsetX>
 	</Gauge>
 
+	<Gauge item="GW_Server_Tick">
+		<ScreenID>GW_Server_Tick</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location>
+			<X>1</X>
+			<Y>48</Y>
+		</Location>
+		<Size>
+			<CX>165</CX>
+			<CY>2</CY>
+		</Size>
+		<TextOffsetY>-50</TextOffsetY>
+		<GaugeOffsetY>0</GaugeOffsetY>
+		<FillTint>
+			<R>169</R>
+			<G>169</G>
+			<B>169</B>
+		</FillTint>
+		<EQType>183</EQType>
+		<GaugeDrawTemplate>
+			<Fill>A_GaugeFill</Fill>
+		</GaugeDrawTemplate>
+	</Gauge>
+
 	<Gauge item="GW_STAGauge0">
 		<TextColor>
 			<R>240</R>
@@ -413,7 +440,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>1</X>
-			<Y>49</Y>
+			<Y>51</Y>
 		</Location>
 		<Size>
 			<CX>165</CX>
@@ -477,7 +504,7 @@
 		<RelativePosition>true</RelativePosition>
 		<Location>
 			<X>1</X>
-			<Y>64</Y>
+			<Y>66</Y>
 		</Location>
 		<Size>
 			<CX>165</CX>
@@ -520,7 +547,7 @@
 		</Size>
 		<Location>
 			<X>1</X>
-			<Y>64</Y>
+			<Y>66</Y>
 		</Location>
 		<Text>Casting...</Text>
 	</Label>
@@ -3043,6 +3070,7 @@
 		<DrawTemplate>WDT_Rounded</DrawTemplate>
 		<Pieces>GW_Gauge0</Pieces>
 		<Pieces>GW_ManaGauge0</Pieces>
+		<Pieces>GW_Server_Tick</Pieces>
 		<Pieces>GW_STAGauge0</Pieces>
 		<Pieces>GW_PetGauge0</Pieces>
 		<Pieces>GW_CastingGauge</Pieces>
