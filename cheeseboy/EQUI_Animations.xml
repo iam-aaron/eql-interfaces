@@ -387,6 +387,12 @@
 			<CY>256</CY>
 		</Size>
 	</TextureInfo>
+	<TextureInfo item="cheeseboy_alias_pieces.tga">
+		<Size>
+			<CX>256</CX>
+			<CY>256</CY>
+		</Size>
+	</TextureInfo>
 	<TextureInfo item="window_pieces09.tga">
 		<Size>
 			<CX>256</CX>

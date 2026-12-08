@@ -2,6 +2,19 @@
 <XML ID = "EQInterfaceDefinitionLanguage">
 	<Schema xmlns = "EverQuestData" xmlns:dt = "EverQuestDataTypes"/>
 
+	<Ui2DAnimation item="A_Alias">
+		<Frames>
+			<Texture>cheeseboy_alias_pieces.tga</Texture>
+			<Location>
+				<X>0</X>
+				<Y>232</Y>
+			</Location>
+			<Size>
+				<CX>49</CX>
+				<CY>24</CY>
+			</Size>
+		</Frames>
+	</Ui2DAnimation>
 	<Ui2DAnimation item="CLW_EQIcon">
 		<Cycle>false</Cycle>
 		<Grid>false</Grid>
@@ -440,7 +453,7 @@
 		<LeftAnchorOffset>16</LeftAnchorOffset>
 		<TopAnchorOffset>50</TopAnchorOffset>
 		<RightAnchorOffset>240</RightAnchorOffset>
-		<BottomAnchorOffset>390</BottomAnchorOffset>
+		<BottomAnchorOffset>442</BottomAnchorOffset>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
 		<TopAnchorToTop>true</TopAnchorToTop>
@@ -811,6 +824,64 @@
 			<CY>22</CY>
 		</DecalSize> -->
 	</Button>
+	<StaticAnimation item="CLW_Alias_Title">
+		<ScreenID>Alias_Title</ScreenID>
+		<Location>
+			<X>87</X>
+			<Y>5</Y>
+		</Location>
+		<Size>
+			<CX>49</CX>
+			<CY>24</CY>
+		</Size>
+		<Animation>A_Alias</Animation>
+	</StaticAnimation>
+
+	<Combobox item="CLW_Alias_Selection">
+		<ScreenID>Alias_Selection</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretchList>true</AutoStretchList>
+		<TooltipReference>Select which of this character's aliases to play as</TooltipReference>
+		<Location>
+			<X>22</X>
+			<Y>36</Y>
+		</Location>
+		<Size>
+			<CX>180</CX>
+			<CY>25</CY>
+		</Size>
+		<DrawTemplate>WDT_InnerSolid</DrawTemplate>
+		<ListHeight>100</ListHeight>
+		<Button>BDT_Combo</Button>
+		<Style_Border>true</Style_Border>
+		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Combobox>
+
+	<Screen item = "CLW_AliasScreen">
+		<ScreenID>Alias_Screen</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>16</LeftAnchorOffset>
+		<TopAnchorOffset>438</TopAnchorOffset>
+		<RightAnchorOffset>240</RightAnchorOffset>
+		<BottomAnchorOffset>352</BottomAnchorOffset>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>true</RightAnchorToLeft>
+		<TopAnchorToTop>false</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<Text></Text>
+		<Style_Transparent>false</Style_Transparent>
+		<DrawTemplate>WDT_RoundedNoTitle</DrawTemplate>
+		<Style_Titlebar>false</Style_Titlebar>
+		<Style_Closebox>false</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>false</Style_Sizable>
+		<Pieces>CLW_Alias_Title</Pieces>
+		<Pieces>CLW_Alias_Selection</Pieces>
+	</Screen>
+
 	<Screen item = "CLW_ButtonsScreen">
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
@@ -920,9 +991,9 @@
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
 		<LeftAnchorOffset>16</LeftAnchorOffset>
-		<TopAnchorOffset>390</TopAnchorOffset>
+		<TopAnchorOffset>75</TopAnchorOffset>
 		<RightAnchorOffset>241</RightAnchorOffset>
-		<BottomAnchorOffset>315</BottomAnchorOffset>
+		<BottomAnchorOffset>0</BottomAnchorOffset>
 		<TopAnchorToTop>false</TopAnchorToTop>
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
@@ -995,6 +1066,7 @@
 		<Pieces>CLW_SilverPlayerAnim</Pieces>
 		<Pieces>CLW_AllAccessMemberAnim</Pieces>
 		<Pieces>CLW_CharactersScreen</Pieces>
+		<Pieces>CLW_AliasScreen</Pieces>
 		<Pieces>CLW_ButtonsScreen</Pieces>
 <!-- 		<Pieces>CLW_Quit_Button</Pieces> -->
 		<Pieces>CLW_FreeToAllAccess_Button</Pieces>
