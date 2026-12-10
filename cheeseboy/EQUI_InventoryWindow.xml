@@ -9638,7 +9638,7 @@
 		<LeftAnchorOffset>0</LeftAnchorOffset>
 		<RightAnchorOffset>541</RightAnchorOffset>
 		<TopAnchorOffset>0</TopAnchorOffset>
-		<BottomAnchorOffset>367</BottomAnchorOffset>
+		<BottomAnchorOffset>239</BottomAnchorOffset>
 	</TabBox>
 
 	<!-- Primary inventroy screen -->
@@ -9651,8 +9651,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<TopAnchorOffset>367</TopAnchorOffset>
-		<BottomAnchorOffset>345</BottomAnchorOffset>
+		<TopAnchorOffset>239</TopAnchorOffset>
+		<BottomAnchorOffset>217</BottomAnchorOffset>
 		<RightAnchorOffset>96</RightAnchorOffset>
 		<LeftAnchorOffset>2</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>		
@@ -9678,8 +9678,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<TopAnchorOffset>367</TopAnchorOffset>
-		<BottomAnchorOffset>345</BottomAnchorOffset>
+		<TopAnchorOffset>239</TopAnchorOffset>
+		<BottomAnchorOffset>217</BottomAnchorOffset>
 		<RightAnchorOffset>192</RightAnchorOffset>
 		<LeftAnchorOffset>98</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>		
@@ -9705,8 +9705,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<TopAnchorOffset>367</TopAnchorOffset>
-		<BottomAnchorOffset>345</BottomAnchorOffset>
+		<TopAnchorOffset>239</TopAnchorOffset>
+		<BottomAnchorOffset>217</BottomAnchorOffset>
 		<RightAnchorOffset>288</RightAnchorOffset>
 		<LeftAnchorOffset>194</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>	
@@ -9732,8 +9732,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>true</LeftAnchorToLeft>
 		<RightAnchorToLeft>true</RightAnchorToLeft>
-		<TopAnchorOffset>367</TopAnchorOffset>
-		<BottomAnchorOffset>345</BottomAnchorOffset>
+		<TopAnchorOffset>239</TopAnchorOffset>
+		<BottomAnchorOffset>217</BottomAnchorOffset>
 		<RightAnchorOffset>384</RightAnchorOffset>
 		<LeftAnchorOffset>290</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>	
@@ -9790,8 +9790,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>405</TopAnchorOffset>
-		<BottomAnchorOffset>387</BottomAnchorOffset>
+		<TopAnchorOffset>277</TopAnchorOffset>
+		<BottomAnchorOffset>259</BottomAnchorOffset>
 		<RightAnchorOffset>428</RightAnchorOffset>
 		<LeftAnchorOffset>482</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>
@@ -9806,8 +9806,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>385</TopAnchorOffset>
-		<BottomAnchorOffset>367</BottomAnchorOffset>
+		<TopAnchorOffset>257</TopAnchorOffset>
+		<BottomAnchorOffset>239</BottomAnchorOffset>
 		<RightAnchorOffset>428</RightAnchorOffset>
 		<LeftAnchorOffset>482</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>
@@ -9834,8 +9834,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>365</TopAnchorOffset>
-		<BottomAnchorOffset>347</BottomAnchorOffset>
+		<TopAnchorOffset>237</TopAnchorOffset>
+		<BottomAnchorOffset>219</BottomAnchorOffset>
 		<RightAnchorOffset>428</RightAnchorOffset>
 		<LeftAnchorOffset>539</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>
@@ -9850,8 +9850,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>405</TopAnchorOffset>
-		<BottomAnchorOffset>387</BottomAnchorOffset>
+		<TopAnchorOffset>277</TopAnchorOffset>
+		<BottomAnchorOffset>259</BottomAnchorOffset>
 		<RightAnchorOffset>484</RightAnchorOffset>
 		<LeftAnchorOffset>539</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>
@@ -9866,8 +9866,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>425</TopAnchorOffset>
-		<BottomAnchorOffset>407</BottomAnchorOffset>
+		<TopAnchorOffset>297</TopAnchorOffset>
+		<BottomAnchorOffset>279</BottomAnchorOffset>
 		<RightAnchorOffset>428</RightAnchorOffset>
 		<LeftAnchorOffset>482</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>
@@ -9882,8 +9882,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>385</TopAnchorOffset>
-		<BottomAnchorOffset>367</BottomAnchorOffset>
+		<TopAnchorOffset>257</TopAnchorOffset>
+		<BottomAnchorOffset>239</BottomAnchorOffset>
 		<RightAnchorOffset>484</RightAnchorOffset>
 		<LeftAnchorOffset>539</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>
@@ -9899,8 +9899,8 @@
 		<BottomAnchorToTop>false</BottomAnchorToTop>
 		<LeftAnchorToLeft>false</LeftAnchorToLeft>
 		<RightAnchorToLeft>false</RightAnchorToLeft>
-		<TopAnchorOffset>425</TopAnchorOffset>
-		<BottomAnchorOffset>407</BottomAnchorOffset>
+		<TopAnchorOffset>297</TopAnchorOffset>
+		<BottomAnchorOffset>279</BottomAnchorOffset>
 		<RightAnchorOffset>484</RightAnchorOffset>
 		<LeftAnchorOffset>539</LeftAnchorOffset>
 		<AutoStretch>true</AutoStretch>
@@ -10563,11 +10563,139 @@
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 23/23</EQType>
 	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot24">
+		<ScreenID>CB_InvBag0_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot25">
+		<ScreenID>CB_InvBag0_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot26">
+		<ScreenID>CB_InvBag0_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot27">
+		<ScreenID>CB_InvBag0_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot28">
+		<ScreenID>CB_InvBag0_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot29">
+		<ScreenID>CB_InvBag0_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot30">
+		<ScreenID>CB_InvBag0_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot31">
+		<ScreenID>CB_InvBag0_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot32">
+		<ScreenID>CB_InvBag0_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot33">
+		<ScreenID>CB_InvBag0_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot34">
+		<ScreenID>CB_InvBag0_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot35">
+		<ScreenID>CB_InvBag0_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot36">
+		<ScreenID>CB_InvBag0_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot37">
+		<ScreenID>CB_InvBag0_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot38">
+		<ScreenID>CB_InvBag0_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag0_Slot39">
+		<ScreenID>CB_InvBag0_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 23/39</EQType>
+	</InvSlot>
 	<Label item="CB_InvBag1Label">
 		<ScreenID>CB_InvBag1Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>4</Y></Location>
+		<Location><X>70</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 2</Text>
 		<AlignLeft>true</AlignLeft>
@@ -10575,7 +10703,7 @@
 	<InvSlot item="CB_InvBag1_Slot0">
 		<ScreenID>CB_InvBag1_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>20</Y></Location>
+		<Location><X>70</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/0</EQType>
@@ -10583,7 +10711,7 @@
 	<InvSlot item="CB_InvBag1_Slot1">
 		<ScreenID>CB_InvBag1_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>20</Y></Location>
+		<Location><X>102</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/1</EQType>
@@ -10591,7 +10719,7 @@
 	<InvSlot item="CB_InvBag1_Slot2">
 		<ScreenID>CB_InvBag1_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>52</Y></Location>
+		<Location><X>70</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/2</EQType>
@@ -10599,7 +10727,7 @@
 	<InvSlot item="CB_InvBag1_Slot3">
 		<ScreenID>CB_InvBag1_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>52</Y></Location>
+		<Location><X>102</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/3</EQType>
@@ -10607,7 +10735,7 @@
 	<InvSlot item="CB_InvBag1_Slot4">
 		<ScreenID>CB_InvBag1_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>84</Y></Location>
+		<Location><X>70</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/4</EQType>
@@ -10615,7 +10743,7 @@
 	<InvSlot item="CB_InvBag1_Slot5">
 		<ScreenID>CB_InvBag1_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>84</Y></Location>
+		<Location><X>102</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/5</EQType>
@@ -10623,7 +10751,7 @@
 	<InvSlot item="CB_InvBag1_Slot6">
 		<ScreenID>CB_InvBag1_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>116</Y></Location>
+		<Location><X>70</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/6</EQType>
@@ -10631,7 +10759,7 @@
 	<InvSlot item="CB_InvBag1_Slot7">
 		<ScreenID>CB_InvBag1_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>116</Y></Location>
+		<Location><X>102</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/7</EQType>
@@ -10639,7 +10767,7 @@
 	<InvSlot item="CB_InvBag1_Slot8">
 		<ScreenID>CB_InvBag1_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>148</Y></Location>
+		<Location><X>70</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/8</EQType>
@@ -10647,7 +10775,7 @@
 	<InvSlot item="CB_InvBag1_Slot9">
 		<ScreenID>CB_InvBag1_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>148</Y></Location>
+		<Location><X>102</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/9</EQType>
@@ -10655,7 +10783,7 @@
 	<InvSlot item="CB_InvBag1_Slot10">
 		<ScreenID>CB_InvBag1_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>180</Y></Location>
+		<Location><X>70</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/10</EQType>
@@ -10663,7 +10791,7 @@
 	<InvSlot item="CB_InvBag1_Slot11">
 		<ScreenID>CB_InvBag1_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>180</Y></Location>
+		<Location><X>102</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/11</EQType>
@@ -10671,7 +10799,7 @@
 	<InvSlot item="CB_InvBag1_Slot12">
 		<ScreenID>CB_InvBag1_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>212</Y></Location>
+		<Location><X>70</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/12</EQType>
@@ -10679,7 +10807,7 @@
 	<InvSlot item="CB_InvBag1_Slot13">
 		<ScreenID>CB_InvBag1_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>212</Y></Location>
+		<Location><X>102</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/13</EQType>
@@ -10687,7 +10815,7 @@
 	<InvSlot item="CB_InvBag1_Slot14">
 		<ScreenID>CB_InvBag1_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>244</Y></Location>
+		<Location><X>70</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/14</EQType>
@@ -10695,7 +10823,7 @@
 	<InvSlot item="CB_InvBag1_Slot15">
 		<ScreenID>CB_InvBag1_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>244</Y></Location>
+		<Location><X>102</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/15</EQType>
@@ -10703,7 +10831,7 @@
 	<InvSlot item="CB_InvBag1_Slot16">
 		<ScreenID>CB_InvBag1_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>276</Y></Location>
+		<Location><X>70</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/16</EQType>
@@ -10711,7 +10839,7 @@
 	<InvSlot item="CB_InvBag1_Slot17">
 		<ScreenID>CB_InvBag1_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>276</Y></Location>
+		<Location><X>102</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/17</EQType>
@@ -10719,7 +10847,7 @@
 	<InvSlot item="CB_InvBag1_Slot18">
 		<ScreenID>CB_InvBag1_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>308</Y></Location>
+		<Location><X>70</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/18</EQType>
@@ -10727,7 +10855,7 @@
 	<InvSlot item="CB_InvBag1_Slot19">
 		<ScreenID>CB_InvBag1_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>308</Y></Location>
+		<Location><X>102</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/19</EQType>
@@ -10735,7 +10863,7 @@
 	<InvSlot item="CB_InvBag1_Slot20">
 		<ScreenID>CB_InvBag1_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>340</Y></Location>
+		<Location><X>70</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/20</EQType>
@@ -10743,7 +10871,7 @@
 	<InvSlot item="CB_InvBag1_Slot21">
 		<ScreenID>CB_InvBag1_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>340</Y></Location>
+		<Location><X>102</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/21</EQType>
@@ -10751,7 +10879,7 @@
 	<InvSlot item="CB_InvBag1_Slot22">
 		<ScreenID>CB_InvBag1_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>372</Y></Location>
+		<Location><X>70</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/22</EQType>
@@ -10759,16 +10887,144 @@
 	<InvSlot item="CB_InvBag1_Slot23">
 		<ScreenID>CB_InvBag1_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>372</Y></Location>
+		<Location><X>102</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 24/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot24">
+		<ScreenID>CB_InvBag1_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot25">
+		<ScreenID>CB_InvBag1_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot26">
+		<ScreenID>CB_InvBag1_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot27">
+		<ScreenID>CB_InvBag1_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot28">
+		<ScreenID>CB_InvBag1_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot29">
+		<ScreenID>CB_InvBag1_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot30">
+		<ScreenID>CB_InvBag1_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot31">
+		<ScreenID>CB_InvBag1_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot32">
+		<ScreenID>CB_InvBag1_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot33">
+		<ScreenID>CB_InvBag1_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot34">
+		<ScreenID>CB_InvBag1_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot35">
+		<ScreenID>CB_InvBag1_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot36">
+		<ScreenID>CB_InvBag1_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot37">
+		<ScreenID>CB_InvBag1_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot38">
+		<ScreenID>CB_InvBag1_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag1_Slot39">
+		<ScreenID>CB_InvBag1_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 24/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag2Label">
 		<ScreenID>CB_InvBag2Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>4</Y></Location>
+		<Location><X>136</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 3</Text>
 		<AlignLeft>true</AlignLeft>
@@ -10776,7 +11032,7 @@
 	<InvSlot item="CB_InvBag2_Slot0">
 		<ScreenID>CB_InvBag2_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>20</Y></Location>
+		<Location><X>136</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/0</EQType>
@@ -10784,7 +11040,7 @@
 	<InvSlot item="CB_InvBag2_Slot1">
 		<ScreenID>CB_InvBag2_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>20</Y></Location>
+		<Location><X>168</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/1</EQType>
@@ -10792,7 +11048,7 @@
 	<InvSlot item="CB_InvBag2_Slot2">
 		<ScreenID>CB_InvBag2_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>52</Y></Location>
+		<Location><X>136</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/2</EQType>
@@ -10800,7 +11056,7 @@
 	<InvSlot item="CB_InvBag2_Slot3">
 		<ScreenID>CB_InvBag2_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>52</Y></Location>
+		<Location><X>168</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/3</EQType>
@@ -10808,7 +11064,7 @@
 	<InvSlot item="CB_InvBag2_Slot4">
 		<ScreenID>CB_InvBag2_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>84</Y></Location>
+		<Location><X>136</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/4</EQType>
@@ -10816,7 +11072,7 @@
 	<InvSlot item="CB_InvBag2_Slot5">
 		<ScreenID>CB_InvBag2_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>84</Y></Location>
+		<Location><X>168</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/5</EQType>
@@ -10824,7 +11080,7 @@
 	<InvSlot item="CB_InvBag2_Slot6">
 		<ScreenID>CB_InvBag2_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>116</Y></Location>
+		<Location><X>136</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/6</EQType>
@@ -10832,7 +11088,7 @@
 	<InvSlot item="CB_InvBag2_Slot7">
 		<ScreenID>CB_InvBag2_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>116</Y></Location>
+		<Location><X>168</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/7</EQType>
@@ -10840,7 +11096,7 @@
 	<InvSlot item="CB_InvBag2_Slot8">
 		<ScreenID>CB_InvBag2_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>148</Y></Location>
+		<Location><X>136</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/8</EQType>
@@ -10848,7 +11104,7 @@
 	<InvSlot item="CB_InvBag2_Slot9">
 		<ScreenID>CB_InvBag2_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>148</Y></Location>
+		<Location><X>168</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/9</EQType>
@@ -10856,7 +11112,7 @@
 	<InvSlot item="CB_InvBag2_Slot10">
 		<ScreenID>CB_InvBag2_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>180</Y></Location>
+		<Location><X>136</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/10</EQType>
@@ -10864,7 +11120,7 @@
 	<InvSlot item="CB_InvBag2_Slot11">
 		<ScreenID>CB_InvBag2_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>180</Y></Location>
+		<Location><X>168</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/11</EQType>
@@ -10872,7 +11128,7 @@
 	<InvSlot item="CB_InvBag2_Slot12">
 		<ScreenID>CB_InvBag2_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>212</Y></Location>
+		<Location><X>136</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/12</EQType>
@@ -10880,7 +11136,7 @@
 	<InvSlot item="CB_InvBag2_Slot13">
 		<ScreenID>CB_InvBag2_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>212</Y></Location>
+		<Location><X>168</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/13</EQType>
@@ -10888,7 +11144,7 @@
 	<InvSlot item="CB_InvBag2_Slot14">
 		<ScreenID>CB_InvBag2_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>244</Y></Location>
+		<Location><X>136</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/14</EQType>
@@ -10896,7 +11152,7 @@
 	<InvSlot item="CB_InvBag2_Slot15">
 		<ScreenID>CB_InvBag2_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>244</Y></Location>
+		<Location><X>168</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/15</EQType>
@@ -10904,7 +11160,7 @@
 	<InvSlot item="CB_InvBag2_Slot16">
 		<ScreenID>CB_InvBag2_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>276</Y></Location>
+		<Location><X>136</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/16</EQType>
@@ -10912,7 +11168,7 @@
 	<InvSlot item="CB_InvBag2_Slot17">
 		<ScreenID>CB_InvBag2_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>276</Y></Location>
+		<Location><X>168</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/17</EQType>
@@ -10920,7 +11176,7 @@
 	<InvSlot item="CB_InvBag2_Slot18">
 		<ScreenID>CB_InvBag2_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>308</Y></Location>
+		<Location><X>136</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/18</EQType>
@@ -10928,7 +11184,7 @@
 	<InvSlot item="CB_InvBag2_Slot19">
 		<ScreenID>CB_InvBag2_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>308</Y></Location>
+		<Location><X>168</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/19</EQType>
@@ -10936,7 +11192,7 @@
 	<InvSlot item="CB_InvBag2_Slot20">
 		<ScreenID>CB_InvBag2_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>340</Y></Location>
+		<Location><X>136</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/20</EQType>
@@ -10944,7 +11200,7 @@
 	<InvSlot item="CB_InvBag2_Slot21">
 		<ScreenID>CB_InvBag2_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>340</Y></Location>
+		<Location><X>168</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/21</EQType>
@@ -10952,7 +11208,7 @@
 	<InvSlot item="CB_InvBag2_Slot22">
 		<ScreenID>CB_InvBag2_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>372</Y></Location>
+		<Location><X>136</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/22</EQType>
@@ -10960,16 +11216,144 @@
 	<InvSlot item="CB_InvBag2_Slot23">
 		<ScreenID>CB_InvBag2_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>372</Y></Location>
+		<Location><X>168</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 25/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot24">
+		<ScreenID>CB_InvBag2_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot25">
+		<ScreenID>CB_InvBag2_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot26">
+		<ScreenID>CB_InvBag2_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot27">
+		<ScreenID>CB_InvBag2_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot28">
+		<ScreenID>CB_InvBag2_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot29">
+		<ScreenID>CB_InvBag2_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot30">
+		<ScreenID>CB_InvBag2_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot31">
+		<ScreenID>CB_InvBag2_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot32">
+		<ScreenID>CB_InvBag2_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot33">
+		<ScreenID>CB_InvBag2_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot34">
+		<ScreenID>CB_InvBag2_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot35">
+		<ScreenID>CB_InvBag2_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot36">
+		<ScreenID>CB_InvBag2_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot37">
+		<ScreenID>CB_InvBag2_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot38">
+		<ScreenID>CB_InvBag2_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag2_Slot39">
+		<ScreenID>CB_InvBag2_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 25/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag3Label">
 		<ScreenID>CB_InvBag3Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>4</Y></Location>
+		<Location><X>202</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 4</Text>
 		<AlignLeft>true</AlignLeft>
@@ -10977,7 +11361,7 @@
 	<InvSlot item="CB_InvBag3_Slot0">
 		<ScreenID>CB_InvBag3_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>20</Y></Location>
+		<Location><X>202</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/0</EQType>
@@ -10985,7 +11369,7 @@
 	<InvSlot item="CB_InvBag3_Slot1">
 		<ScreenID>CB_InvBag3_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>20</Y></Location>
+		<Location><X>234</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/1</EQType>
@@ -10993,7 +11377,7 @@
 	<InvSlot item="CB_InvBag3_Slot2">
 		<ScreenID>CB_InvBag3_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>52</Y></Location>
+		<Location><X>202</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/2</EQType>
@@ -11001,7 +11385,7 @@
 	<InvSlot item="CB_InvBag3_Slot3">
 		<ScreenID>CB_InvBag3_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>52</Y></Location>
+		<Location><X>234</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/3</EQType>
@@ -11009,7 +11393,7 @@
 	<InvSlot item="CB_InvBag3_Slot4">
 		<ScreenID>CB_InvBag3_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>84</Y></Location>
+		<Location><X>202</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/4</EQType>
@@ -11017,7 +11401,7 @@
 	<InvSlot item="CB_InvBag3_Slot5">
 		<ScreenID>CB_InvBag3_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>84</Y></Location>
+		<Location><X>234</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/5</EQType>
@@ -11025,7 +11409,7 @@
 	<InvSlot item="CB_InvBag3_Slot6">
 		<ScreenID>CB_InvBag3_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>116</Y></Location>
+		<Location><X>202</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/6</EQType>
@@ -11033,7 +11417,7 @@
 	<InvSlot item="CB_InvBag3_Slot7">
 		<ScreenID>CB_InvBag3_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>116</Y></Location>
+		<Location><X>234</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/7</EQType>
@@ -11041,7 +11425,7 @@
 	<InvSlot item="CB_InvBag3_Slot8">
 		<ScreenID>CB_InvBag3_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>148</Y></Location>
+		<Location><X>202</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/8</EQType>
@@ -11049,7 +11433,7 @@
 	<InvSlot item="CB_InvBag3_Slot9">
 		<ScreenID>CB_InvBag3_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>148</Y></Location>
+		<Location><X>234</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/9</EQType>
@@ -11057,7 +11441,7 @@
 	<InvSlot item="CB_InvBag3_Slot10">
 		<ScreenID>CB_InvBag3_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>180</Y></Location>
+		<Location><X>202</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/10</EQType>
@@ -11065,7 +11449,7 @@
 	<InvSlot item="CB_InvBag3_Slot11">
 		<ScreenID>CB_InvBag3_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>180</Y></Location>
+		<Location><X>234</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/11</EQType>
@@ -11073,7 +11457,7 @@
 	<InvSlot item="CB_InvBag3_Slot12">
 		<ScreenID>CB_InvBag3_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>212</Y></Location>
+		<Location><X>202</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/12</EQType>
@@ -11081,7 +11465,7 @@
 	<InvSlot item="CB_InvBag3_Slot13">
 		<ScreenID>CB_InvBag3_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>212</Y></Location>
+		<Location><X>234</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/13</EQType>
@@ -11089,7 +11473,7 @@
 	<InvSlot item="CB_InvBag3_Slot14">
 		<ScreenID>CB_InvBag3_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>244</Y></Location>
+		<Location><X>202</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/14</EQType>
@@ -11097,7 +11481,7 @@
 	<InvSlot item="CB_InvBag3_Slot15">
 		<ScreenID>CB_InvBag3_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>244</Y></Location>
+		<Location><X>234</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/15</EQType>
@@ -11105,7 +11489,7 @@
 	<InvSlot item="CB_InvBag3_Slot16">
 		<ScreenID>CB_InvBag3_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>276</Y></Location>
+		<Location><X>202</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/16</EQType>
@@ -11113,7 +11497,7 @@
 	<InvSlot item="CB_InvBag3_Slot17">
 		<ScreenID>CB_InvBag3_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>276</Y></Location>
+		<Location><X>234</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/17</EQType>
@@ -11121,7 +11505,7 @@
 	<InvSlot item="CB_InvBag3_Slot18">
 		<ScreenID>CB_InvBag3_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>308</Y></Location>
+		<Location><X>202</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/18</EQType>
@@ -11129,7 +11513,7 @@
 	<InvSlot item="CB_InvBag3_Slot19">
 		<ScreenID>CB_InvBag3_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>308</Y></Location>
+		<Location><X>234</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/19</EQType>
@@ -11137,7 +11521,7 @@
 	<InvSlot item="CB_InvBag3_Slot20">
 		<ScreenID>CB_InvBag3_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>340</Y></Location>
+		<Location><X>202</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/20</EQType>
@@ -11145,7 +11529,7 @@
 	<InvSlot item="CB_InvBag3_Slot21">
 		<ScreenID>CB_InvBag3_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>340</Y></Location>
+		<Location><X>234</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/21</EQType>
@@ -11153,7 +11537,7 @@
 	<InvSlot item="CB_InvBag3_Slot22">
 		<ScreenID>CB_InvBag3_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>372</Y></Location>
+		<Location><X>202</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/22</EQType>
@@ -11161,16 +11545,144 @@
 	<InvSlot item="CB_InvBag3_Slot23">
 		<ScreenID>CB_InvBag3_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>372</Y></Location>
+		<Location><X>234</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 26/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot24">
+		<ScreenID>CB_InvBag3_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot25">
+		<ScreenID>CB_InvBag3_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot26">
+		<ScreenID>CB_InvBag3_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot27">
+		<ScreenID>CB_InvBag3_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot28">
+		<ScreenID>CB_InvBag3_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot29">
+		<ScreenID>CB_InvBag3_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot30">
+		<ScreenID>CB_InvBag3_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot31">
+		<ScreenID>CB_InvBag3_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot32">
+		<ScreenID>CB_InvBag3_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot33">
+		<ScreenID>CB_InvBag3_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot34">
+		<ScreenID>CB_InvBag3_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot35">
+		<ScreenID>CB_InvBag3_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot36">
+		<ScreenID>CB_InvBag3_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot37">
+		<ScreenID>CB_InvBag3_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot38">
+		<ScreenID>CB_InvBag3_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag3_Slot39">
+		<ScreenID>CB_InvBag3_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 26/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag4Label">
 		<ScreenID>CB_InvBag4Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>4</Y></Location>
+		<Location><X>268</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 5</Text>
 		<AlignLeft>true</AlignLeft>
@@ -11178,7 +11690,7 @@
 	<InvSlot item="CB_InvBag4_Slot0">
 		<ScreenID>CB_InvBag4_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>20</Y></Location>
+		<Location><X>268</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/0</EQType>
@@ -11186,7 +11698,7 @@
 	<InvSlot item="CB_InvBag4_Slot1">
 		<ScreenID>CB_InvBag4_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>20</Y></Location>
+		<Location><X>300</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/1</EQType>
@@ -11194,7 +11706,7 @@
 	<InvSlot item="CB_InvBag4_Slot2">
 		<ScreenID>CB_InvBag4_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>52</Y></Location>
+		<Location><X>268</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/2</EQType>
@@ -11202,7 +11714,7 @@
 	<InvSlot item="CB_InvBag4_Slot3">
 		<ScreenID>CB_InvBag4_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>52</Y></Location>
+		<Location><X>300</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/3</EQType>
@@ -11210,7 +11722,7 @@
 	<InvSlot item="CB_InvBag4_Slot4">
 		<ScreenID>CB_InvBag4_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>84</Y></Location>
+		<Location><X>268</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/4</EQType>
@@ -11218,7 +11730,7 @@
 	<InvSlot item="CB_InvBag4_Slot5">
 		<ScreenID>CB_InvBag4_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>84</Y></Location>
+		<Location><X>300</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/5</EQType>
@@ -11226,7 +11738,7 @@
 	<InvSlot item="CB_InvBag4_Slot6">
 		<ScreenID>CB_InvBag4_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>116</Y></Location>
+		<Location><X>268</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/6</EQType>
@@ -11234,7 +11746,7 @@
 	<InvSlot item="CB_InvBag4_Slot7">
 		<ScreenID>CB_InvBag4_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>116</Y></Location>
+		<Location><X>300</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/7</EQType>
@@ -11242,7 +11754,7 @@
 	<InvSlot item="CB_InvBag4_Slot8">
 		<ScreenID>CB_InvBag4_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>148</Y></Location>
+		<Location><X>268</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/8</EQType>
@@ -11250,7 +11762,7 @@
 	<InvSlot item="CB_InvBag4_Slot9">
 		<ScreenID>CB_InvBag4_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>148</Y></Location>
+		<Location><X>300</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/9</EQType>
@@ -11258,7 +11770,7 @@
 	<InvSlot item="CB_InvBag4_Slot10">
 		<ScreenID>CB_InvBag4_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>180</Y></Location>
+		<Location><X>268</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/10</EQType>
@@ -11266,7 +11778,7 @@
 	<InvSlot item="CB_InvBag4_Slot11">
 		<ScreenID>CB_InvBag4_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>180</Y></Location>
+		<Location><X>300</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/11</EQType>
@@ -11274,7 +11786,7 @@
 	<InvSlot item="CB_InvBag4_Slot12">
 		<ScreenID>CB_InvBag4_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>212</Y></Location>
+		<Location><X>268</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/12</EQType>
@@ -11282,7 +11794,7 @@
 	<InvSlot item="CB_InvBag4_Slot13">
 		<ScreenID>CB_InvBag4_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>212</Y></Location>
+		<Location><X>300</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/13</EQType>
@@ -11290,7 +11802,7 @@
 	<InvSlot item="CB_InvBag4_Slot14">
 		<ScreenID>CB_InvBag4_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>244</Y></Location>
+		<Location><X>268</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/14</EQType>
@@ -11298,7 +11810,7 @@
 	<InvSlot item="CB_InvBag4_Slot15">
 		<ScreenID>CB_InvBag4_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>244</Y></Location>
+		<Location><X>300</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/15</EQType>
@@ -11306,7 +11818,7 @@
 	<InvSlot item="CB_InvBag4_Slot16">
 		<ScreenID>CB_InvBag4_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>276</Y></Location>
+		<Location><X>268</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/16</EQType>
@@ -11314,7 +11826,7 @@
 	<InvSlot item="CB_InvBag4_Slot17">
 		<ScreenID>CB_InvBag4_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>276</Y></Location>
+		<Location><X>300</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/17</EQType>
@@ -11322,7 +11834,7 @@
 	<InvSlot item="CB_InvBag4_Slot18">
 		<ScreenID>CB_InvBag4_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>308</Y></Location>
+		<Location><X>268</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/18</EQType>
@@ -11330,7 +11842,7 @@
 	<InvSlot item="CB_InvBag4_Slot19">
 		<ScreenID>CB_InvBag4_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>308</Y></Location>
+		<Location><X>300</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/19</EQType>
@@ -11338,7 +11850,7 @@
 	<InvSlot item="CB_InvBag4_Slot20">
 		<ScreenID>CB_InvBag4_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>340</Y></Location>
+		<Location><X>268</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/20</EQType>
@@ -11346,7 +11858,7 @@
 	<InvSlot item="CB_InvBag4_Slot21">
 		<ScreenID>CB_InvBag4_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>340</Y></Location>
+		<Location><X>300</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/21</EQType>
@@ -11354,7 +11866,7 @@
 	<InvSlot item="CB_InvBag4_Slot22">
 		<ScreenID>CB_InvBag4_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>372</Y></Location>
+		<Location><X>268</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/22</EQType>
@@ -11362,16 +11874,144 @@
 	<InvSlot item="CB_InvBag4_Slot23">
 		<ScreenID>CB_InvBag4_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>372</Y></Location>
+		<Location><X>300</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 27/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot24">
+		<ScreenID>CB_InvBag4_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot25">
+		<ScreenID>CB_InvBag4_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot26">
+		<ScreenID>CB_InvBag4_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot27">
+		<ScreenID>CB_InvBag4_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot28">
+		<ScreenID>CB_InvBag4_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot29">
+		<ScreenID>CB_InvBag4_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot30">
+		<ScreenID>CB_InvBag4_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot31">
+		<ScreenID>CB_InvBag4_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot32">
+		<ScreenID>CB_InvBag4_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot33">
+		<ScreenID>CB_InvBag4_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot34">
+		<ScreenID>CB_InvBag4_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot35">
+		<ScreenID>CB_InvBag4_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot36">
+		<ScreenID>CB_InvBag4_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot37">
+		<ScreenID>CB_InvBag4_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot38">
+		<ScreenID>CB_InvBag4_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag4_Slot39">
+		<ScreenID>CB_InvBag4_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 27/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag5Label">
 		<ScreenID>CB_InvBag5Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>4</Y></Location>
+		<Location><X>334</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 6</Text>
 		<AlignLeft>true</AlignLeft>
@@ -11379,7 +12019,7 @@
 	<InvSlot item="CB_InvBag5_Slot0">
 		<ScreenID>CB_InvBag5_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>20</Y></Location>
+		<Location><X>334</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/0</EQType>
@@ -11387,7 +12027,7 @@
 	<InvSlot item="CB_InvBag5_Slot1">
 		<ScreenID>CB_InvBag5_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>20</Y></Location>
+		<Location><X>366</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/1</EQType>
@@ -11395,7 +12035,7 @@
 	<InvSlot item="CB_InvBag5_Slot2">
 		<ScreenID>CB_InvBag5_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>52</Y></Location>
+		<Location><X>334</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/2</EQType>
@@ -11403,7 +12043,7 @@
 	<InvSlot item="CB_InvBag5_Slot3">
 		<ScreenID>CB_InvBag5_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>52</Y></Location>
+		<Location><X>366</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/3</EQType>
@@ -11411,7 +12051,7 @@
 	<InvSlot item="CB_InvBag5_Slot4">
 		<ScreenID>CB_InvBag5_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>84</Y></Location>
+		<Location><X>334</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/4</EQType>
@@ -11419,7 +12059,7 @@
 	<InvSlot item="CB_InvBag5_Slot5">
 		<ScreenID>CB_InvBag5_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>84</Y></Location>
+		<Location><X>366</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/5</EQType>
@@ -11427,7 +12067,7 @@
 	<InvSlot item="CB_InvBag5_Slot6">
 		<ScreenID>CB_InvBag5_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>116</Y></Location>
+		<Location><X>334</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/6</EQType>
@@ -11435,7 +12075,7 @@
 	<InvSlot item="CB_InvBag5_Slot7">
 		<ScreenID>CB_InvBag5_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>116</Y></Location>
+		<Location><X>366</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/7</EQType>
@@ -11443,7 +12083,7 @@
 	<InvSlot item="CB_InvBag5_Slot8">
 		<ScreenID>CB_InvBag5_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>148</Y></Location>
+		<Location><X>334</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/8</EQType>
@@ -11451,7 +12091,7 @@
 	<InvSlot item="CB_InvBag5_Slot9">
 		<ScreenID>CB_InvBag5_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>148</Y></Location>
+		<Location><X>366</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/9</EQType>
@@ -11459,7 +12099,7 @@
 	<InvSlot item="CB_InvBag5_Slot10">
 		<ScreenID>CB_InvBag5_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>180</Y></Location>
+		<Location><X>334</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/10</EQType>
@@ -11467,7 +12107,7 @@
 	<InvSlot item="CB_InvBag5_Slot11">
 		<ScreenID>CB_InvBag5_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>180</Y></Location>
+		<Location><X>366</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/11</EQType>
@@ -11475,7 +12115,7 @@
 	<InvSlot item="CB_InvBag5_Slot12">
 		<ScreenID>CB_InvBag5_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>212</Y></Location>
+		<Location><X>334</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/12</EQType>
@@ -11483,7 +12123,7 @@
 	<InvSlot item="CB_InvBag5_Slot13">
 		<ScreenID>CB_InvBag5_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>212</Y></Location>
+		<Location><X>366</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/13</EQType>
@@ -11491,7 +12131,7 @@
 	<InvSlot item="CB_InvBag5_Slot14">
 		<ScreenID>CB_InvBag5_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>244</Y></Location>
+		<Location><X>334</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/14</EQType>
@@ -11499,7 +12139,7 @@
 	<InvSlot item="CB_InvBag5_Slot15">
 		<ScreenID>CB_InvBag5_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>244</Y></Location>
+		<Location><X>366</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/15</EQType>
@@ -11507,7 +12147,7 @@
 	<InvSlot item="CB_InvBag5_Slot16">
 		<ScreenID>CB_InvBag5_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>276</Y></Location>
+		<Location><X>334</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/16</EQType>
@@ -11515,7 +12155,7 @@
 	<InvSlot item="CB_InvBag5_Slot17">
 		<ScreenID>CB_InvBag5_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>276</Y></Location>
+		<Location><X>366</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/17</EQType>
@@ -11523,7 +12163,7 @@
 	<InvSlot item="CB_InvBag5_Slot18">
 		<ScreenID>CB_InvBag5_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>308</Y></Location>
+		<Location><X>334</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/18</EQType>
@@ -11531,7 +12171,7 @@
 	<InvSlot item="CB_InvBag5_Slot19">
 		<ScreenID>CB_InvBag5_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>308</Y></Location>
+		<Location><X>366</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/19</EQType>
@@ -11539,7 +12179,7 @@
 	<InvSlot item="CB_InvBag5_Slot20">
 		<ScreenID>CB_InvBag5_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>340</Y></Location>
+		<Location><X>334</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/20</EQType>
@@ -11547,7 +12187,7 @@
 	<InvSlot item="CB_InvBag5_Slot21">
 		<ScreenID>CB_InvBag5_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>340</Y></Location>
+		<Location><X>366</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/21</EQType>
@@ -11555,7 +12195,7 @@
 	<InvSlot item="CB_InvBag5_Slot22">
 		<ScreenID>CB_InvBag5_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>372</Y></Location>
+		<Location><X>334</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/22</EQType>
@@ -11563,16 +12203,144 @@
 	<InvSlot item="CB_InvBag5_Slot23">
 		<ScreenID>CB_InvBag5_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>372</Y></Location>
+		<Location><X>366</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 28/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot24">
+		<ScreenID>CB_InvBag5_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot25">
+		<ScreenID>CB_InvBag5_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot26">
+		<ScreenID>CB_InvBag5_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot27">
+		<ScreenID>CB_InvBag5_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot28">
+		<ScreenID>CB_InvBag5_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot29">
+		<ScreenID>CB_InvBag5_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot30">
+		<ScreenID>CB_InvBag5_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot31">
+		<ScreenID>CB_InvBag5_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot32">
+		<ScreenID>CB_InvBag5_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot33">
+		<ScreenID>CB_InvBag5_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot34">
+		<ScreenID>CB_InvBag5_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot35">
+		<ScreenID>CB_InvBag5_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot36">
+		<ScreenID>CB_InvBag5_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot37">
+		<ScreenID>CB_InvBag5_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot38">
+		<ScreenID>CB_InvBag5_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag5_Slot39">
+		<ScreenID>CB_InvBag5_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 28/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag6Label">
 		<ScreenID>CB_InvBag6Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>410</Y></Location>
+		<Location><X>4</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 7</Text>
 		<AlignLeft>true</AlignLeft>
@@ -11580,7 +12348,7 @@
 	<InvSlot item="CB_InvBag6_Slot0">
 		<ScreenID>CB_InvBag6_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>426</Y></Location>
+		<Location><X>4</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/0</EQType>
@@ -11588,7 +12356,7 @@
 	<InvSlot item="CB_InvBag6_Slot1">
 		<ScreenID>CB_InvBag6_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>426</Y></Location>
+		<Location><X>36</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/1</EQType>
@@ -11596,7 +12364,7 @@
 	<InvSlot item="CB_InvBag6_Slot2">
 		<ScreenID>CB_InvBag6_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>458</Y></Location>
+		<Location><X>4</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/2</EQType>
@@ -11604,7 +12372,7 @@
 	<InvSlot item="CB_InvBag6_Slot3">
 		<ScreenID>CB_InvBag6_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>458</Y></Location>
+		<Location><X>36</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/3</EQType>
@@ -11612,7 +12380,7 @@
 	<InvSlot item="CB_InvBag6_Slot4">
 		<ScreenID>CB_InvBag6_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>490</Y></Location>
+		<Location><X>4</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/4</EQType>
@@ -11620,7 +12388,7 @@
 	<InvSlot item="CB_InvBag6_Slot5">
 		<ScreenID>CB_InvBag6_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>490</Y></Location>
+		<Location><X>36</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/5</EQType>
@@ -11628,7 +12396,7 @@
 	<InvSlot item="CB_InvBag6_Slot6">
 		<ScreenID>CB_InvBag6_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>522</Y></Location>
+		<Location><X>4</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/6</EQType>
@@ -11636,7 +12404,7 @@
 	<InvSlot item="CB_InvBag6_Slot7">
 		<ScreenID>CB_InvBag6_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>522</Y></Location>
+		<Location><X>36</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/7</EQType>
@@ -11644,7 +12412,7 @@
 	<InvSlot item="CB_InvBag6_Slot8">
 		<ScreenID>CB_InvBag6_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>554</Y></Location>
+		<Location><X>4</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/8</EQType>
@@ -11652,7 +12420,7 @@
 	<InvSlot item="CB_InvBag6_Slot9">
 		<ScreenID>CB_InvBag6_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>554</Y></Location>
+		<Location><X>36</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/9</EQType>
@@ -11660,7 +12428,7 @@
 	<InvSlot item="CB_InvBag6_Slot10">
 		<ScreenID>CB_InvBag6_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>586</Y></Location>
+		<Location><X>4</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/10</EQType>
@@ -11668,7 +12436,7 @@
 	<InvSlot item="CB_InvBag6_Slot11">
 		<ScreenID>CB_InvBag6_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>586</Y></Location>
+		<Location><X>36</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/11</EQType>
@@ -11676,7 +12444,7 @@
 	<InvSlot item="CB_InvBag6_Slot12">
 		<ScreenID>CB_InvBag6_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>618</Y></Location>
+		<Location><X>4</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/12</EQType>
@@ -11684,7 +12452,7 @@
 	<InvSlot item="CB_InvBag6_Slot13">
 		<ScreenID>CB_InvBag6_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>618</Y></Location>
+		<Location><X>36</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/13</EQType>
@@ -11692,7 +12460,7 @@
 	<InvSlot item="CB_InvBag6_Slot14">
 		<ScreenID>CB_InvBag6_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>650</Y></Location>
+		<Location><X>4</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/14</EQType>
@@ -11700,7 +12468,7 @@
 	<InvSlot item="CB_InvBag6_Slot15">
 		<ScreenID>CB_InvBag6_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>650</Y></Location>
+		<Location><X>36</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/15</EQType>
@@ -11708,7 +12476,7 @@
 	<InvSlot item="CB_InvBag6_Slot16">
 		<ScreenID>CB_InvBag6_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>682</Y></Location>
+		<Location><X>4</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/16</EQType>
@@ -11716,7 +12484,7 @@
 	<InvSlot item="CB_InvBag6_Slot17">
 		<ScreenID>CB_InvBag6_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>682</Y></Location>
+		<Location><X>36</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/17</EQType>
@@ -11724,7 +12492,7 @@
 	<InvSlot item="CB_InvBag6_Slot18">
 		<ScreenID>CB_InvBag6_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>714</Y></Location>
+		<Location><X>4</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/18</EQType>
@@ -11732,7 +12500,7 @@
 	<InvSlot item="CB_InvBag6_Slot19">
 		<ScreenID>CB_InvBag6_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>714</Y></Location>
+		<Location><X>36</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/19</EQType>
@@ -11740,7 +12508,7 @@
 	<InvSlot item="CB_InvBag6_Slot20">
 		<ScreenID>CB_InvBag6_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>746</Y></Location>
+		<Location><X>4</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/20</EQType>
@@ -11748,7 +12516,7 @@
 	<InvSlot item="CB_InvBag6_Slot21">
 		<ScreenID>CB_InvBag6_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>746</Y></Location>
+		<Location><X>36</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/21</EQType>
@@ -11756,7 +12524,7 @@
 	<InvSlot item="CB_InvBag6_Slot22">
 		<ScreenID>CB_InvBag6_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>4</X><Y>778</Y></Location>
+		<Location><X>4</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/22</EQType>
@@ -11764,16 +12532,144 @@
 	<InvSlot item="CB_InvBag6_Slot23">
 		<ScreenID>CB_InvBag6_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>36</X><Y>778</Y></Location>
+		<Location><X>36</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 29/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot24">
+		<ScreenID>CB_InvBag6_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot25">
+		<ScreenID>CB_InvBag6_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot26">
+		<ScreenID>CB_InvBag6_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot27">
+		<ScreenID>CB_InvBag6_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot28">
+		<ScreenID>CB_InvBag6_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot29">
+		<ScreenID>CB_InvBag6_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot30">
+		<ScreenID>CB_InvBag6_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot31">
+		<ScreenID>CB_InvBag6_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot32">
+		<ScreenID>CB_InvBag6_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot33">
+		<ScreenID>CB_InvBag6_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot34">
+		<ScreenID>CB_InvBag6_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot35">
+		<ScreenID>CB_InvBag6_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot36">
+		<ScreenID>CB_InvBag6_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot37">
+		<ScreenID>CB_InvBag6_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot38">
+		<ScreenID>CB_InvBag6_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>4</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag6_Slot39">
+		<ScreenID>CB_InvBag6_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>36</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 29/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag7Label">
 		<ScreenID>CB_InvBag7Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>410</Y></Location>
+		<Location><X>70</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 8</Text>
 		<AlignLeft>true</AlignLeft>
@@ -11781,7 +12677,7 @@
 	<InvSlot item="CB_InvBag7_Slot0">
 		<ScreenID>CB_InvBag7_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>426</Y></Location>
+		<Location><X>70</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/0</EQType>
@@ -11789,7 +12685,7 @@
 	<InvSlot item="CB_InvBag7_Slot1">
 		<ScreenID>CB_InvBag7_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>426</Y></Location>
+		<Location><X>102</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/1</EQType>
@@ -11797,7 +12693,7 @@
 	<InvSlot item="CB_InvBag7_Slot2">
 		<ScreenID>CB_InvBag7_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>458</Y></Location>
+		<Location><X>70</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/2</EQType>
@@ -11805,7 +12701,7 @@
 	<InvSlot item="CB_InvBag7_Slot3">
 		<ScreenID>CB_InvBag7_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>458</Y></Location>
+		<Location><X>102</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/3</EQType>
@@ -11813,7 +12709,7 @@
 	<InvSlot item="CB_InvBag7_Slot4">
 		<ScreenID>CB_InvBag7_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>490</Y></Location>
+		<Location><X>70</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/4</EQType>
@@ -11821,7 +12717,7 @@
 	<InvSlot item="CB_InvBag7_Slot5">
 		<ScreenID>CB_InvBag7_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>490</Y></Location>
+		<Location><X>102</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/5</EQType>
@@ -11829,7 +12725,7 @@
 	<InvSlot item="CB_InvBag7_Slot6">
 		<ScreenID>CB_InvBag7_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>522</Y></Location>
+		<Location><X>70</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/6</EQType>
@@ -11837,7 +12733,7 @@
 	<InvSlot item="CB_InvBag7_Slot7">
 		<ScreenID>CB_InvBag7_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>522</Y></Location>
+		<Location><X>102</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/7</EQType>
@@ -11845,7 +12741,7 @@
 	<InvSlot item="CB_InvBag7_Slot8">
 		<ScreenID>CB_InvBag7_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>554</Y></Location>
+		<Location><X>70</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/8</EQType>
@@ -11853,7 +12749,7 @@
 	<InvSlot item="CB_InvBag7_Slot9">
 		<ScreenID>CB_InvBag7_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>554</Y></Location>
+		<Location><X>102</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/9</EQType>
@@ -11861,7 +12757,7 @@
 	<InvSlot item="CB_InvBag7_Slot10">
 		<ScreenID>CB_InvBag7_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>586</Y></Location>
+		<Location><X>70</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/10</EQType>
@@ -11869,7 +12765,7 @@
 	<InvSlot item="CB_InvBag7_Slot11">
 		<ScreenID>CB_InvBag7_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>586</Y></Location>
+		<Location><X>102</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/11</EQType>
@@ -11877,7 +12773,7 @@
 	<InvSlot item="CB_InvBag7_Slot12">
 		<ScreenID>CB_InvBag7_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>618</Y></Location>
+		<Location><X>70</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/12</EQType>
@@ -11885,7 +12781,7 @@
 	<InvSlot item="CB_InvBag7_Slot13">
 		<ScreenID>CB_InvBag7_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>618</Y></Location>
+		<Location><X>102</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/13</EQType>
@@ -11893,7 +12789,7 @@
 	<InvSlot item="CB_InvBag7_Slot14">
 		<ScreenID>CB_InvBag7_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>650</Y></Location>
+		<Location><X>70</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/14</EQType>
@@ -11901,7 +12797,7 @@
 	<InvSlot item="CB_InvBag7_Slot15">
 		<ScreenID>CB_InvBag7_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>650</Y></Location>
+		<Location><X>102</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/15</EQType>
@@ -11909,7 +12805,7 @@
 	<InvSlot item="CB_InvBag7_Slot16">
 		<ScreenID>CB_InvBag7_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>682</Y></Location>
+		<Location><X>70</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/16</EQType>
@@ -11917,7 +12813,7 @@
 	<InvSlot item="CB_InvBag7_Slot17">
 		<ScreenID>CB_InvBag7_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>682</Y></Location>
+		<Location><X>102</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/17</EQType>
@@ -11925,7 +12821,7 @@
 	<InvSlot item="CB_InvBag7_Slot18">
 		<ScreenID>CB_InvBag7_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>714</Y></Location>
+		<Location><X>70</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/18</EQType>
@@ -11933,7 +12829,7 @@
 	<InvSlot item="CB_InvBag7_Slot19">
 		<ScreenID>CB_InvBag7_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>714</Y></Location>
+		<Location><X>102</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/19</EQType>
@@ -11941,7 +12837,7 @@
 	<InvSlot item="CB_InvBag7_Slot20">
 		<ScreenID>CB_InvBag7_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>746</Y></Location>
+		<Location><X>70</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/20</EQType>
@@ -11949,7 +12845,7 @@
 	<InvSlot item="CB_InvBag7_Slot21">
 		<ScreenID>CB_InvBag7_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>746</Y></Location>
+		<Location><X>102</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/21</EQType>
@@ -11957,7 +12853,7 @@
 	<InvSlot item="CB_InvBag7_Slot22">
 		<ScreenID>CB_InvBag7_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>72</X><Y>778</Y></Location>
+		<Location><X>70</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/22</EQType>
@@ -11965,16 +12861,144 @@
 	<InvSlot item="CB_InvBag7_Slot23">
 		<ScreenID>CB_InvBag7_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>104</X><Y>778</Y></Location>
+		<Location><X>102</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 30/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot24">
+		<ScreenID>CB_InvBag7_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot25">
+		<ScreenID>CB_InvBag7_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot26">
+		<ScreenID>CB_InvBag7_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot27">
+		<ScreenID>CB_InvBag7_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot28">
+		<ScreenID>CB_InvBag7_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot29">
+		<ScreenID>CB_InvBag7_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot30">
+		<ScreenID>CB_InvBag7_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot31">
+		<ScreenID>CB_InvBag7_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot32">
+		<ScreenID>CB_InvBag7_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot33">
+		<ScreenID>CB_InvBag7_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot34">
+		<ScreenID>CB_InvBag7_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot35">
+		<ScreenID>CB_InvBag7_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot36">
+		<ScreenID>CB_InvBag7_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot37">
+		<ScreenID>CB_InvBag7_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot38">
+		<ScreenID>CB_InvBag7_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>70</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag7_Slot39">
+		<ScreenID>CB_InvBag7_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>102</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 30/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag8Label">
 		<ScreenID>CB_InvBag8Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>410</Y></Location>
+		<Location><X>136</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 9</Text>
 		<AlignLeft>true</AlignLeft>
@@ -11982,7 +13006,7 @@
 	<InvSlot item="CB_InvBag8_Slot0">
 		<ScreenID>CB_InvBag8_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>426</Y></Location>
+		<Location><X>136</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/0</EQType>
@@ -11990,7 +13014,7 @@
 	<InvSlot item="CB_InvBag8_Slot1">
 		<ScreenID>CB_InvBag8_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>426</Y></Location>
+		<Location><X>168</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/1</EQType>
@@ -11998,7 +13022,7 @@
 	<InvSlot item="CB_InvBag8_Slot2">
 		<ScreenID>CB_InvBag8_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>458</Y></Location>
+		<Location><X>136</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/2</EQType>
@@ -12006,7 +13030,7 @@
 	<InvSlot item="CB_InvBag8_Slot3">
 		<ScreenID>CB_InvBag8_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>458</Y></Location>
+		<Location><X>168</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/3</EQType>
@@ -12014,7 +13038,7 @@
 	<InvSlot item="CB_InvBag8_Slot4">
 		<ScreenID>CB_InvBag8_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>490</Y></Location>
+		<Location><X>136</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/4</EQType>
@@ -12022,7 +13046,7 @@
 	<InvSlot item="CB_InvBag8_Slot5">
 		<ScreenID>CB_InvBag8_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>490</Y></Location>
+		<Location><X>168</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/5</EQType>
@@ -12030,7 +13054,7 @@
 	<InvSlot item="CB_InvBag8_Slot6">
 		<ScreenID>CB_InvBag8_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>522</Y></Location>
+		<Location><X>136</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/6</EQType>
@@ -12038,7 +13062,7 @@
 	<InvSlot item="CB_InvBag8_Slot7">
 		<ScreenID>CB_InvBag8_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>522</Y></Location>
+		<Location><X>168</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/7</EQType>
@@ -12046,7 +13070,7 @@
 	<InvSlot item="CB_InvBag8_Slot8">
 		<ScreenID>CB_InvBag8_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>554</Y></Location>
+		<Location><X>136</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/8</EQType>
@@ -12054,7 +13078,7 @@
 	<InvSlot item="CB_InvBag8_Slot9">
 		<ScreenID>CB_InvBag8_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>554</Y></Location>
+		<Location><X>168</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/9</EQType>
@@ -12062,7 +13086,7 @@
 	<InvSlot item="CB_InvBag8_Slot10">
 		<ScreenID>CB_InvBag8_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>586</Y></Location>
+		<Location><X>136</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/10</EQType>
@@ -12070,7 +13094,7 @@
 	<InvSlot item="CB_InvBag8_Slot11">
 		<ScreenID>CB_InvBag8_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>586</Y></Location>
+		<Location><X>168</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/11</EQType>
@@ -12078,7 +13102,7 @@
 	<InvSlot item="CB_InvBag8_Slot12">
 		<ScreenID>CB_InvBag8_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>618</Y></Location>
+		<Location><X>136</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/12</EQType>
@@ -12086,7 +13110,7 @@
 	<InvSlot item="CB_InvBag8_Slot13">
 		<ScreenID>CB_InvBag8_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>618</Y></Location>
+		<Location><X>168</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/13</EQType>
@@ -12094,7 +13118,7 @@
 	<InvSlot item="CB_InvBag8_Slot14">
 		<ScreenID>CB_InvBag8_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>650</Y></Location>
+		<Location><X>136</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/14</EQType>
@@ -12102,7 +13126,7 @@
 	<InvSlot item="CB_InvBag8_Slot15">
 		<ScreenID>CB_InvBag8_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>650</Y></Location>
+		<Location><X>168</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/15</EQType>
@@ -12110,7 +13134,7 @@
 	<InvSlot item="CB_InvBag8_Slot16">
 		<ScreenID>CB_InvBag8_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>682</Y></Location>
+		<Location><X>136</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/16</EQType>
@@ -12118,7 +13142,7 @@
 	<InvSlot item="CB_InvBag8_Slot17">
 		<ScreenID>CB_InvBag8_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>682</Y></Location>
+		<Location><X>168</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/17</EQType>
@@ -12126,7 +13150,7 @@
 	<InvSlot item="CB_InvBag8_Slot18">
 		<ScreenID>CB_InvBag8_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>714</Y></Location>
+		<Location><X>136</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/18</EQType>
@@ -12134,7 +13158,7 @@
 	<InvSlot item="CB_InvBag8_Slot19">
 		<ScreenID>CB_InvBag8_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>714</Y></Location>
+		<Location><X>168</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/19</EQType>
@@ -12142,7 +13166,7 @@
 	<InvSlot item="CB_InvBag8_Slot20">
 		<ScreenID>CB_InvBag8_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>746</Y></Location>
+		<Location><X>136</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/20</EQType>
@@ -12150,7 +13174,7 @@
 	<InvSlot item="CB_InvBag8_Slot21">
 		<ScreenID>CB_InvBag8_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>746</Y></Location>
+		<Location><X>168</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/21</EQType>
@@ -12158,7 +13182,7 @@
 	<InvSlot item="CB_InvBag8_Slot22">
 		<ScreenID>CB_InvBag8_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>140</X><Y>778</Y></Location>
+		<Location><X>136</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/22</EQType>
@@ -12166,16 +13190,144 @@
 	<InvSlot item="CB_InvBag8_Slot23">
 		<ScreenID>CB_InvBag8_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>172</X><Y>778</Y></Location>
+		<Location><X>168</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 31/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot24">
+		<ScreenID>CB_InvBag8_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot25">
+		<ScreenID>CB_InvBag8_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot26">
+		<ScreenID>CB_InvBag8_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot27">
+		<ScreenID>CB_InvBag8_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot28">
+		<ScreenID>CB_InvBag8_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot29">
+		<ScreenID>CB_InvBag8_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot30">
+		<ScreenID>CB_InvBag8_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot31">
+		<ScreenID>CB_InvBag8_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot32">
+		<ScreenID>CB_InvBag8_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot33">
+		<ScreenID>CB_InvBag8_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot34">
+		<ScreenID>CB_InvBag8_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot35">
+		<ScreenID>CB_InvBag8_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot36">
+		<ScreenID>CB_InvBag8_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot37">
+		<ScreenID>CB_InvBag8_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot38">
+		<ScreenID>CB_InvBag8_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>136</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag8_Slot39">
+		<ScreenID>CB_InvBag8_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 31/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag9Label">
 		<ScreenID>CB_InvBag9Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>410</Y></Location>
+		<Location><X>202</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 10</Text>
 		<AlignLeft>true</AlignLeft>
@@ -12183,7 +13335,7 @@
 	<InvSlot item="CB_InvBag9_Slot0">
 		<ScreenID>CB_InvBag9_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>426</Y></Location>
+		<Location><X>202</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/0</EQType>
@@ -12191,7 +13343,7 @@
 	<InvSlot item="CB_InvBag9_Slot1">
 		<ScreenID>CB_InvBag9_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>426</Y></Location>
+		<Location><X>234</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/1</EQType>
@@ -12199,7 +13351,7 @@
 	<InvSlot item="CB_InvBag9_Slot2">
 		<ScreenID>CB_InvBag9_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>458</Y></Location>
+		<Location><X>202</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/2</EQType>
@@ -12207,7 +13359,7 @@
 	<InvSlot item="CB_InvBag9_Slot3">
 		<ScreenID>CB_InvBag9_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>458</Y></Location>
+		<Location><X>234</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/3</EQType>
@@ -12215,7 +13367,7 @@
 	<InvSlot item="CB_InvBag9_Slot4">
 		<ScreenID>CB_InvBag9_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>490</Y></Location>
+		<Location><X>202</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/4</EQType>
@@ -12223,7 +13375,7 @@
 	<InvSlot item="CB_InvBag9_Slot5">
 		<ScreenID>CB_InvBag9_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>490</Y></Location>
+		<Location><X>234</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/5</EQType>
@@ -12231,7 +13383,7 @@
 	<InvSlot item="CB_InvBag9_Slot6">
 		<ScreenID>CB_InvBag9_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>522</Y></Location>
+		<Location><X>202</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/6</EQType>
@@ -12239,7 +13391,7 @@
 	<InvSlot item="CB_InvBag9_Slot7">
 		<ScreenID>CB_InvBag9_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>522</Y></Location>
+		<Location><X>234</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/7</EQType>
@@ -12247,7 +13399,7 @@
 	<InvSlot item="CB_InvBag9_Slot8">
 		<ScreenID>CB_InvBag9_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>554</Y></Location>
+		<Location><X>202</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/8</EQType>
@@ -12255,7 +13407,7 @@
 	<InvSlot item="CB_InvBag9_Slot9">
 		<ScreenID>CB_InvBag9_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>554</Y></Location>
+		<Location><X>234</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/9</EQType>
@@ -12263,7 +13415,7 @@
 	<InvSlot item="CB_InvBag9_Slot10">
 		<ScreenID>CB_InvBag9_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>586</Y></Location>
+		<Location><X>202</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/10</EQType>
@@ -12271,7 +13423,7 @@
 	<InvSlot item="CB_InvBag9_Slot11">
 		<ScreenID>CB_InvBag9_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>586</Y></Location>
+		<Location><X>234</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/11</EQType>
@@ -12279,7 +13431,7 @@
 	<InvSlot item="CB_InvBag9_Slot12">
 		<ScreenID>CB_InvBag9_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>618</Y></Location>
+		<Location><X>202</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/12</EQType>
@@ -12287,7 +13439,7 @@
 	<InvSlot item="CB_InvBag9_Slot13">
 		<ScreenID>CB_InvBag9_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>618</Y></Location>
+		<Location><X>234</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/13</EQType>
@@ -12295,7 +13447,7 @@
 	<InvSlot item="CB_InvBag9_Slot14">
 		<ScreenID>CB_InvBag9_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>650</Y></Location>
+		<Location><X>202</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/14</EQType>
@@ -12303,7 +13455,7 @@
 	<InvSlot item="CB_InvBag9_Slot15">
 		<ScreenID>CB_InvBag9_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>650</Y></Location>
+		<Location><X>234</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/15</EQType>
@@ -12311,7 +13463,7 @@
 	<InvSlot item="CB_InvBag9_Slot16">
 		<ScreenID>CB_InvBag9_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>682</Y></Location>
+		<Location><X>202</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/16</EQType>
@@ -12319,7 +13471,7 @@
 	<InvSlot item="CB_InvBag9_Slot17">
 		<ScreenID>CB_InvBag9_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>682</Y></Location>
+		<Location><X>234</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/17</EQType>
@@ -12327,7 +13479,7 @@
 	<InvSlot item="CB_InvBag9_Slot18">
 		<ScreenID>CB_InvBag9_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>714</Y></Location>
+		<Location><X>202</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/18</EQType>
@@ -12335,7 +13487,7 @@
 	<InvSlot item="CB_InvBag9_Slot19">
 		<ScreenID>CB_InvBag9_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>714</Y></Location>
+		<Location><X>234</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/19</EQType>
@@ -12343,7 +13495,7 @@
 	<InvSlot item="CB_InvBag9_Slot20">
 		<ScreenID>CB_InvBag9_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>746</Y></Location>
+		<Location><X>202</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/20</EQType>
@@ -12351,7 +13503,7 @@
 	<InvSlot item="CB_InvBag9_Slot21">
 		<ScreenID>CB_InvBag9_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>746</Y></Location>
+		<Location><X>234</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/21</EQType>
@@ -12359,7 +13511,7 @@
 	<InvSlot item="CB_InvBag9_Slot22">
 		<ScreenID>CB_InvBag9_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>208</X><Y>778</Y></Location>
+		<Location><X>202</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/22</EQType>
@@ -12367,16 +13519,144 @@
 	<InvSlot item="CB_InvBag9_Slot23">
 		<ScreenID>CB_InvBag9_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>240</X><Y>778</Y></Location>
+		<Location><X>234</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 32/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot24">
+		<ScreenID>CB_InvBag9_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot25">
+		<ScreenID>CB_InvBag9_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot26">
+		<ScreenID>CB_InvBag9_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot27">
+		<ScreenID>CB_InvBag9_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot28">
+		<ScreenID>CB_InvBag9_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot29">
+		<ScreenID>CB_InvBag9_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot30">
+		<ScreenID>CB_InvBag9_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot31">
+		<ScreenID>CB_InvBag9_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot32">
+		<ScreenID>CB_InvBag9_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot33">
+		<ScreenID>CB_InvBag9_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot34">
+		<ScreenID>CB_InvBag9_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot35">
+		<ScreenID>CB_InvBag9_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot36">
+		<ScreenID>CB_InvBag9_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot37">
+		<ScreenID>CB_InvBag9_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot38">
+		<ScreenID>CB_InvBag9_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>202</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag9_Slot39">
+		<ScreenID>CB_InvBag9_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>234</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 32/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag10Label">
 		<ScreenID>CB_InvBag10Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>410</Y></Location>
+		<Location><X>268</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 11</Text>
 		<AlignLeft>true</AlignLeft>
@@ -12384,7 +13664,7 @@
 	<InvSlot item="CB_InvBag10_Slot0">
 		<ScreenID>CB_InvBag10_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>426</Y></Location>
+		<Location><X>268</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/0</EQType>
@@ -12392,7 +13672,7 @@
 	<InvSlot item="CB_InvBag10_Slot1">
 		<ScreenID>CB_InvBag10_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>426</Y></Location>
+		<Location><X>300</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/1</EQType>
@@ -12400,7 +13680,7 @@
 	<InvSlot item="CB_InvBag10_Slot2">
 		<ScreenID>CB_InvBag10_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>458</Y></Location>
+		<Location><X>268</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/2</EQType>
@@ -12408,7 +13688,7 @@
 	<InvSlot item="CB_InvBag10_Slot3">
 		<ScreenID>CB_InvBag10_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>458</Y></Location>
+		<Location><X>300</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/3</EQType>
@@ -12416,7 +13696,7 @@
 	<InvSlot item="CB_InvBag10_Slot4">
 		<ScreenID>CB_InvBag10_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>490</Y></Location>
+		<Location><X>268</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/4</EQType>
@@ -12424,7 +13704,7 @@
 	<InvSlot item="CB_InvBag10_Slot5">
 		<ScreenID>CB_InvBag10_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>490</Y></Location>
+		<Location><X>300</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/5</EQType>
@@ -12432,7 +13712,7 @@
 	<InvSlot item="CB_InvBag10_Slot6">
 		<ScreenID>CB_InvBag10_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>522</Y></Location>
+		<Location><X>268</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/6</EQType>
@@ -12440,7 +13720,7 @@
 	<InvSlot item="CB_InvBag10_Slot7">
 		<ScreenID>CB_InvBag10_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>522</Y></Location>
+		<Location><X>300</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/7</EQType>
@@ -12448,7 +13728,7 @@
 	<InvSlot item="CB_InvBag10_Slot8">
 		<ScreenID>CB_InvBag10_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>554</Y></Location>
+		<Location><X>268</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/8</EQType>
@@ -12456,7 +13736,7 @@
 	<InvSlot item="CB_InvBag10_Slot9">
 		<ScreenID>CB_InvBag10_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>554</Y></Location>
+		<Location><X>300</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/9</EQType>
@@ -12464,7 +13744,7 @@
 	<InvSlot item="CB_InvBag10_Slot10">
 		<ScreenID>CB_InvBag10_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>586</Y></Location>
+		<Location><X>268</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/10</EQType>
@@ -12472,7 +13752,7 @@
 	<InvSlot item="CB_InvBag10_Slot11">
 		<ScreenID>CB_InvBag10_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>586</Y></Location>
+		<Location><X>300</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/11</EQType>
@@ -12480,7 +13760,7 @@
 	<InvSlot item="CB_InvBag10_Slot12">
 		<ScreenID>CB_InvBag10_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>618</Y></Location>
+		<Location><X>268</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/12</EQType>
@@ -12488,7 +13768,7 @@
 	<InvSlot item="CB_InvBag10_Slot13">
 		<ScreenID>CB_InvBag10_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>618</Y></Location>
+		<Location><X>300</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/13</EQType>
@@ -12496,7 +13776,7 @@
 	<InvSlot item="CB_InvBag10_Slot14">
 		<ScreenID>CB_InvBag10_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>650</Y></Location>
+		<Location><X>268</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/14</EQType>
@@ -12504,7 +13784,7 @@
 	<InvSlot item="CB_InvBag10_Slot15">
 		<ScreenID>CB_InvBag10_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>650</Y></Location>
+		<Location><X>300</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/15</EQType>
@@ -12512,7 +13792,7 @@
 	<InvSlot item="CB_InvBag10_Slot16">
 		<ScreenID>CB_InvBag10_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>682</Y></Location>
+		<Location><X>268</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/16</EQType>
@@ -12520,7 +13800,7 @@
 	<InvSlot item="CB_InvBag10_Slot17">
 		<ScreenID>CB_InvBag10_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>682</Y></Location>
+		<Location><X>300</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/17</EQType>
@@ -12528,7 +13808,7 @@
 	<InvSlot item="CB_InvBag10_Slot18">
 		<ScreenID>CB_InvBag10_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>714</Y></Location>
+		<Location><X>268</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/18</EQType>
@@ -12536,7 +13816,7 @@
 	<InvSlot item="CB_InvBag10_Slot19">
 		<ScreenID>CB_InvBag10_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>714</Y></Location>
+		<Location><X>300</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/19</EQType>
@@ -12544,7 +13824,7 @@
 	<InvSlot item="CB_InvBag10_Slot20">
 		<ScreenID>CB_InvBag10_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>746</Y></Location>
+		<Location><X>268</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/20</EQType>
@@ -12552,7 +13832,7 @@
 	<InvSlot item="CB_InvBag10_Slot21">
 		<ScreenID>CB_InvBag10_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>746</Y></Location>
+		<Location><X>300</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/21</EQType>
@@ -12560,7 +13840,7 @@
 	<InvSlot item="CB_InvBag10_Slot22">
 		<ScreenID>CB_InvBag10_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>276</X><Y>778</Y></Location>
+		<Location><X>268</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/22</EQType>
@@ -12568,16 +13848,144 @@
 	<InvSlot item="CB_InvBag10_Slot23">
 		<ScreenID>CB_InvBag10_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>308</X><Y>778</Y></Location>
+		<Location><X>300</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 33/23</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot24">
+		<ScreenID>CB_InvBag10_Slot24</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot25">
+		<ScreenID>CB_InvBag10_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot26">
+		<ScreenID>CB_InvBag10_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot27">
+		<ScreenID>CB_InvBag10_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot28">
+		<ScreenID>CB_InvBag10_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot29">
+		<ScreenID>CB_InvBag10_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot30">
+		<ScreenID>CB_InvBag10_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot31">
+		<ScreenID>CB_InvBag10_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot32">
+		<ScreenID>CB_InvBag10_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot33">
+		<ScreenID>CB_InvBag10_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot34">
+		<ScreenID>CB_InvBag10_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot35">
+		<ScreenID>CB_InvBag10_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot36">
+		<ScreenID>CB_InvBag10_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot37">
+		<ScreenID>CB_InvBag10_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot38">
+		<ScreenID>CB_InvBag10_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>268</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag10_Slot39">
+		<ScreenID>CB_InvBag10_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>300</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 33/39</EQType>
 	</InvSlot>
 	<Label item="CB_InvBag11Label">
 		<ScreenID>CB_InvBag11Label</ScreenID>
 		<Font>2</Font>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>410</Y></Location>
+		<Location><X>334</X><Y>4</Y></Location>
 		<Size><CX>64</CX><CY>16</CY></Size>
 		<Text>Bag 12</Text>
 		<AlignLeft>true</AlignLeft>
@@ -12585,7 +13993,7 @@
 	<InvSlot item="CB_InvBag11_Slot0">
 		<ScreenID>CB_InvBag11_Slot0</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>426</Y></Location>
+		<Location><X>334</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/0</EQType>
@@ -12593,7 +14001,7 @@
 	<InvSlot item="CB_InvBag11_Slot1">
 		<ScreenID>CB_InvBag11_Slot1</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>426</Y></Location>
+		<Location><X>366</X><Y>20</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/1</EQType>
@@ -12601,7 +14009,7 @@
 	<InvSlot item="CB_InvBag11_Slot2">
 		<ScreenID>CB_InvBag11_Slot2</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>458</Y></Location>
+		<Location><X>334</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/2</EQType>
@@ -12609,7 +14017,7 @@
 	<InvSlot item="CB_InvBag11_Slot3">
 		<ScreenID>CB_InvBag11_Slot3</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>458</Y></Location>
+		<Location><X>366</X><Y>52</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/3</EQType>
@@ -12617,7 +14025,7 @@
 	<InvSlot item="CB_InvBag11_Slot4">
 		<ScreenID>CB_InvBag11_Slot4</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>490</Y></Location>
+		<Location><X>334</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/4</EQType>
@@ -12625,7 +14033,7 @@
 	<InvSlot item="CB_InvBag11_Slot5">
 		<ScreenID>CB_InvBag11_Slot5</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>490</Y></Location>
+		<Location><X>366</X><Y>84</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/5</EQType>
@@ -12633,7 +14041,7 @@
 	<InvSlot item="CB_InvBag11_Slot6">
 		<ScreenID>CB_InvBag11_Slot6</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>522</Y></Location>
+		<Location><X>334</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/6</EQType>
@@ -12641,7 +14049,7 @@
 	<InvSlot item="CB_InvBag11_Slot7">
 		<ScreenID>CB_InvBag11_Slot7</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>522</Y></Location>
+		<Location><X>366</X><Y>116</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/7</EQType>
@@ -12649,7 +14057,7 @@
 	<InvSlot item="CB_InvBag11_Slot8">
 		<ScreenID>CB_InvBag11_Slot8</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>554</Y></Location>
+		<Location><X>334</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/8</EQType>
@@ -12657,7 +14065,7 @@
 	<InvSlot item="CB_InvBag11_Slot9">
 		<ScreenID>CB_InvBag11_Slot9</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>554</Y></Location>
+		<Location><X>366</X><Y>148</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/9</EQType>
@@ -12665,7 +14073,7 @@
 	<InvSlot item="CB_InvBag11_Slot10">
 		<ScreenID>CB_InvBag11_Slot10</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>586</Y></Location>
+		<Location><X>334</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/10</EQType>
@@ -12673,7 +14081,7 @@
 	<InvSlot item="CB_InvBag11_Slot11">
 		<ScreenID>CB_InvBag11_Slot11</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>586</Y></Location>
+		<Location><X>366</X><Y>180</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/11</EQType>
@@ -12681,7 +14089,7 @@
 	<InvSlot item="CB_InvBag11_Slot12">
 		<ScreenID>CB_InvBag11_Slot12</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>618</Y></Location>
+		<Location><X>334</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/12</EQType>
@@ -12689,7 +14097,7 @@
 	<InvSlot item="CB_InvBag11_Slot13">
 		<ScreenID>CB_InvBag11_Slot13</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>618</Y></Location>
+		<Location><X>366</X><Y>212</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/13</EQType>
@@ -12697,7 +14105,7 @@
 	<InvSlot item="CB_InvBag11_Slot14">
 		<ScreenID>CB_InvBag11_Slot14</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>650</Y></Location>
+		<Location><X>334</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/14</EQType>
@@ -12705,7 +14113,7 @@
 	<InvSlot item="CB_InvBag11_Slot15">
 		<ScreenID>CB_InvBag11_Slot15</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>650</Y></Location>
+		<Location><X>366</X><Y>244</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/15</EQType>
@@ -12713,7 +14121,7 @@
 	<InvSlot item="CB_InvBag11_Slot16">
 		<ScreenID>CB_InvBag11_Slot16</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>682</Y></Location>
+		<Location><X>334</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/16</EQType>
@@ -12721,7 +14129,7 @@
 	<InvSlot item="CB_InvBag11_Slot17">
 		<ScreenID>CB_InvBag11_Slot17</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>682</Y></Location>
+		<Location><X>366</X><Y>276</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/17</EQType>
@@ -12729,7 +14137,7 @@
 	<InvSlot item="CB_InvBag11_Slot18">
 		<ScreenID>CB_InvBag11_Slot18</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>714</Y></Location>
+		<Location><X>334</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/18</EQType>
@@ -12737,7 +14145,7 @@
 	<InvSlot item="CB_InvBag11_Slot19">
 		<ScreenID>CB_InvBag11_Slot19</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>714</Y></Location>
+		<Location><X>366</X><Y>308</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/19</EQType>
@@ -12745,7 +14153,7 @@
 	<InvSlot item="CB_InvBag11_Slot20">
 		<ScreenID>CB_InvBag11_Slot20</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>746</Y></Location>
+		<Location><X>334</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/20</EQType>
@@ -12753,7 +14161,7 @@
 	<InvSlot item="CB_InvBag11_Slot21">
 		<ScreenID>CB_InvBag11_Slot21</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>746</Y></Location>
+		<Location><X>366</X><Y>340</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/21</EQType>
@@ -12761,7 +14169,7 @@
 	<InvSlot item="CB_InvBag11_Slot22">
 		<ScreenID>CB_InvBag11_Slot22</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>344</X><Y>778</Y></Location>
+		<Location><X>334</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/22</EQType>
@@ -12769,23 +14177,147 @@
 	<InvSlot item="CB_InvBag11_Slot23">
 		<ScreenID>CB_InvBag11_Slot23</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>376</X><Y>778</Y></Location>
+		<Location><X>366</X><Y>372</Y></Location>
 		<Size><CX>32</CX><CY>32</CY></Size>
 		<Background>A_RecessedBox</Background>
 		<EQType>inventory/Equip 34/23</EQType>
 	</InvSlot>
-	<Screen item="CB_InventoryBagsPanel">
-		<ScreenID>CB_InventoryBagsPanel</ScreenID>
+	<InvSlot item="CB_InvBag11_Slot24">
+		<ScreenID>CB_InvBag11_Slot24</ScreenID>
 		<RelativePosition>true</RelativePosition>
-		<Location><X>504</X><Y>0</Y></Location>
-		<Size><CX>416</CX><CY>818</CY></Size>
+		<Location><X>334</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/24</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot25">
+		<ScreenID>CB_InvBag11_Slot25</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>404</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/25</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot26">
+		<ScreenID>CB_InvBag11_Slot26</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/26</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot27">
+		<ScreenID>CB_InvBag11_Slot27</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>436</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/27</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot28">
+		<ScreenID>CB_InvBag11_Slot28</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/28</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot29">
+		<ScreenID>CB_InvBag11_Slot29</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>468</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/29</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot30">
+		<ScreenID>CB_InvBag11_Slot30</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/30</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot31">
+		<ScreenID>CB_InvBag11_Slot31</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>500</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/31</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot32">
+		<ScreenID>CB_InvBag11_Slot32</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/32</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot33">
+		<ScreenID>CB_InvBag11_Slot33</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>532</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/33</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot34">
+		<ScreenID>CB_InvBag11_Slot34</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/34</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot35">
+		<ScreenID>CB_InvBag11_Slot35</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>564</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/35</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot36">
+		<ScreenID>CB_InvBag11_Slot36</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/36</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot37">
+		<ScreenID>CB_InvBag11_Slot37</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>596</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/37</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot38">
+		<ScreenID>CB_InvBag11_Slot38</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>334</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/38</EQType>
+	</InvSlot>
+	<InvSlot item="CB_InvBag11_Slot39">
+		<ScreenID>CB_InvBag11_Slot39</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>366</X><Y>628</Y></Location>
+		<Size><CX>32</CX><CY>32</CY></Size>
+		<Background>A_RecessedBox</Background>
+		<EQType>inventory/Equip 34/39</EQType>
+	</InvSlot>
+	<Page item="CB_InventoryBagsPage0">
+		<ScreenID>CB_InventoryBagsPage0</ScreenID>
+		<RelativePosition>true</RelativePosition>
 		<DrawTemplate>WDT_Inner</DrawTemplate>
-		<Style_Transparent>false</Style_Transparent>
-		<Style_Titlebar>false</Style_Titlebar>
-		<Style_Closebox>false</Style_Closebox>
-		<Style_Minimizebox>false</Style_Minimizebox>
-		<Style_Border>true</Style_Border>
-		<Style_Sizable>false</Style_Sizable>
+		<TabText>Bags 1-6</TabText>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
 		<Pieces>CB_InvBag0Label</Pieces>
 		<Pieces>CB_InvBag0_Slot0</Pieces>
 		<Pieces>CB_InvBag0_Slot1</Pieces>
@@ -12811,6 +14343,22 @@
 		<Pieces>CB_InvBag0_Slot21</Pieces>
 		<Pieces>CB_InvBag0_Slot22</Pieces>
 		<Pieces>CB_InvBag0_Slot23</Pieces>
+		<Pieces>CB_InvBag0_Slot24</Pieces>
+		<Pieces>CB_InvBag0_Slot25</Pieces>
+		<Pieces>CB_InvBag0_Slot26</Pieces>
+		<Pieces>CB_InvBag0_Slot27</Pieces>
+		<Pieces>CB_InvBag0_Slot28</Pieces>
+		<Pieces>CB_InvBag0_Slot29</Pieces>
+		<Pieces>CB_InvBag0_Slot30</Pieces>
+		<Pieces>CB_InvBag0_Slot31</Pieces>
+		<Pieces>CB_InvBag0_Slot32</Pieces>
+		<Pieces>CB_InvBag0_Slot33</Pieces>
+		<Pieces>CB_InvBag0_Slot34</Pieces>
+		<Pieces>CB_InvBag0_Slot35</Pieces>
+		<Pieces>CB_InvBag0_Slot36</Pieces>
+		<Pieces>CB_InvBag0_Slot37</Pieces>
+		<Pieces>CB_InvBag0_Slot38</Pieces>
+		<Pieces>CB_InvBag0_Slot39</Pieces>
 		<Pieces>CB_InvBag1Label</Pieces>
 		<Pieces>CB_InvBag1_Slot0</Pieces>
 		<Pieces>CB_InvBag1_Slot1</Pieces>
@@ -12836,6 +14384,22 @@
 		<Pieces>CB_InvBag1_Slot21</Pieces>
 		<Pieces>CB_InvBag1_Slot22</Pieces>
 		<Pieces>CB_InvBag1_Slot23</Pieces>
+		<Pieces>CB_InvBag1_Slot24</Pieces>
+		<Pieces>CB_InvBag1_Slot25</Pieces>
+		<Pieces>CB_InvBag1_Slot26</Pieces>
+		<Pieces>CB_InvBag1_Slot27</Pieces>
+		<Pieces>CB_InvBag1_Slot28</Pieces>
+		<Pieces>CB_InvBag1_Slot29</Pieces>
+		<Pieces>CB_InvBag1_Slot30</Pieces>
+		<Pieces>CB_InvBag1_Slot31</Pieces>
+		<Pieces>CB_InvBag1_Slot32</Pieces>
+		<Pieces>CB_InvBag1_Slot33</Pieces>
+		<Pieces>CB_InvBag1_Slot34</Pieces>
+		<Pieces>CB_InvBag1_Slot35</Pieces>
+		<Pieces>CB_InvBag1_Slot36</Pieces>
+		<Pieces>CB_InvBag1_Slot37</Pieces>
+		<Pieces>CB_InvBag1_Slot38</Pieces>
+		<Pieces>CB_InvBag1_Slot39</Pieces>
 		<Pieces>CB_InvBag2Label</Pieces>
 		<Pieces>CB_InvBag2_Slot0</Pieces>
 		<Pieces>CB_InvBag2_Slot1</Pieces>
@@ -12861,6 +14425,22 @@
 		<Pieces>CB_InvBag2_Slot21</Pieces>
 		<Pieces>CB_InvBag2_Slot22</Pieces>
 		<Pieces>CB_InvBag2_Slot23</Pieces>
+		<Pieces>CB_InvBag2_Slot24</Pieces>
+		<Pieces>CB_InvBag2_Slot25</Pieces>
+		<Pieces>CB_InvBag2_Slot26</Pieces>
+		<Pieces>CB_InvBag2_Slot27</Pieces>
+		<Pieces>CB_InvBag2_Slot28</Pieces>
+		<Pieces>CB_InvBag2_Slot29</Pieces>
+		<Pieces>CB_InvBag2_Slot30</Pieces>
+		<Pieces>CB_InvBag2_Slot31</Pieces>
+		<Pieces>CB_InvBag2_Slot32</Pieces>
+		<Pieces>CB_InvBag2_Slot33</Pieces>
+		<Pieces>CB_InvBag2_Slot34</Pieces>
+		<Pieces>CB_InvBag2_Slot35</Pieces>
+		<Pieces>CB_InvBag2_Slot36</Pieces>
+		<Pieces>CB_InvBag2_Slot37</Pieces>
+		<Pieces>CB_InvBag2_Slot38</Pieces>
+		<Pieces>CB_InvBag2_Slot39</Pieces>
 		<Pieces>CB_InvBag3Label</Pieces>
 		<Pieces>CB_InvBag3_Slot0</Pieces>
 		<Pieces>CB_InvBag3_Slot1</Pieces>
@@ -12886,6 +14466,22 @@
 		<Pieces>CB_InvBag3_Slot21</Pieces>
 		<Pieces>CB_InvBag3_Slot22</Pieces>
 		<Pieces>CB_InvBag3_Slot23</Pieces>
+		<Pieces>CB_InvBag3_Slot24</Pieces>
+		<Pieces>CB_InvBag3_Slot25</Pieces>
+		<Pieces>CB_InvBag3_Slot26</Pieces>
+		<Pieces>CB_InvBag3_Slot27</Pieces>
+		<Pieces>CB_InvBag3_Slot28</Pieces>
+		<Pieces>CB_InvBag3_Slot29</Pieces>
+		<Pieces>CB_InvBag3_Slot30</Pieces>
+		<Pieces>CB_InvBag3_Slot31</Pieces>
+		<Pieces>CB_InvBag3_Slot32</Pieces>
+		<Pieces>CB_InvBag3_Slot33</Pieces>
+		<Pieces>CB_InvBag3_Slot34</Pieces>
+		<Pieces>CB_InvBag3_Slot35</Pieces>
+		<Pieces>CB_InvBag3_Slot36</Pieces>
+		<Pieces>CB_InvBag3_Slot37</Pieces>
+		<Pieces>CB_InvBag3_Slot38</Pieces>
+		<Pieces>CB_InvBag3_Slot39</Pieces>
 		<Pieces>CB_InvBag4Label</Pieces>
 		<Pieces>CB_InvBag4_Slot0</Pieces>
 		<Pieces>CB_InvBag4_Slot1</Pieces>
@@ -12911,6 +14507,22 @@
 		<Pieces>CB_InvBag4_Slot21</Pieces>
 		<Pieces>CB_InvBag4_Slot22</Pieces>
 		<Pieces>CB_InvBag4_Slot23</Pieces>
+		<Pieces>CB_InvBag4_Slot24</Pieces>
+		<Pieces>CB_InvBag4_Slot25</Pieces>
+		<Pieces>CB_InvBag4_Slot26</Pieces>
+		<Pieces>CB_InvBag4_Slot27</Pieces>
+		<Pieces>CB_InvBag4_Slot28</Pieces>
+		<Pieces>CB_InvBag4_Slot29</Pieces>
+		<Pieces>CB_InvBag4_Slot30</Pieces>
+		<Pieces>CB_InvBag4_Slot31</Pieces>
+		<Pieces>CB_InvBag4_Slot32</Pieces>
+		<Pieces>CB_InvBag4_Slot33</Pieces>
+		<Pieces>CB_InvBag4_Slot34</Pieces>
+		<Pieces>CB_InvBag4_Slot35</Pieces>
+		<Pieces>CB_InvBag4_Slot36</Pieces>
+		<Pieces>CB_InvBag4_Slot37</Pieces>
+		<Pieces>CB_InvBag4_Slot38</Pieces>
+		<Pieces>CB_InvBag4_Slot39</Pieces>
 		<Pieces>CB_InvBag5Label</Pieces>
 		<Pieces>CB_InvBag5_Slot0</Pieces>
 		<Pieces>CB_InvBag5_Slot1</Pieces>
@@ -12936,6 +14548,31 @@
 		<Pieces>CB_InvBag5_Slot21</Pieces>
 		<Pieces>CB_InvBag5_Slot22</Pieces>
 		<Pieces>CB_InvBag5_Slot23</Pieces>
+		<Pieces>CB_InvBag5_Slot24</Pieces>
+		<Pieces>CB_InvBag5_Slot25</Pieces>
+		<Pieces>CB_InvBag5_Slot26</Pieces>
+		<Pieces>CB_InvBag5_Slot27</Pieces>
+		<Pieces>CB_InvBag5_Slot28</Pieces>
+		<Pieces>CB_InvBag5_Slot29</Pieces>
+		<Pieces>CB_InvBag5_Slot30</Pieces>
+		<Pieces>CB_InvBag5_Slot31</Pieces>
+		<Pieces>CB_InvBag5_Slot32</Pieces>
+		<Pieces>CB_InvBag5_Slot33</Pieces>
+		<Pieces>CB_InvBag5_Slot34</Pieces>
+		<Pieces>CB_InvBag5_Slot35</Pieces>
+		<Pieces>CB_InvBag5_Slot36</Pieces>
+		<Pieces>CB_InvBag5_Slot37</Pieces>
+		<Pieces>CB_InvBag5_Slot38</Pieces>
+		<Pieces>CB_InvBag5_Slot39</Pieces>
+	</Page>
+	<Page item="CB_InventoryBagsPage1">
+		<ScreenID>CB_InventoryBagsPage1</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<TabText>Bags 7-12</TabText>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
 		<Pieces>CB_InvBag6Label</Pieces>
 		<Pieces>CB_InvBag6_Slot0</Pieces>
 		<Pieces>CB_InvBag6_Slot1</Pieces>
@@ -12961,6 +14598,22 @@
 		<Pieces>CB_InvBag6_Slot21</Pieces>
 		<Pieces>CB_InvBag6_Slot22</Pieces>
 		<Pieces>CB_InvBag6_Slot23</Pieces>
+		<Pieces>CB_InvBag6_Slot24</Pieces>
+		<Pieces>CB_InvBag6_Slot25</Pieces>
+		<Pieces>CB_InvBag6_Slot26</Pieces>
+		<Pieces>CB_InvBag6_Slot27</Pieces>
+		<Pieces>CB_InvBag6_Slot28</Pieces>
+		<Pieces>CB_InvBag6_Slot29</Pieces>
+		<Pieces>CB_InvBag6_Slot30</Pieces>
+		<Pieces>CB_InvBag6_Slot31</Pieces>
+		<Pieces>CB_InvBag6_Slot32</Pieces>
+		<Pieces>CB_InvBag6_Slot33</Pieces>
+		<Pieces>CB_InvBag6_Slot34</Pieces>
+		<Pieces>CB_InvBag6_Slot35</Pieces>
+		<Pieces>CB_InvBag6_Slot36</Pieces>
+		<Pieces>CB_InvBag6_Slot37</Pieces>
+		<Pieces>CB_InvBag6_Slot38</Pieces>
+		<Pieces>CB_InvBag6_Slot39</Pieces>
 		<Pieces>CB_InvBag7Label</Pieces>
 		<Pieces>CB_InvBag7_Slot0</Pieces>
 		<Pieces>CB_InvBag7_Slot1</Pieces>
@@ -12986,6 +14639,22 @@
 		<Pieces>CB_InvBag7_Slot21</Pieces>
 		<Pieces>CB_InvBag7_Slot22</Pieces>
 		<Pieces>CB_InvBag7_Slot23</Pieces>
+		<Pieces>CB_InvBag7_Slot24</Pieces>
+		<Pieces>CB_InvBag7_Slot25</Pieces>
+		<Pieces>CB_InvBag7_Slot26</Pieces>
+		<Pieces>CB_InvBag7_Slot27</Pieces>
+		<Pieces>CB_InvBag7_Slot28</Pieces>
+		<Pieces>CB_InvBag7_Slot29</Pieces>
+		<Pieces>CB_InvBag7_Slot30</Pieces>
+		<Pieces>CB_InvBag7_Slot31</Pieces>
+		<Pieces>CB_InvBag7_Slot32</Pieces>
+		<Pieces>CB_InvBag7_Slot33</Pieces>
+		<Pieces>CB_InvBag7_Slot34</Pieces>
+		<Pieces>CB_InvBag7_Slot35</Pieces>
+		<Pieces>CB_InvBag7_Slot36</Pieces>
+		<Pieces>CB_InvBag7_Slot37</Pieces>
+		<Pieces>CB_InvBag7_Slot38</Pieces>
+		<Pieces>CB_InvBag7_Slot39</Pieces>
 		<Pieces>CB_InvBag8Label</Pieces>
 		<Pieces>CB_InvBag8_Slot0</Pieces>
 		<Pieces>CB_InvBag8_Slot1</Pieces>
@@ -13011,6 +14680,22 @@
 		<Pieces>CB_InvBag8_Slot21</Pieces>
 		<Pieces>CB_InvBag8_Slot22</Pieces>
 		<Pieces>CB_InvBag8_Slot23</Pieces>
+		<Pieces>CB_InvBag8_Slot24</Pieces>
+		<Pieces>CB_InvBag8_Slot25</Pieces>
+		<Pieces>CB_InvBag8_Slot26</Pieces>
+		<Pieces>CB_InvBag8_Slot27</Pieces>
+		<Pieces>CB_InvBag8_Slot28</Pieces>
+		<Pieces>CB_InvBag8_Slot29</Pieces>
+		<Pieces>CB_InvBag8_Slot30</Pieces>
+		<Pieces>CB_InvBag8_Slot31</Pieces>
+		<Pieces>CB_InvBag8_Slot32</Pieces>
+		<Pieces>CB_InvBag8_Slot33</Pieces>
+		<Pieces>CB_InvBag8_Slot34</Pieces>
+		<Pieces>CB_InvBag8_Slot35</Pieces>
+		<Pieces>CB_InvBag8_Slot36</Pieces>
+		<Pieces>CB_InvBag8_Slot37</Pieces>
+		<Pieces>CB_InvBag8_Slot38</Pieces>
+		<Pieces>CB_InvBag8_Slot39</Pieces>
 		<Pieces>CB_InvBag9Label</Pieces>
 		<Pieces>CB_InvBag9_Slot0</Pieces>
 		<Pieces>CB_InvBag9_Slot1</Pieces>
@@ -13036,6 +14721,22 @@
 		<Pieces>CB_InvBag9_Slot21</Pieces>
 		<Pieces>CB_InvBag9_Slot22</Pieces>
 		<Pieces>CB_InvBag9_Slot23</Pieces>
+		<Pieces>CB_InvBag9_Slot24</Pieces>
+		<Pieces>CB_InvBag9_Slot25</Pieces>
+		<Pieces>CB_InvBag9_Slot26</Pieces>
+		<Pieces>CB_InvBag9_Slot27</Pieces>
+		<Pieces>CB_InvBag9_Slot28</Pieces>
+		<Pieces>CB_InvBag9_Slot29</Pieces>
+		<Pieces>CB_InvBag9_Slot30</Pieces>
+		<Pieces>CB_InvBag9_Slot31</Pieces>
+		<Pieces>CB_InvBag9_Slot32</Pieces>
+		<Pieces>CB_InvBag9_Slot33</Pieces>
+		<Pieces>CB_InvBag9_Slot34</Pieces>
+		<Pieces>CB_InvBag9_Slot35</Pieces>
+		<Pieces>CB_InvBag9_Slot36</Pieces>
+		<Pieces>CB_InvBag9_Slot37</Pieces>
+		<Pieces>CB_InvBag9_Slot38</Pieces>
+		<Pieces>CB_InvBag9_Slot39</Pieces>
 		<Pieces>CB_InvBag10Label</Pieces>
 		<Pieces>CB_InvBag10_Slot0</Pieces>
 		<Pieces>CB_InvBag10_Slot1</Pieces>
@@ -13061,6 +14762,22 @@
 		<Pieces>CB_InvBag10_Slot21</Pieces>
 		<Pieces>CB_InvBag10_Slot22</Pieces>
 		<Pieces>CB_InvBag10_Slot23</Pieces>
+		<Pieces>CB_InvBag10_Slot24</Pieces>
+		<Pieces>CB_InvBag10_Slot25</Pieces>
+		<Pieces>CB_InvBag10_Slot26</Pieces>
+		<Pieces>CB_InvBag10_Slot27</Pieces>
+		<Pieces>CB_InvBag10_Slot28</Pieces>
+		<Pieces>CB_InvBag10_Slot29</Pieces>
+		<Pieces>CB_InvBag10_Slot30</Pieces>
+		<Pieces>CB_InvBag10_Slot31</Pieces>
+		<Pieces>CB_InvBag10_Slot32</Pieces>
+		<Pieces>CB_InvBag10_Slot33</Pieces>
+		<Pieces>CB_InvBag10_Slot34</Pieces>
+		<Pieces>CB_InvBag10_Slot35</Pieces>
+		<Pieces>CB_InvBag10_Slot36</Pieces>
+		<Pieces>CB_InvBag10_Slot37</Pieces>
+		<Pieces>CB_InvBag10_Slot38</Pieces>
+		<Pieces>CB_InvBag10_Slot39</Pieces>
 		<Pieces>CB_InvBag11Label</Pieces>
 		<Pieces>CB_InvBag11_Slot0</Pieces>
 		<Pieces>CB_InvBag11_Slot1</Pieces>
@@ -13086,7 +14803,33 @@
 		<Pieces>CB_InvBag11_Slot21</Pieces>
 		<Pieces>CB_InvBag11_Slot22</Pieces>
 		<Pieces>CB_InvBag11_Slot23</Pieces>
-	</Screen>
+		<Pieces>CB_InvBag11_Slot24</Pieces>
+		<Pieces>CB_InvBag11_Slot25</Pieces>
+		<Pieces>CB_InvBag11_Slot26</Pieces>
+		<Pieces>CB_InvBag11_Slot27</Pieces>
+		<Pieces>CB_InvBag11_Slot28</Pieces>
+		<Pieces>CB_InvBag11_Slot29</Pieces>
+		<Pieces>CB_InvBag11_Slot30</Pieces>
+		<Pieces>CB_InvBag11_Slot31</Pieces>
+		<Pieces>CB_InvBag11_Slot32</Pieces>
+		<Pieces>CB_InvBag11_Slot33</Pieces>
+		<Pieces>CB_InvBag11_Slot34</Pieces>
+		<Pieces>CB_InvBag11_Slot35</Pieces>
+		<Pieces>CB_InvBag11_Slot36</Pieces>
+		<Pieces>CB_InvBag11_Slot37</Pieces>
+		<Pieces>CB_InvBag11_Slot38</Pieces>
+		<Pieces>CB_InvBag11_Slot39</Pieces>
+	</Page>
+	<TabBox item="CB_InventoryBagsTabs">
+		<ScreenID>CB_InventoryBagsTabs</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Location><X>504</X><Y>0</Y></Location>
+		<Size><CX>416</CX><CY>690</CY></Size>
+		<TabBorderTemplate>FT_DefTabBorder</TabBorderTemplate>
+		<PageBorderTemplate>FT_DefPageBorder</PageBorderTemplate>
+		<Pages>Page:CB_InventoryBagsPage0</Pages>
+		<Pages>Page:CB_InventoryBagsPage1</Pages>
+	</TabBox>
 	<Screen item="InventoryWindow">
 		<RelativePosition>false</RelativePosition>
 		<MenuName>Default Layout</MenuName>		
@@ -13096,7 +14839,7 @@
 		</Location>
 		<Size>
 			<CX>930</CX>
-			<CY>840</CY>
+			<CY>712</CY>
 		</Size>
 		<KeepOnScreen>true</KeepOnScreen>
 		<KeepOnScreenOffset>
@@ -13149,6 +14892,6 @@
 		<Pieces>IW_MaxWeight</Pieces>
 		<Pieces>IW_WeightWorn</Pieces>
 		<Pieces>IW_WornWeightNumber</Pieces>		
-		<Pieces>Screen:CB_InventoryBagsPanel</Pieces>
+		<Pieces>TabBox:CB_InventoryBagsTabs</Pieces>
 	</Screen>
 </XML>
