@@ -260,8 +260,8 @@
 		<FontShadow>true</FontShadow>		
 	</Label>
 
-	<Label item="TO_NoRespawnRaresValuePct">
-		<ScreenID>TO_NoRespawnRaresValuePct</ScreenID>
+	<Label item="TO_NoRespawnProgressPercent">
+		<ScreenID>TO_NoRespawnProgressPercent</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Style_Transparent>true</Style_Transparent>
 		<Location>
@@ -276,6 +276,8 @@
 		<Text></Text>
 		<EQType>418</EQType>
 		<AlignCenter>true</AlignCenter>
+		<AlignRight>false</AlignRight>
+		<TooltipReference>Percentage of this Dungeon Crawl completed.</TooltipReference>
 		<FontShadow>true</FontShadow>
 	</Label>
 
@@ -291,9 +293,9 @@
 		<Pieces>TO_NoRespawnTitle</Pieces>
 		<Pieces>TO_NoRespawnProgressLabel</Pieces>
 		<Pieces>TO_NoRespawnProgressGauge</Pieces>
+		<Pieces>TO_NoRespawnProgressPercent</Pieces>
 		<Pieces>TO_NoRespawnRaresLabel</Pieces>
 		<Pieces>TO_NoRespawnRaresValue</Pieces>
-		<Pieces>TO_NoRespawnRaresValuePct</Pieces>
 	</Screen>
 	
 	<TileLayoutBox item = "TO_TaskList">
